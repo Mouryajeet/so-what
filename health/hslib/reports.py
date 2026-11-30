@@ -142,7 +142,11 @@ def daily_report(con, day_id, coach: dict | None = None, save=True):
             L.append(f"- **{x['workout_type']}** — {x['status']}" + (f", {x['duration_min']:.0f} min" if x["duration_min"] else "")
                      + (f", RPE {x['rpe']:g}" if x["rpe"] else "") + (f". Skip reason: {x['skip_reason']} ({x['skip_judgement']})" if x["skip_reason"] else ""))
             for st in x["sets"]:
-                L.append(f"  - {st['exercise']} set {st['set_no']}: {fmt(st['reps'], 0)} reps × {fmt(st['weight_kg'], 1, ' kg')}"
+                if st["reps"] is None and st["weight_kg"] is None:
+                    L.append(f"  - {st['exercise']}" + (f": {st['notes']}" if st["notes"] else ""))
+                    continue
+                L.append(f"  - {st['exercise']}" + (f" set {st['set_no']}" if st["set_no"] else "")
+                         + f": {fmt(st['reps'], 0)} reps × {fmt(st['weight_kg'], 1, ' kg')}"
                          + (f" @RPE {st['rpe']:g}" if st["rpe"] else ""))
         for x in s["whoop_workouts"]:
             L.append(f"- WHOOP: {x['activity']} at {clock(x['start_local'])}, {x['duration_min']:.0f} min, strain {x['strain']:.1f}, "
