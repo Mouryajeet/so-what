@@ -1,0 +1,22 @@
+key,name,category,serving_ml,kcal,protein_g,carbs_g,fat_g,sugar_g,caffeine_mg,sodium_mg,confidence,note
+water,Plain water,water,250,0,0,0,0,0,0,0,high,
+chai,Tea with milk and sugar (Indian chai),tea,150,80,2,11,2.5,9,35,25,medium,caffeine varies ~25-50 mg per cup
+chai_nosugar,Tea with milk (no sugar),tea,150,45,2,3.5,2.5,3,35,25,medium,
+black_tea,Black/green tea (no milk/sugar),tea,200,2,0,0.5,0,0,30,5,medium,
+coffee_milk,Coffee with milk and sugar,coffee,150,90,2.5,12,2.8,9,60,30,medium,caffeine varies ~40-90 mg
+black_coffee,Black coffee (brewed),coffee,240,2,0.3,0,0,0,95,5,medium,caffeine varies ~70-140 mg
+espresso,Espresso,coffee,30,3,0.1,0.5,0,0,63,5,medium,
+coca_cola,Coca-Cola (regular),soft_drink,100,42,0,10.6,0,10.6,9.7,10,low,per 100 ml typical; verify Indian label
+coke_zero,Coca-Cola Zero / zero sugar,diet_soft_drink,100,0.3,0,0,0,0,9.6,12,low,per 100 ml typical; verify label
+diet_coke,Diet Coke,diet_soft_drink,100,0.4,0,0,0,0,12.7,12,low,per 100 ml typical; verify label
+pepsi,Pepsi (regular),soft_drink,100,43,0,11,0,11,10.7,10,low,per 100 ml typical; verify Indian label
+lemon_soda,Lemon-lime soda (Sprite/7UP type),soft_drink,100,40,0,10,0,10,0,12,low,per 100 ml typical; verify label
+red_bull,Red Bull (regular),energy_drink,250,110,0,27,0,27,80,100,medium,
+milk_toned,Toned milk (3% fat),milk,250,145,7.8,11.8,7.5,11.8,0,110,medium,
+milk_full,Full-cream milk (6% fat),milk,250,215,8,12,15,12,0,110,medium,
+buttermilk,Buttermilk / chaas (salted),buttermilk,250,50,2.5,4,1.5,4,0,300,medium,
+sweet_lassi,Sweet lassi,other,250,220,6,35,6,25,0,90,low,
+orange_juice_pack,Packaged orange juice,juice_packaged,200,90,1,21,0,20,0,10,low,verify label
+fresh_juice,Fresh fruit juice (no added sugar),juice_fresh,250,115,1.5,27,0.5,22,0,5,low,
+coconut_water,Tender coconut water,other,250,48,1.8,9,0.5,6.5,0,60,medium,
+beer,Beer (lager ~5%),alcohol,330,145,1.5,11,0,0,0,15,medium,~13 g alcohol
