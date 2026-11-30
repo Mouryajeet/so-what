@@ -290,6 +290,14 @@ class SystemTest(unittest.TestCase):
             self.assertIsNotNone(r["q_value"])
             self.assertGreaterEqual(r["n_total"], 2 * insights.MIN_GROUP if r["n_a"] else 8)
 
+    def test_14_generic_inserts_fill_timestamps(self):
+        c = self.con
+        DB.insert(c, "research_refs", {"topic": "t", "title": "x", "url": "https://example.org/a"})
+        DB.insert(c, "products", {"kind": "food", "name": "Test bar", "kcal": 200})
+        DB.insert(c, "scheduled_tasks", {"name": "t1", "status": "proposed"})
+        c.commit()
+        self.assertIsNotNone(c.execute("SELECT added_at FROM research_refs").fetchone()[0])
+
     def test_13_screenshot_does_not_override_export(self):
         c = self.con
         # 2026-12-02 has no export row -> manual value stored; an existing export day keeps export values

@@ -255,6 +255,9 @@ def insert(con, table: str, row: dict) -> int:
         row.setdefault("created_at", now)
     if "updated_at" in cols:
         row.setdefault("updated_at", now)
+    for stamp_col in ("added_at", "recorded_at"):
+        if stamp_col in cols:
+            row.setdefault(stamp_col, now)
     unknown = set(row) - cols
     if unknown:
         raise ValueError(f"Unknown column(s) for {table}: {sorted(unknown)}")
