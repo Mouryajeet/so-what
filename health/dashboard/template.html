@@ -1,0 +1,601 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Health Dashboard</title>
+<style>
+:root {
+  color-scheme: light;
+  --page: #f9f9f9; --surface: #ffffff; --ink: #191919; --ink-2: #666666; --grid: #e7e7e7; --axis: #c2c2c2;
+  --border: rgba(11,11,11,0.10); --wash: rgba(37,125,224,0.10);
+  --s1: #257de0; --s2: #f47230; --s3: #00b894; --s1-track: #cce3fd;
+  --good: #0aac23; --warning: #fbb315; --serious: #f18a59; --critical: #dc3c3d; --good-text: #006c10;
+  --muted-bg: #f2f2f2;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) {
+    color-scheme: dark;
+    --page: #0b0b0b; --surface: #191919; --ink: #efefef; --ink-2: #9c9c9c; --grid: #303030; --axis: #474747;
+    --border: rgba(255,255,255,0.10); --wash: rgba(51,140,237,0.14);
+    --s1: #338ced; --s2: #e76624; --s3: #00a888; --s1-track: #0e3d7e;
+    --good-text: #53c556; --muted-bg: #222222;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #0b0b0b; --surface: #191919; --ink: #efefef; --ink-2: #9c9c9c; --grid: #303030; --axis: #474747;
+  --border: rgba(255,255,255,0.10); --wash: rgba(51,140,237,0.14);
+  --s1: #338ced; --s2: #e76624; --s3: #00a888; --s1-track: #0e3d7e;
+  --good-text: #53c556; --muted-bg: #222222;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--page); color: var(--ink); font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+header.top { padding: 18px 16px 8px; max-width: 1180px; margin: 0 auto; display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; }
+header.top h1 { font-size: 20px; margin: 0; font-weight: 650; }
+header.top .meta { color: var(--ink-2); font-size: 13px; flex: 1; min-width: 200px; }
+button, input, select { font: inherit; color: inherit; }
+.btn { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 6px 10px; cursor: pointer; min-height: 36px; }
+.btn:hover { background: var(--wash); }
+.btn[aria-pressed="true"] { background: var(--ink); color: var(--surface); border-color: var(--ink); }
+.controls { position: sticky; top: 0; z-index: 5; background: var(--page); border-bottom: 1px solid var(--border); }
+.controls .in { max-width: 1180px; margin: 0 auto; padding: 8px 16px; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.controls input[type=date] { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 5px 8px; min-height: 36px; }
+.seg { display: inline-flex; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+.seg .btn { border: 0; border-radius: 0; }
+main { max-width: 1180px; margin: 0 auto; padding: 12px 16px 60px; }
+.daybar { margin: 6px 0 14px; display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline; }
+.daybar h2 { margin: 0; font-size: 22px; font-weight: 650; }
+.daybar .sub { color: var(--ink-2); font-size: 13px; }
+.grid { display: grid; gap: 12px; }
+.g2 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
+.tiles { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+section.card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 14px 16px; margin-bottom: 12px; min-width: 0; }
+section.card > h3 { margin: 0 0 2px; font-size: 16px; font-weight: 650; }
+section.card > .desc { color: var(--ink-2); font-size: 13px; margin: 0 0 10px; }
+.tile { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; min-width: 0; }
+.tile .l { color: var(--ink-2); font-size: 12.5px; }
+.tile .v { font-size: 22px; font-weight: 620; margin-top: 2px; overflow-wrap: anywhere; }
+.tile .v.missing { color: var(--ink-2); font-weight: 450; font-size: 16px; }
+.tile .s { color: var(--ink-2); font-size: 12px; margin-top: 2px; }
+.meter { margin: 8px 0 12px; }
+.meter .row { display: flex; justify-content: space-between; gap: 8px; font-size: 13.5px; }
+.meter .row .val { font-variant-numeric: tabular-nums; }
+.meter .track { height: 8px; border-radius: 4px; background: var(--s1-track); margin-top: 4px; overflow: hidden; position: relative; }
+.meter .fill { height: 100%; border-radius: 4px; background: var(--s1); }
+.meter .over { position: absolute; top: 0; bottom: 0; width: 2px; background: var(--ink); }
+.meter.none .track { background: var(--muted-bg); }
+.status { display: inline-flex; align-items: center; gap: 4px; font-size: 12.5px; white-space: nowrap; }
+.status i { font-style: normal; display: inline-grid; place-items: center; width: 16px; height: 16px; border-radius: 50%; font-size: 10px; color: #fff; }
+.st-good i { background: var(--good); } .st-warning i { background: var(--warning); color: #0b0b0b; }
+.st-critical i { background: var(--critical); } .st-na i { background: var(--axis); }
+.badge { display: inline-block; font-size: 11px; padding: 1px 6px; border-radius: 10px; border: 1px solid var(--border); color: var(--ink-2); white-space: nowrap; }
+.badge.ver { color: var(--good-text); border-color: currentColor; }
+table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--grid); vertical-align: top; }
+th { color: var(--ink-2); font-weight: 550; font-size: 12.5px; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+details.tv { margin-top: 6px; }
+details.tv summary { cursor: pointer; color: var(--ink-2); font-size: 12.5px; }
+.chart { position: relative; width: 100%; }
+.chart svg { display: block; width: 100%; overflow: visible; }
+.chart .ttl { font-size: 13px; font-weight: 600; margin: 4px 0 2px; }
+.chart .legend { display: flex; gap: 12px; flex-wrap: wrap; font-size: 12.5px; color: var(--ink-2); margin: 2px 0 4px; }
+.chart .legend span::before { content: ""; display: inline-block; width: 14px; height: 2px; background: var(--c); vertical-align: middle; margin-right: 5px; border-radius: 1px; }
+.axis text { fill: var(--ink-2); font-size: 11px; font-variant-numeric: tabular-nums; }
+.tip { position: fixed; pointer-events: none; z-index: 20; background: var(--surface); color: var(--ink); border: 1px solid var(--border);
+  box-shadow: 0 4px 16px rgba(0,0,0,.12); border-radius: 8px; padding: 7px 9px; font-size: 12.5px; display: none; max-width: 260px; }
+.tip .k { color: var(--ink-2); }
+.tip .r { display: flex; gap: 6px; align-items: center; }
+.tip .r b { font-variant-numeric: tabular-nums; }
+.tip .key { width: 12px; height: 2px; background: var(--c); display: inline-block; }
+.small-multiples { display: grid; gap: 10px 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
+ol.better { padding-left: 20px; margin: 6px 0; }
+ol.better li { margin-bottom: 10px; }
+ol.better .why { color: var(--ink-2); font-size: 13.5px; }
+.note { background: var(--muted-bg); border-radius: 10px; padding: 8px 12px; font-size: 13.5px; margin: 8px 0; }
+.missing-list li { margin-bottom: 4px; }
+.journal { white-space: pre-wrap; font-size: 14px; }
+.kv { display: grid; grid-template-columns: max-content 1fr; gap: 4px 14px; font-size: 13.5px; }
+.kv .k { color: var(--ink-2); }
+.empty { color: var(--ink-2); font-size: 13.5px; }
+.pill { font-size: 12px; color: var(--ink-2); }
+@media (max-width: 520px) { .tile .v { font-size: 19px; } header.top h1 { font-size: 18px; } th, td { padding: 6px 5px; } table { font-size: 13px; } }
+@media (forced-colors: active) { .meter .fill { forced-color-adjust: none; background: Highlight; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>Personal Health Dashboard</h1>
+  <div class="meta" id="meta">Loading…</div>
+  <button class="btn" id="theme" type="button" aria-label="Toggle colour theme">Theme: auto</button>
+</header>
+<div class="controls"><div class="in">
+  <button class="btn" id="prev" type="button" aria-label="Previous">‹</button>
+  <input type="date" id="date" aria-label="Select date">
+  <button class="btn" id="next" type="button" aria-label="Next">›</button>
+  <button class="btn" id="latest" type="button">Latest</button>
+  <div class="seg" role="group" aria-label="View">
+    <button class="btn" data-view="day" type="button">Day</button>
+    <button class="btn" data-view="week" type="button">Week</button>
+    <button class="btn" data-view="month" type="button">Month</button>
+  </div>
+</div></div>
+<main id="app"></main>
+<div class="tip" id="tip" role="status" aria-live="polite"></div>
+<script id="hs-data" type="application/json">/*__HS_DATA__*/null</script>
+<script>
+"use strict";
+// ------------------------------------------------------------------ helpers
+const $ = (s, e = document) => e.querySelector(s);
+function h(tag, attrs, ...kids) {
+  const el = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) {
+    if (v == null || v === false) continue;
+    if (k === "class") el.className = v; else if (k === "style") el.style.cssText = v;
+    else if (k.startsWith("on")) el.addEventListener(k.slice(2), v); else el.setAttribute(k, v);
+  }
+  for (const k of kids.flat()) { if (k == null || k === false) continue; el.append(k instanceof Node ? k : document.createTextNode(String(k))); }
+  return el;
+}
+const SVGNS = "http://www.w3.org/2000/svg";
+function s(tag, attrs) { const el = document.createElementNS(SVGNS, tag); for (const [k, v] of Object.entries(attrs || {})) el.setAttribute(k, v); return el; }
+const isNum = v => typeof v === "number" && isFinite(v);
+function fmt(v, n = 0, unit = "") { return isNum(v) ? v.toLocaleString("en-IN", { minimumFractionDigits: n, maximumFractionDigits: n }) + unit : "—"; }
+function hm(m) { if (!isNum(m)) return "—"; m = Math.round(m); return `${Math.floor(m / 60)}h ${String(m % 60).padStart(2, "0")}m`; }
+function clock(ts) { if (!ts) return "—"; const [hh, mm] = ts.slice(11, 16).split(":").map(Number); const ap = hh >= 12 ? "PM" : "AM"; return `${(hh % 12) || 12}:${String(mm).padStart(2, "0")} ${ap}`; }
+function minsAfterNoon(ts) { if (!ts) return null; const [hh, mm] = ts.slice(11, 16).split(":").map(Number); let m = hh * 60 + mm - 720; return m < 0 ? m + 1440 : m; }
+function clockFromMins(m) { if (!isNum(m)) return "—"; let t = ((m + 720) % 1440 + 1440) % 1440; const hh = Math.floor(t / 60), mm = Math.round(t % 60); const ap = hh >= 12 ? "PM" : "AM"; return `${(hh % 12) || 12}:${String(mm).padStart(2, "0")} ${ap}`; }
+function toD(iso) { const [y, m, d] = iso.split("-").map(Number); return new Date(Date.UTC(y, m - 1, d)); }
+function iso(d) { return d.toISOString().slice(0, 10); }
+function addDays(s, n) { const d = toD(s); d.setUTCDate(d.getUTCDate() + n); return iso(d); }
+function daysBetween(a, b) { return Math.round((toD(b) - toD(a)) / 864e5); }
+function span(a, b) { const out = []; for (let d = a; d <= b; d = addDays(d, 1)) out.push(d); return out; }
+function longDate(s) { return toD(s).toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }); }
+function shortDate(s) { return toD(s).toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" }); }
+function mean(a) { a = a.filter(isNum); return a.length ? a.reduce((x, y) => x + y, 0) / a.length : null; }
+function median(a) { a = a.filter(isNum).sort((x, y) => x - y); if (!a.length) return null; const m = a.length >> 1; return a.length % 2 ? a[m] : (a[m - 1] + a[m]) / 2; }
+function cap(s) { return s ? s.charAt(0).toUpperCase() + s.slice(1).replace(/_/g, " ") : s; }
+function tgt(key) { return D.targets && D.targets[key] ? D.targets[key].value : null; }
+
+function statusOf(score) {
+  if (!isNum(score)) return h("span", { class: "status st-na" }, h("i", {}, "–"), "n/a");
+  if (score >= 80) return h("span", { class: "status st-good" }, h("i", {}, "✓"), "On track");
+  if (score >= 50) return h("span", { class: "status st-warning" }, h("i", {}, "!"), "Partly");
+  return h("span", { class: "status st-critical" }, h("i", {}, "×"), "Off track");
+}
+function verBadge(v) {
+  if (v === "label_verified") return h("span", { class: "badge ver", title: "Values from a verified product label" }, "✓ label");
+  if (v === "reference") return h("span", { class: "badge", title: "Reference-table typical value" }, "ref.");
+  return h("span", { class: "badge", title: "Estimated from your description" }, "est.");
+}
+function catCell(name, method) { return h("div", {}, h("div", {}, name), h("div", { class: "pill" }, method)); }
+function card(title, desc, ...kids) { return h("section", { class: "card" }, h("h3", {}, title), desc ? h("p", { class: "desc" }, desc) : null, ...kids); }
+function tile(label, value, sub, missing) { return h("div", { class: "tile" }, h("div", { class: "l" }, label), h("div", { class: "v" + (missing ? " missing" : "") }, value), sub ? h("div", { class: "s" }, sub) : null); }
+function table(headers, rows, numCols = []) {
+  return h("div", { class: "tablewrap" }, h("table", {},
+    h("thead", {}, h("tr", {}, headers.map((x, i) => h("th", { class: numCols.includes(i) ? "num" : null }, x)))),
+    h("tbody", {}, rows.map(r => h("tr", {}, r.map((c, i) => h("td", { class: numCols.includes(i) ? "num" : null }, c ?? "—")))))));
+}
+function meter(label, value, target, unit, n = 0, opts = {}) {
+  const has = isNum(value), ht = isNum(target);
+  const pct = has && ht ? value / target : null;
+  const valTxt = has ? fmt(value, n, unit) : (opts.missingText || "not logged");
+  const right = ht ? `${valTxt} / ${fmt(target, n, unit)}${pct != null ? ` (${Math.round(pct * 100)}%)` : ""}` : `${valTxt} · target not set`;
+  const el = h("div", { class: "meter" + (has && ht ? "" : " none") },
+    h("div", { class: "row" }, h("span", {}, label, opts.badge || null), h("span", { class: "val" }, right)),
+    h("div", { class: "track", role: "img", "aria-label": `${label}: ${right}` }));
+  if (has && ht) {
+    const f = h("div", { class: "fill", style: `width:${Math.min(100, pct * 100)}%` });
+    el.querySelector(".track").append(f);
+  }
+  return el;
+}
+
+// ------------------------------------------------------------------ tooltip
+const tip = $("#tip");
+function showTip(evt, title, rows) {
+  tip.replaceChildren(h("div", { class: "k" }, title), ...rows.map(([name, val, color]) =>
+    h("div", { class: "r" }, color ? h("span", { class: "key", style: `--c:${color}` }) : null, h("b", {}, val), h("span", { class: "k" }, name))));
+  tip.style.display = "block";
+  const x = Math.min(window.innerWidth - tip.offsetWidth - 8, evt.clientX + 12), y = Math.max(8, evt.clientY - tip.offsetHeight - 12);
+  tip.style.left = x + "px"; tip.style.top = y + "px";
+}
+function hideTip() { tip.style.display = "none"; }
+
+// ------------------------------------------------------------------ charts
+function niceTicks(lo, hi, count = 4) {
+  if (lo === hi) { lo -= 1; hi += 1; }
+  const step0 = (hi - lo) / count, mag = Math.pow(10, Math.floor(Math.log10(step0)));
+  const step = [1, 2, 2.5, 5, 10].map(m => m * mag).find(v => v >= step0) || mag * 10;
+  const a = Math.floor(lo / step) * step, b = Math.ceil(hi / step) * step;
+  const t = []; for (let v = a; v <= b + step / 2; v += step) t.push(+v.toFixed(6)); return t;
+}
+/* Line chart over a date range. series: [{name, color, pts: [[iso, y], ...]}]. Gaps (missing days) break the line. */
+function lineChart({ title, series, from, to, fmtY = v => fmt(v), height = 170, yTicks, target, invertNote }) {
+  const wrap = h("div", { class: "chart" });
+  if (title) wrap.append(h("div", { class: "ttl" }, title));
+  if (series.length > 1) wrap.append(h("div", { class: "legend" }, series.map(se => h("span", { style: `--c:${se.color}` }, se.name))));
+  const all = series.flatMap(se => se.pts.filter(p => p[0] >= from && p[0] <= to && isNum(p[1])).map(p => p[1]));
+  const holder = h("div", {}); wrap.append(holder);
+  if (!all.length) { holder.append(h("p", { class: "empty" }, "No data in this period.")); return wrap; }
+  const draw = () => {
+    holder.replaceChildren();
+    const W = Math.max(240, holder.clientWidth || 600), H = height, m = { t: 10, r: 14, b: 22, l: 44 };
+    let lo = Math.min(...all, isNum(target) ? target : Infinity), hi = Math.max(...all, isNum(target) ? target : -Infinity);
+    const ticks = yTicks || niceTicks(lo, hi);
+    lo = Math.min(lo, ticks[0]); hi = Math.max(hi, ticks[ticks.length - 1]);
+    const n = Math.max(1, daysBetween(from, to));
+    const X = d => m.l + (daysBetween(from, d) / n) * (W - m.l - m.r);
+    const Y = v => m.t + (1 - (v - lo) / (hi - lo || 1)) * (H - m.t - m.b);
+    const svg = s("svg", { viewBox: `0 0 ${W} ${H}`, height: H, role: "img", "aria-label": title || series.map(x => x.name).join(", ") });
+    const ax = s("g", { class: "axis" });
+    for (const t of ticks) {
+      ax.append(s("line", { x1: m.l, x2: W - m.r, y1: Y(t), y2: Y(t), stroke: "var(--grid)", "stroke-width": 1 }));
+      const tx = s("text", { x: m.l - 6, y: Y(t) + 4, "text-anchor": "end" }); tx.textContent = fmtY(t); ax.append(tx);
+    }
+    const xt = n <= 10 && (W - m.l - m.r) / (n + 1) >= 52 ? span(from, to) : [from, addDays(from, Math.round(n / 2)), to];
+    for (const d of xt) { const tx = s("text", { x: X(d), y: H - 4, "text-anchor": d === from ? "start" : d === to ? "end" : "middle" }); tx.textContent = shortDate(d); ax.append(tx); }
+    ax.append(s("line", { x1: m.l, x2: W - m.r, y1: H - m.b, y2: H - m.b, stroke: "var(--axis)", "stroke-width": 1 }));
+    svg.append(ax);
+    if (isNum(target)) {
+      svg.append(s("line", { x1: m.l, x2: W - m.r, y1: Y(target), y2: Y(target), stroke: "var(--ink-2)", "stroke-width": 1 }));
+      const tt = s("text", { x: W - m.r, y: Y(target) - 4, "text-anchor": "end", fill: "var(--ink-2)", "font-size": 11 }); tt.textContent = "target"; svg.append(tt);
+    }
+    for (const se of series) {
+      const pts = se.pts.filter(p => p[0] >= from && p[0] <= to && isNum(p[1])).sort((a, b) => a[0] < b[0] ? -1 : 1);
+      let d = "", prev = null;
+      for (const p of pts) { d += (prev && daysBetween(prev, p[0]) <= (se.maxGap || 1) ? "L" : "M") + X(p[0]).toFixed(1) + "," + Y(p[1]).toFixed(1); prev = p[0]; }
+      if (se.dots) for (const p of pts) svg.append(s("circle", { cx: X(p[0]), cy: Y(p[1]), r: 3, fill: se.color, stroke: "var(--surface)", "stroke-width": 1.5 }));
+      if (d && !se.dotsOnly) svg.append(s("path", { d, fill: "none", stroke: se.color, "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round" }));
+      const last = pts[pts.length - 1];
+      if (last) svg.append(s("circle", { cx: X(last[0]), cy: Y(last[1]), r: 4, fill: se.color, stroke: "var(--surface)", "stroke-width": 2 }));
+    }
+    // crosshair + tooltip
+    const cross = s("line", { y1: m.t, y2: H - m.b, stroke: "var(--ink-2)", "stroke-width": 1, visibility: "hidden" });
+    svg.append(cross);
+    const hit = s("rect", { x: m.l, y: 0, width: W - m.l - m.r, height: H, fill: "transparent", tabindex: 0 });
+    const onMove = e => {
+      const r = svg.getBoundingClientRect(); const px = (e.clientX - r.left) * (W / r.width);
+      const k = Math.max(0, Math.min(n, Math.round((px - m.l) / (W - m.l - m.r) * n))); const d = addDays(from, k);
+      cross.setAttribute("x1", X(d)); cross.setAttribute("x2", X(d)); cross.setAttribute("visibility", "visible");
+      showTip(e, longDate(d), series.map(se => { const p = se.pts.find(q => q[0] === d); return [se.name, p && isNum(p[1]) ? fmtY(p[1], true) : "no data", se.color]; }));
+    };
+    hit.addEventListener("pointermove", onMove); hit.addEventListener("pointerleave", () => { cross.setAttribute("visibility", "hidden"); hideTip(); });
+    svg.append(hit); holder.append(svg);
+  };
+  requestAnimationFrame(draw); charts.push(draw);
+  wrap.append(tableView(["Date", ...series.map(x => x.name)], span(from, to).filter(d => series.some(se => se.pts.some(p => p[0] === d && isNum(p[1])))).reverse()
+    .map(d => [d, ...series.map(se => { const p = se.pts.find(q => q[0] === d); return p && isNum(p[1]) ? fmtY(p[1], true) : "—"; })])));
+  return wrap;
+}
+/* Column chart. bars: [{key, label, y, tipTitle}]; null y = missing (drawn as a baseline mark, never as zero). */
+function colChart({ title, bars, fmtY = v => fmt(v), height = 160, target, color = "var(--s1)" }) {
+  const wrap = h("div", { class: "chart" });
+  if (title) wrap.append(h("div", { class: "ttl" }, title));
+  const holder = h("div", {}); wrap.append(holder);
+  const vals = bars.map(b => b.y).filter(isNum);
+  if (!vals.length) { holder.append(h("p", { class: "empty" }, "No data in this period.")); return wrap; }
+  const draw = () => {
+    holder.replaceChildren();
+    const W = Math.max(240, holder.clientWidth || 600), H = height, m = { t: 14, r: 10, b: 22, l: 44 };
+    const ticks = niceTicks(0, Math.max(...vals, isNum(target) ? target : 0));
+    const hi = ticks[ticks.length - 1];
+    const band = (W - m.l - m.r) / bars.length, bw = Math.min(24, band * 0.62);
+    const Y = v => m.t + (1 - v / hi) * (H - m.t - m.b);
+    const svg = s("svg", { viewBox: `0 0 ${W} ${H}`, height: H, role: "img", "aria-label": title || "column chart" });
+    const ax = s("g", { class: "axis" });
+    for (const t of ticks) { ax.append(s("line", { x1: m.l, x2: W - m.r, y1: Y(t), y2: Y(t), stroke: "var(--grid)", "stroke-width": 1 })); const tx = s("text", { x: m.l - 6, y: Y(t) + 4, "text-anchor": "end" }); tx.textContent = fmtY(t); ax.append(tx); }
+    const every = Math.ceil(bars.length / Math.max(1, Math.floor((W - m.l) / 46)));
+    bars.forEach((b, i) => { if (i % every === 0 || i === bars.length - 1) { const tx = s("text", { x: m.l + band * (i + .5), y: H - 5, "text-anchor": "middle" }); tx.textContent = b.label; ax.append(tx); } });
+    svg.append(ax);
+    if (isNum(target)) { svg.append(s("line", { x1: m.l, x2: W - m.r, y1: Y(target), y2: Y(target), stroke: "var(--ink-2)", "stroke-width": 1 })); const tt = s("text", { x: W - m.r, y: Y(target) - 4, "text-anchor": "end", fill: "var(--ink-2)", "font-size": 11 }); tt.textContent = "target"; svg.append(tt); }
+    bars.forEach((b, i) => {
+      const cx = m.l + band * (i + .5), x0 = cx - bw / 2, base = H - m.b;
+      let mark;
+      if (isNum(b.y) && b.y > 0) {
+        const top = Y(b.y), r = Math.min(4, (base - top) / 2, bw / 2);
+        mark = s("path", { d: `M${x0},${base}V${top + r}Q${x0},${top} ${x0 + r},${top}H${x0 + bw - r}Q${x0 + bw},${top} ${x0 + bw},${top + r}V${base}Z`, fill: b.color || color });
+      } else {
+        mark = s("text", { x: cx, y: base - 3, "text-anchor": "middle", fill: "var(--ink-2)", "font-size": 11 }); mark.textContent = isNum(b.y) ? "0" : "·";
+      }
+      svg.append(mark);
+      const hit = s("rect", { x: cx - band / 2, y: m.t, width: band, height: H - m.t - m.b + 4, fill: "transparent" });
+      hit.addEventListener("pointermove", e => { mark.setAttribute("opacity", ".8"); showTip(e, b.tipTitle || b.label, [[title || "", isNum(b.y) ? fmtY(b.y, true) : "not logged"]]); });
+      hit.addEventListener("pointerleave", () => { mark.setAttribute("opacity", "1"); hideTip(); });
+      svg.append(hit);
+    });
+    svg.append(s("line", { x1: m.l, x2: W - m.r, y1: H - m.b, y2: H - m.b, stroke: "var(--axis)", "stroke-width": 1 }));
+    holder.append(svg);
+  };
+  requestAnimationFrame(draw); charts.push(draw);
+  wrap.append(tableView([" ", title || "Value"], bars.map(b => [b.tipTitle || b.label, isNum(b.y) ? fmtY(b.y, true) : "not logged"])));
+  return wrap;
+}
+function tableView(headers, rows) { return h("details", { class: "tv" }, h("summary", {}, "Table view"), table(headers, rows, headers.map((_, i) => i).slice(1))); }
+let charts = [];
+let resizeT; window.addEventListener("resize", () => { clearTimeout(resizeT); resizeT = setTimeout(() => charts.forEach(f => f()), 150); });
+
+// ------------------------------------------------------------------ state
+let D, ALL = [], state = { view: "day", day: null };
+function readHash() { const p = new URLSearchParams(location.hash.slice(1)); if (p.get("day")) state.day = p.get("day"); if (["day", "week", "month"].includes(p.get("view"))) state.view = p.get("view"); }
+function writeHash() { history.replaceState(null, "", `#day=${state.day}&view=${state.view}`); }
+const W = d => (D.whoop[d] || null), L = d => (D.days[d] || null);
+function series(key, from, to, scale = 1) { return span(from, to).map(d => [d, W(d) && isNum(W(d)[key]) ? W(d)[key] * scale : null]); }
+
+// ------------------------------------------------------------------ views
+function viewDay(day) {
+  const w = W(day), l = L(day), out = [];
+  const d = l && l.day;
+  out.push(h("div", { class: "daybar" }, h("h2", {}, longDate(day)),
+    h("span", { class: "sub" }, d ? `Active waking day · woke ${clock(d.wake_ts_local)} (${d.wake_source}) · ${d.status === "closed" ? "closed" : "open — provisional"}${d.report_stale ? " · report needs regenerating" : ""}`
+      : (w ? "WHOOP data only — no food, drink or weight log for this day" : "No data recorded for this day"))));
+  // missing data
+  const miss = [];
+  if (!l) miss.push("No food/drink log for this day.");
+  if (l && !l.weights.length) miss.push("Morning weight not recorded.");
+  if (l && !l.totals.water_entries) miss.push("No plain water logged (unknown, not zero).");
+  if (!w || !isNum(w.recovery)) miss.push("WHOOP recovery/sleep not available for this day.");
+  const ck = D.checkins.filter(c => c.day_id === day);
+  if (miss.length || ck.length) out.push(card("Missing information", "Gaps are shown as missing, never as zero.",
+    h("ul", { class: "missing-list" }, miss.map(x => h("li", {}, x)), ck.map(c => h("li", {}, "Open question: " + c.question)))));
+  // 26.1 overview
+  const t = l ? l.totals : null, wt = l && l.weights[0];
+  out.push(h("div", { class: "tiles", style: "margin-bottom:12px" },
+    tile("Morning weight", wt ? `${fmt(wt.weight, 1)} ${wt.unit}` : "not recorded", wt ? weighCond(wt) : null, !wt),
+    tile("Calories (est.)", t && isNum(t.kcal) ? fmt(t.kcal, 0, " kcal") : "not logged", t && isNum(t.kcal_low) ? `range ${fmt(t.kcal_low)}–${fmt(t.kcal_high)}` : null, !(t && isNum(t.kcal))),
+    tile("Protein", t && isNum(t.protein_g) ? fmt(t.protein_g, 0, " g") : "not logged", tgt("protein_g") ? `target ${fmt(tgt("protein_g"))} g` : null, !(t && isNum(t.protein_g))),
+    tile("Carbs · fat · fibre", t && t.food_entries ? `${fmt(t.carbs_g)} · ${fmt(t.fat_g)} · ${fmt(t.fibre_g)} g` : "not logged", null, !(t && t.food_entries)),
+    tile("Plain water", t && t.water_entries ? fmt(t.water_ml / 1000, 2, " L") : "not logged", tgt("water_ml") ? `target ${fmt(tgt("water_ml") / 1000, 1)} L` : null, !(t && t.water_entries)),
+    tile("Other drinks", t ? `${t.other_bev_count}` : "—", t ? `${t.sugary_drinks} sugary · ${t.diet_drinks} zero-sugar` : null, !t),
+    tile("Workout", workoutTxt(day), null, workoutTxt(day) === "none recorded"),
+    tile("WHOOP recovery", w && isNum(w.recovery) ? fmt(w.recovery, 0, "%") : "not available", w && isNum(w.hrv) ? `HRV ${fmt(w.hrv)} ms · RHR ${fmt(w.rhr)}` : null, !(w && isNum(w.recovery))),
+    tile("Sleep", w && isNum(w.asleep_min) ? hm(w.asleep_min) : "not available", w && isNum(w.need_min) ? `need ${hm(w.need_min)}` : null, !(w && isNum(w.asleep_min))),
+    tile("Day strain", w && isNum(w.strain) ? fmt(w.strain, 1) : "not available", null, !(w && isNum(w.strain)))));
+  if (l) {
+    // 26.2 nutrition
+    const pm = Object.entries(l.per_meal || {}).sort((a, b) => a[1].first_ts < b[1].first_ts ? -1 : 1);
+    out.push(h("div", { class: "grid g2" },
+      card("Nutrition", "Estimated intake vs individualised targets. Badges show whether a value is estimated, from the reference table or label-verified.",
+        meter("Calories", t.kcal, tgt("kcal"), " kcal"), meter("Protein", t.protein_g, tgt("protein_g"), " g"),
+        meter("Carbohydrates", t.carbs_g, tgt("carbs_g"), " g"), meter("Fat", t.fat_g, tgt("fat_g"), " g"),
+        meter("Fibre", t.fibre_g, tgt("fibre_g"), " g"),
+        h("div", { class: "pill" }, `${t.items_verified} label-verified · ${t.items_reference} reference · ${t.items_estimated} estimated item(s)`),
+        pm.length ? colChart({ title: "Protein by meal (g)", bars: pm.map(([k, v]) => ({ label: cap(k).slice(0, 9), tipTitle: `${cap(k)} — ${fmt(v.kcal)} kcal`, y: v.protein_g })), fmtY: (v, full) => fmt(v, 0, full ? " g" : "") }) : null),
+      card("Meal timeline", `${l.after_midnight ? l.after_midnight + " item(s) after midnight count toward this waking day. " : ""}Times are actual clock times.`,
+        table(["Time", "Meal", "Item", "Portion", "kcal", "Protein", ""], [...l.foods.map(f => [clock(f.ts_local), cap(f.meal_category), f.food_name, f.portion || (f.quantity ? `${f.quantity} ${f.unit || ""}` : "?"),
+          isNum(f.kcal) ? `${fmt(f.kcal)}${isNum(f.kcal_low) ? ` (${fmt(f.kcal_low)}–${fmt(f.kcal_high)})` : ""}` : "?", fmt(f.protein_g, 0, " g"), h("span", {}, verBadge(f.verification), " ", h("span", { class: "badge" }, f.confidence))])], [4, 5]),
+        Object.keys(l.meal_status).length ? h("p", { class: "pill" }, "Meal status: " + Object.entries(l.meal_status).map(([k, v]) => `${cap(k)} ${v}`).join(" · ")) : null)));
+    // 26.3 hydration
+    const waters = l.beverages.filter(b => b.category === "water"), others = l.beverages.filter(b => b.category !== "water");
+    out.push(card("Hydration & beverages", "Plain water is tracked separately; other drinks are not counted as water.",
+      meter("Plain water", t.water_entries ? t.water_ml / 1000 : null, tgt("water_ml") ? tgt("water_ml") / 1000 : null, " L", 2),
+      h("p", { class: "pill" }, waters.length ? "Water entries: " + waters.map(b => `${clock(b.ts_local)} — ${fmt(b.volume_ml)} ml`).join(" · ") : "No water entries."),
+      h("div", { class: "tiles" },
+        tile("Caffeine", fmt(t.caffeine_mg, 0, " mg"), l.timing.last_caffeine ? `last at ${clock(l.timing.last_caffeine)}` : null),
+        tile("Sugary drinks", String(t.sugary_drinks), null), tile("Zero-sugar drinks", String(t.diet_drinks), null)),
+      others.length ? table(["Time", "Drink", "Type", "Volume", "kcal", "Sugar", "Caffeine", ""], others.map(b => [clock(b.ts_local), b.name, cap(b.category), fmt(b.volume_ml, 0, " ml"), fmt(b.kcal), fmt(b.sugar_g, 0, " g"), fmt(b.caffeine_mg, 0, " mg"), verBadge(b.verification)]), [3, 4, 5, 6]) : h("p", { class: "empty" }, "No other drinks logged.")));
+  }
+  // 26.4 workout + 26.5 recovery
+  const ww = D.whoop_workouts.filter(x => x.day_id === day);
+  const from28 = addDays(day, -27);
+  const sessions28 = D.whoop_workouts.filter(x => x.day_id >= from28 && x.day_id <= day).length;
+  out.push(h("div", { class: "grid g2" },
+    card("Workout", `WHOOP recorded ${sessions28} workout(s) in the 28 days to this date.`,
+      l && l.workouts.length ? h("div", {}, l.workouts.map(x => h("div", { style: "margin-bottom:8px" },
+        h("b", {}, x.workout_type), ` — ${x.status}`, x.duration_min ? `, ${fmt(x.duration_min)} min` : "", x.rpe ? `, RPE ${x.rpe}` : "",
+        x.status === "skipped" ? h("div", { class: "pill" }, `Reason: ${x.skip_reason || "not given"} · judged ${x.skip_judgement || "unknown"}`) : null,
+        x.sets.length ? table(["Exercise", "Set", "Reps", "Weight", "RPE"], x.sets.map(st => [st.exercise, st.set_no, fmt(st.reps), fmt(st.weight_kg, 1, " kg"), fmt(st.rpe, 1)]), [1, 2, 3, 4]) : null))) : null,
+      ww.length ? table(["WHOOP activity", "Start", "Duration", "Strain", "Avg HR"], ww.map(x => [x.activity, clock(x.start_local), fmt(x.duration_min, 0, " min"), fmt(x.strain, 1), fmt(x.avg_hr)]), [2, 3, 4])
+        : (!(l && l.workouts.length) ? h("p", { class: "empty" }, "No workout recorded for this day.") : null)),
+    card("Recovery vs your baseline", "Baseline = median of the previous 30 days of WHOOP data.", recoveryTable(day))));
+  out.push(card("30-day WHOOP trends", "One metric per chart (no shared axes). Breaks in a line are days without data.",
+    h("div", { class: "small-multiples" },
+      lineChart({ title: "Recovery %", series: [{ name: "Recovery", color: "var(--s1)", pts: series("recovery", addDays(day, -29), day) }], from: addDays(day, -29), to: day, fmtY: (v, f) => fmt(v, 0, f ? "%" : ""), yTicks: [0, 33, 66, 100] }),
+      lineChart({ title: "HRV (ms)", series: [{ name: "HRV", color: "var(--s1)", pts: series("hrv", addDays(day, -29), day) }], from: addDays(day, -29), to: day, fmtY: (v, f) => fmt(v, 0, f ? " ms" : "") }),
+      lineChart({ title: "Resting heart rate (bpm)", series: [{ name: "RHR", color: "var(--s1)", pts: series("rhr", addDays(day, -29), day) }], from: addDays(day, -29), to: day, fmtY: (v, f) => fmt(v, 0, f ? " bpm" : "") }),
+      lineChart({ title: "Hours asleep", series: [{ name: "Asleep", color: "var(--s1)", pts: series("asleep_min", addDays(day, -29), day, 1 / 60) }], from: addDays(day, -29), to: day, fmtY: (v, f) => f ? hm(v * 60) : fmt(v, 0), target: 7 }))));
+  out.push(lifestyleCard(addDays(day, -29), day));
+  out.push(bodyCard(day, 90));
+  // 26.6 – 26.8
+  if (l) {
+    const sc = l.scores, M = D.methods.daily;
+    out.push(card("Daily performance scorecard", "Each category 0–100 with its method. Categories without data show n/a and are excluded from the overall score.",
+      table(["Category & method", "Score", "Status"], Object.keys(M).map(k => [catCell(cap(k), M[k]), isNum(sc[k]) ? String(sc[k]) : "n/a", k === "recovery" ? h("span", { class: "pill" }, "outcome, not scored") : statusOf(sc[k])]), [1])));
+    const f = l.findings;
+    out.push(h("div", { class: "grid g2" },
+      card("What could I have done better?", "Ranked by likely importance. Only problems supported by the logged data appear here.",
+        f.improve.length ? h("ol", { class: "better" }, f.improve.map(x => h("li", {}, h("b", {}, x.area), " — ", x.what,
+          h("div", { class: "why" }, "Why it matters: " + x.why), h("div", { class: "why" }, "Better: " + x.instead)))) : h("p", { class: "empty" }, "No issues supported by today's data."),
+        (l.coach && l.coach.improve) ? h("div", {}, h("div", { class: "pill" }, "Coach's notes"), h("ul", {}, l.coach.improve.map(x => h("li", {}, x)))) : null,
+        f.notes.length ? h("div", { class: "note" }, f.notes.join(" ")) : null,
+        f.went_well.length ? h("div", {}, h("div", { class: "pill", style: "margin-top:8px" }, "What went well"), h("ul", {}, f.went_well.map(x => h("li", {}, x)))) : null),
+      card("Tomorrow's improvement plan", l.coach && l.coach.tomorrow ? "From the daily report." : "Derived from today's findings; refined in the daily report.",
+        h("div", { class: "kv" }, ...Object.entries(tomorrowPlan(l)).flatMap(([k, v]) => [h("div", { class: "k" }, cap(k)), h("div", {}, v)])))));
+    if (l.journal) out.push(card("Journal", "Narrative record of the day, generated from the logs.", h("div", { class: "journal" }, l.journal.replace(/^#+ /gm, ""))));
+  }
+  out.push(insightsCard());
+  return out;
+}
+function tomorrowPlan(l) {
+  if (l.coach && l.coach.tomorrow) return l.coach.tomorrow;
+  const pick = pre => { const x = l.findings.improve.find(i => pre.some(p => i.area.startsWith(p))); return x ? x.tomorrow : "No specific change needed from today's data."; };
+  return { nutrition: pick(["Nutrition"]), hydration: pick(["Hydration"]), workout: pick(["Training"]), "recovery & sleep": pick(["Sleep", "Meal timing", "Caffeine"]), habit: pick(["Beverages", "Meal pattern"]) };
+}
+function weighCond(w) { const p = [w.context]; if (w.washroom === "yes") p.push("after washroom"); if (isNum(w.pre_tea_cups) && w.pre_tea_cups > 0) p.push(`after ${w.pre_tea_cups} tea`); if (isNum(w.pre_water_ml) && w.pre_water_ml > 0) p.push(`after ${w.pre_water_ml} ml water`); if (w.source === "photo") p.push("from photo"); return p.join(", "); }
+function workoutTxt(day) {
+  const l = L(day); const ww = D.whoop_workouts.filter(x => x.day_id === day);
+  if (l && l.workouts.length) return l.workouts.map(x => `${x.workout_type} (${x.status})`).join(", ");
+  if (ww.length) return ww.map(x => `${x.activity} ${fmt(x.duration_min)}m`).join(", ");
+  return "none recorded";
+}
+function baselineOf(day, key) { const v = span(addDays(day, -30), addDays(day, -1)).map(d => W(d) && W(d)[key]).filter(isNum); return v.length >= 5 ? median(v) : null; }
+function recoveryTable(day) {
+  const w = W(day);
+  const rows = [["Recovery", "recovery", "%", 0], ["HRV", "hrv", " ms", 0], ["Resting HR", "rhr", " bpm", 0], ["Asleep", "asleep_min", "", 0], ["Sleep performance", "sleep_perf", "%", 0], ["Sleep consistency", "consistency", "%", 0], ["Sleep debt", "debt_min", "", 0], ["Day strain", "strain", "", 1], ["Respiratory rate", "resp_rate", " rpm", 1]];
+  return table(["Metric", "This day", "30-day median", "Difference"], rows.map(([lab, k, u, n]) => {
+    const v = w ? w[k] : null, b = baselineOf(day, k), mins = k.endsWith("_min");
+    const f = x => mins ? hm(x) : fmt(x, n, u);
+    const diff = isNum(v) && isNum(b) ? (mins ? (v >= b ? "+" : "−") + hm(Math.abs(v - b)) : (v - b >= 0 ? "+" : "") + fmt(v - b, n, u)) : "—";
+    return [lab + (w && w.manual && w.manual.includes(k) ? " (screenshot)" : ""), isNum(v) ? f(v) : "not available", isNum(b) ? f(b) : "—", diff];
+  }), [1, 2, 3]);
+}
+function minuteOfDay(ts) { if (!ts) return null; const [hh, mm] = ts.slice(11, 16).split(":").map(Number); return hh * 60 + mm; }
+/* Put the 24 h axis origin in the middle of the largest empty gap, so clustered times never wrap across the edge. */
+function bestAnchor(mins) {
+  const xs = mins.filter(isNum).map(m => ((m % 1440) + 1440) % 1440).sort((a, b) => a - b);
+  if (!xs.length) return 720;
+  let best = [xs[0] + 1440 - xs[xs.length - 1], xs[xs.length - 1]];
+  for (let i = 0; i + 1 < xs.length; i++) if (xs[i + 1] - xs[i] > best[0]) best = [xs[i + 1] - xs[i], xs[i]];
+  return (best[1] + best[0] / 2) % 1440;
+}
+function lifestyleCard(from, to) {
+  const raw = {
+    on: span(from, to).map(d => [d, W(d) ? minuteOfDay(W(d).sleep_onset_local) : null]),
+    wake: span(from, to).map(d => [d, W(d) ? minuteOfDay(W(d).wake_onset_local) : null]),
+    last: span(from, to).map(d => [d, L(d) && L(d).timing.last_intake ? minuteOfDay(L(d).timing.last_intake) : null]),
+  };
+  const a = bestAnchor(Object.values(raw).flatMap(x => x.map(p => p[1])));
+  const rel = pts => pts.map(([d, m]) => [d, isNum(m) ? (m - a + 1440) % 1440 : null]);
+  const fmtClock = v => clockFromMins((v + a) % 1440 - 720);
+  const allRel = Object.values(raw).flatMap(x => rel(x).map(p => p[1])).filter(isNum);
+  let ticks;
+  if (allRel.length) {
+    const lo = Math.min(...allRel), hi = Math.max(...allRel);
+    const first = Math.floor((lo + a) / 180) * 180 - a; ticks = [];
+    for (let t = first; t <= hi + 180; t += 180) { ticks.push(t); if (t >= hi) break; }
+  }
+  const ser = [{ name: "Fell asleep", color: "var(--s1)", pts: rel(raw.on) }, { name: "Woke up", color: "var(--s2)", pts: rel(raw.wake) }];
+  if (raw.last.some(p => isNum(p[1]))) ser.push({ name: "Last food", color: "var(--s3)", pts: rel(raw.last) });
+  const cafDays = span(from, to).filter(d => L(d));
+  return card("Lifestyle & timing", `Clock times; the axis starts at ${clockFromMins(a - 720)} (the quietest part of your day) so late-night times stay in sequence.`,
+    lineChart({ title: "Sleep and meal timing", series: ser, from, to, fmtY: v => fmtClock(v), height: 200, yTicks: ticks }),
+    cafDays.length ? table(["Day", "Last food", "Gap to sleep", "Caffeine", "Last caffeine"], cafDays.reverse().map(d => { const tm = L(d).timing; return [d, clock(tm.last_intake), isNum(tm.last_intake_to_bed_h) ? fmt(tm.last_intake_to_bed_h, 1, " h") : "—", fmt(L(d).totals.caffeine_mg, 0, " mg"), clock(tm.last_caffeine)]; }), [2, 3]) : null);
+}
+function bodyCard(day, n) {
+  const ws = D.weights.filter(x => x.context === "morning" && x.ts_local.slice(0, 10) <= day);
+  if (!ws.length) return card("Body transformation", null, h("p", { class: "empty" }, "No body-weight entries yet. Morning weights will appear here as a trend with a 7-day average."), measurementsBlock());
+  const from = addDays(day, -(n - 1));
+  const byDay = {}; ws.forEach(x => { byDay[x.ts_local.slice(0, 10)] = x.weight_kg; });
+  const pts = Object.entries(byDay);
+  const avg = span(from, day).map(d => { const v = span(addDays(d, -6), d).map(x => byDay[x]).filter(isNum); return [d, v.length >= 3 ? mean(v) : null]; });
+  const cur = ws[ws.length - 1], prev = ws.length > 1 ? ws[ws.length - 2] : null, first = ws[0];
+  const a7 = mean(span(addDays(day, -6), day).map(x => byDay[x])), a30 = mean(span(addDays(day, -29), day).map(x => byDay[x]));
+  const goal = D.goals.find(g => g.target_unit === "kg");
+  return card("Body transformation", "Daily readings fluctuate with water, food volume, sodium, glycogen and bowel contents — follow the 7-day average, not single days.",
+    h("div", { class: "tiles" }, tile("Latest (to this date)", fmt(cur.weight_kg, 1, " kg"), cur.ts_local.slice(0, 10)), tile("Previous", prev ? fmt(prev.weight_kg, 1, " kg") : "—", prev ? prev.ts_local.slice(0, 10) : null, !prev),
+      tile("7-day average", fmt(a7, 1, " kg"), null, !isNum(a7)), tile("30-day average", fmt(a30, 1, " kg"), null, !isNum(a30)),
+      tile("Since start", fmt(cur.weight_kg - first.weight_kg, 1, " kg"), `from ${first.ts_local.slice(0, 10)}`),
+      goal ? tile("Goal", `${fmt(goal.target_value, 1)} ${goal.target_unit}`, goal.target_date || null) : null),
+    lineChart({ title: `Morning weight, last ${n} days`, series: [{ name: "Daily reading", color: "var(--s1)", pts, dots: true, dotsOnly: true }, { name: "7-day average", color: "var(--s2)", pts: avg }], from, to: day, fmtY: (v, f) => fmt(v, 1, f ? " kg" : "") }),
+    measurementsBlock());
+}
+function measurementsBlock() { return D.measurements.length ? table(["Date", "Site", "Value"], D.measurements.slice().reverse().map(m => [m.ts_local.slice(0, 10), cap(m.site), `${m.value} ${m.unit}`]), [2]) : h("p", { class: "pill" }, "No body measurements recorded yet."); }
+function insightsCard() {
+  if (!D.insights.length) return card("Patterns in your data", null, h("p", { class: "empty" }, "No reliable patterns yet."));
+  return card("Patterns in your data (intelligence engine)", "Associations from your own history — not proof of cause. Confidence accounts for sample size and for testing many relationships at once.",
+    h("div", {}, D.insights.map(x => h("div", { style: "margin-bottom:10px" }, h("b", {}, x.title), " ", h("span", { class: "badge" }, x.confidence + " confidence"),
+      h("div", {}, x.observation), h("div", { class: "pill" }, `n=${x.n_total} · effect size ${x.effect_size} · seen ${x.times_confirmed} time(s) · also consider: ${x.alternatives}`)))));
+}
+function weekScores(end) {
+  if (D.weekly[end]) return D.weekly[end];
+  const days = span(addDays(end, -6), end), sl = days.map(W).filter(w => w && isNum(w.asleep_min) && isNum(w.need_min));
+  const cs = days.map(W).filter(w => w && isNum(w.consistency));
+  const sc = {}; if (sl.length) sc.sleep_duration = Math.round(mean(sl.map(w => Math.min(100, w.asleep_min / w.need_min * 100)))); if (cs.length) sc.sleep_consistency = Math.round(mean(cs.map(w => w.consistency)));
+  return { scores: sc, detail: { sleep_duration: { n: sl.length }, sleep_consistency: { n: cs.length } }, computedClient: true };
+}
+function viewWeek(end) {
+  const from = addDays(end, -6), days = span(from, end), pf = addDays(from, -7), pe = addDays(end, -7);
+  const ws = weekScores(end), pw = weekScores(pe), M = D.methods.weekly;
+  const out = [h("div", { class: "daybar" }, h("h2", {}, `Week ${shortDate(from)} – ${shortDate(end)}`), h("span", { class: "sub" }, `${days.filter(L).length}/7 days with logs · ${days.filter(d => W(d) && isNum(W(d).recovery)).length}/7 WHOOP-scored days`))];
+  const m = (a, b, k) => mean(span(a, b).map(d => W(d) && W(d)[k]));
+  const cmp = (k, label, f) => { const a = m(from, end, k), b = m(pf, pe, k); return tile(label, isNum(a) ? f(a) : "—", isNum(a) && isNum(b) ? `previous week ${f(b)}` : null, !isNum(a)); };
+  out.push(h("div", { class: "tiles", style: "margin-bottom:12px" }, cmp("recovery", "Avg recovery", v => fmt(v, 0, "%")), cmp("hrv", "Avg HRV", v => fmt(v, 0, " ms")), cmp("rhr", "Avg resting HR", v => fmt(v, 0, " bpm")), cmp("asleep_min", "Avg sleep", hm), cmp("strain", "Avg strain", v => fmt(v, 1)),
+    tile("Workouts (WHOOP)", String(D.whoop_workouts.filter(x => x.day_id >= from && x.day_id <= end).length), `previous week ${D.whoop_workouts.filter(x => x.day_id >= pf && x.day_id <= pe).length}`)));
+  out.push(card("Weekly behaviour scorecard", ws.computedClient ? "Only WHOOP-based categories are available for this week (no logs)." : "0–100 per category; n/a = no data (never scored as poor).",
+    table(["Category & definition", "Week", "Prev.", "Days", "Status"], Object.keys(M).map(k => [catCell(cap(k), M[k]), isNum(ws.scores[k]) ? String(ws.scores[k]) : "n/a", isNum(pw.scores[k]) ? String(pw.scores[k]) : "n/a", ws.detail[k] && isNum(ws.detail[k].n) ? String(ws.detail[k].n) : "—", statusOf(ws.scores[k])]), [1, 2, 3])));
+  const col = (title, get, fmtY, target) => colChart({ title, bars: days.map(d => ({ label: shortDate(d).split(" ")[0], tipTitle: longDate(d), y: get(d) })), fmtY, target });
+  out.push(card("Nutrition & hydration by day", "Days without a log show a dot, not a zero bar.", h("div", { class: "small-multiples" },
+    col("Calories (est.)", d => L(d) && L(d).totals.food_entries ? L(d).totals.kcal : null, (v, f) => fmt(v, 0, f ? " kcal" : ""), tgt("kcal")),
+    col("Protein (g)", d => L(d) && L(d).totals.food_entries ? L(d).totals.protein_g : null, (v, f) => fmt(v, 0, f ? " g" : ""), tgt("protein_g")),
+    col("Plain water (L)", d => L(d) && L(d).totals.water_entries ? L(d).totals.water_ml / 1000 : null, (v, f) => fmt(v, f ? 2 : 1, f ? " L" : ""), tgt("water_ml") ? tgt("water_ml") / 1000 : null),
+    col("Sugary drinks", d => L(d) ? L(d).totals.sugary_drinks : null, (v, f) => fmt(v, 0, f ? " drinks" : "")))));
+  out.push(card("Recovery & sleep by day", null, h("div", { class: "small-multiples" },
+    col("Recovery %", d => W(d) && W(d).recovery, (v, f) => fmt(v, 0, f ? "%" : "")), col("Hours asleep", d => W(d) && isNum(W(d).asleep_min) ? W(d).asleep_min / 60 : null, (v, f) => f ? hm(v * 60) : fmt(v, 0), 7),
+    col("Day strain", d => W(d) && W(d).strain, (v, f) => fmt(v, f ? 1 : 0)))));
+  out.push(lifestyleCard(from, end));
+  out.push(insightsCard());
+  return out;
+}
+function viewMonth(day) {
+  const first = day.slice(0, 8) + "01", nd = toD(first); nd.setUTCMonth(nd.getUTCMonth() + 1); const last = addDays(iso(nd), -1);
+  const pFirst = (() => { const p = toD(first); p.setUTCMonth(p.getUTCMonth() - 1); return iso(p); })(), pLast = addDays(first, -1);
+  const label = toD(first).toLocaleDateString("en-GB", { month: "long", year: "numeric", timeZone: "UTC" });
+  const out = [h("div", { class: "daybar" }, h("h2", {}, label), h("span", { class: "sub" }, `${span(first, last).filter(L).length} logged days · ${span(first, last).filter(d => W(d) && isNum(W(d).recovery)).length} WHOOP-scored days`))];
+  const m = (a, b, k) => mean(span(a, b).map(d => W(d) && W(d)[k]));
+  const cmp = (k, label, f) => { const a = m(first, last, k), b = m(pFirst, pLast, k); return tile(label, isNum(a) ? f(a) : "—", isNum(b) ? `previous month ${f(b)}` : null, !isNum(a)); };
+  const lg = span(first, last).filter(d => L(d) && L(d).totals.food_entries);
+  out.push(h("div", { class: "tiles", style: "margin-bottom:12px" }, cmp("recovery", "Avg recovery", v => fmt(v, 0, "%")), cmp("hrv", "Avg HRV", v => fmt(v, 0, " ms")), cmp("rhr", "Avg resting HR", v => fmt(v, 0, " bpm")),
+    cmp("asleep_min", "Avg sleep", hm), cmp("consistency", "Sleep consistency", v => fmt(v, 0, "%")), cmp("strain", "Avg strain", v => fmt(v, 1)),
+    tile("Workouts (WHOOP)", String(D.whoop_workouts.filter(x => x.day_id >= first && x.day_id <= last).length), `previous month ${D.whoop_workouts.filter(x => x.day_id >= pFirst && x.day_id <= pLast).length}`),
+    tile("Avg protein (logged days)", lg.length ? fmt(mean(lg.map(d => L(d).totals.protein_g)), 0, " g") : "no logs", lg.length ? `${lg.length} days` : null, !lg.length)));
+  const to = last > D.meta.last_day ? D.meta.last_day : last;
+  out.push(card("Daily trends this month", null, h("div", { class: "small-multiples" },
+    lineChart({ title: "Recovery %", series: [{ name: "Recovery", color: "var(--s1)", pts: series("recovery", first, last) }], from: first, to: last, fmtY: (v, f) => fmt(v, 0, f ? "%" : ""), yTicks: [0, 33, 66, 100] }),
+    lineChart({ title: "HRV (ms)", series: [{ name: "HRV", color: "var(--s1)", pts: series("hrv", first, last) }], from: first, to: last, fmtY: (v, f) => fmt(v, 0, f ? " ms" : "") }),
+    lineChart({ title: "Resting HR (bpm)", series: [{ name: "RHR", color: "var(--s1)", pts: series("rhr", first, last) }], from: first, to: last, fmtY: (v, f) => fmt(v, 0, f ? " bpm" : "") }),
+    lineChart({ title: "Hours asleep", series: [{ name: "Asleep", color: "var(--s1)", pts: series("asleep_min", first, last, 1 / 60) }], from: first, to: last, fmtY: (v, f) => f ? hm(v * 60) : fmt(v, 0), target: 7 }))));
+  // 12-month context
+  const months = []; for (let i = 11; i >= 0; i--) { const d = toD(first); d.setUTCMonth(d.getUTCMonth() - i); months.push(iso(d).slice(0, 7)); }
+  const mAgg = (mo, k) => mean(Object.keys(D.whoop).filter(d => d.startsWith(mo)).map(d => W(d)[k]));
+  out.push(card("12-month comparison", "Monthly averages; months without data show a dot.", h("div", { class: "small-multiples" },
+    colChart({ title: "Avg recovery %", bars: months.map(mo => ({ label: mo.slice(5), tipTitle: mo, y: mAgg(mo, "recovery") })), fmtY: (v, f) => fmt(v, 0, f ? "%" : "") }),
+    colChart({ title: "Avg hours asleep", bars: months.map(mo => ({ label: mo.slice(5), tipTitle: mo, y: isNum(mAgg(mo, "asleep_min")) ? mAgg(mo, "asleep_min") / 60 : null })), fmtY: (v, f) => f ? hm(v * 60) : fmt(v, 0) }),
+    colChart({ title: "Workouts per month", bars: months.map(mo => ({ label: mo.slice(5), tipTitle: mo, y: D.whoop_workouts.filter(x => x.day_id.startsWith(mo)).length || (Object.keys(D.whoop).some(d => d.startsWith(mo)) ? 0 : null) })), fmtY: (v, f) => fmt(v, 0, f ? " workouts" : "") }),
+    colChart({ title: "Avg HRV (ms)", bars: months.map(mo => ({ label: mo.slice(5), tipTitle: mo, y: mAgg(mo, "hrv") })), fmtY: (v, f) => fmt(v, 0, f ? " ms" : "") }))));
+  out.push(bodyCard(to < first ? last : to, 60));
+  out.push(insightsCard());
+  return out;
+}
+
+// ------------------------------------------------------------------ render
+function render() {
+  charts = []; hideTip();
+  if (!state.day) state.day = D.meta.last_logged_day || D.meta.last_scored_day || D.meta.last_day;
+  $("#date").value = state.day;
+  document.querySelectorAll("[data-view]").forEach(b => b.setAttribute("aria-pressed", b.dataset.view === state.view ? "true" : "false"));
+  const app = $("#app");
+  const v = state.view === "week" ? viewWeek(state.day) : state.view === "month" ? viewMonth(state.day) : viewDay(state.day);
+  app.replaceChildren(...v);
+  writeHash();
+}
+function step(n) {
+  if (state.view === "month") { const d = toD(state.day.slice(0, 8) + "01"); d.setUTCMonth(d.getUTCMonth() + n); state.day = iso(d); }
+  else if (state.view === "week") state.day = addDays(state.day, 7 * n);
+  else { const i = ALL.indexOf(state.day); state.day = i >= 0 ? (ALL[i + n] || state.day) : addDays(state.day, n); }
+  render();
+}
+function applyTheme(t) { if (t === "auto") document.documentElement.removeAttribute("data-theme"); else document.documentElement.setAttribute("data-theme", t); $("#theme").textContent = "Theme: " + t; }
+async function init() {
+  let raw = JSON.parse(document.getElementById("hs-data").textContent);
+  if (raw === null) { $("#app").style.opacity = ".5"; raw = await (await fetch("api/data", { cache: "no-store" })).json(); $("#app").style.opacity = ""; }
+  D = raw;
+  ALL = [...new Set([...Object.keys(D.whoop), ...Object.keys(D.days)])].sort();
+  $("#meta").textContent = `Data ${D.meta.first_day} → ${D.meta.last_day} · ${D.meta.whoop_days} WHOOP days · ${D.meta.logged_days} logged days · built ${D.meta.generated_at.replace("T", " ").replace("Z", " UTC")}`;
+  $("#date").min = D.meta.first_day; $("#date").max = addDays(D.meta.last_day, 0) > iso(new Date()) ? D.meta.last_day : iso(new Date());
+  readHash(); render();
+  window.addEventListener("hashchange", () => { const before = state.day + state.view; readHash(); if (state.day + state.view !== before) render(); });
+  $("#date").addEventListener("change", e => { if (e.target.value) { state.day = e.target.value; render(); } });
+  $("#prev").addEventListener("click", () => step(-1)); $("#next").addEventListener("click", () => step(1));
+  $("#latest").addEventListener("click", () => { state.day = D.meta.last_logged_day || D.meta.last_scored_day || D.meta.last_day; render(); });
+  document.querySelectorAll("[data-view]").forEach(b => b.addEventListener("click", () => { state.view = b.dataset.view; render(); }));
+  let theme = "auto"; try { theme = localStorage.getItem("hs-theme") || "auto"; } catch (e) { }
+  applyTheme(theme);
+  $("#theme").addEventListener("click", () => { theme = theme === "auto" ? "light" : theme === "light" ? "dark" : "auto"; applyTheme(theme); try { localStorage.setItem("hs-theme", theme); } catch (e) { } });
+}
+init().catch(e => { $("#app").replaceChildren(h("p", {}, "Could not load data: " + e.message)); });
+</script>
+</body>
+</html>

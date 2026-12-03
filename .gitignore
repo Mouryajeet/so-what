@@ -1,3 +1,11 @@
 work/
 __pycache__/
 .DS_Store
+
+# Personal health system: personal data must never be committed
+health/data/
+health/database/
+health/dashboard/out/
+*.db
+*.db-wal
+*.db-shm
