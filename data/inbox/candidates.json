@@ -1,66 +1,876 @@
 {
- "generated": "2026-12-07T04:28:39.505348+00:00",
- "count": 86,
+ "generated": "2026-12-08T08:29:56.881855+00:00",
+ "count": 90,
  "items": [
   {
-   "id": "299d9fbc4d3d",
+   "id": "c2430a5217bf",
    "source": "MediaNews4U",
    "region": "india",
    "weight": 1,
-   "title": "Anayat Beigh takes over as Head of Marketing & Product Planning at Mahindra Group",
-   "url": "https://www.medianews4u.com/anayat-beigh-takes-over-as-head-of-marketing-product-planning-at-mahindra-group/",
-   "date": "2026-12-07T04:20:41+00:00",
-   "excerpt": "Mumbai: Anayat Beigh has taken on a new role as Head of Marketing & Product Planning at Mahindra Group, marking another step in his career…"
+   "title": "Sony LIV launches ‘Dekho Aar Jeeto’ contest for Sony AATH’s Bengali fiction show Dear 90’s",
+   "url": "https://www.medianews4u.com/sony-liv-launches-dekho-aar-jeeto-contest-for-sony-aaths-bengali-fiction-show-dear-90s/",
+   "date": "2026-12-08T08:21:28+00:00",
+   "excerpt": "Mumbai: Sony LIV has introduced the ‘Dekho Aar Jeeto’ play-along contest for Dear 90’s, Sony AATH’s Bengali fiction show, giving viewers an opportunity to test…"
   },
   {
-   "id": "5b438eb59090",
+   "id": "84763dfbb2c2",
+   "source": "afaqs",
+   "region": "india",
+   "weight": 2,
+   "title": "Metro Brands appoints Varun Sharma as business head for Crocs",
+   "url": "https://www.afaqs.com/people-spotting/metro-brands-appoints-varun-sharma-as-business-head-for-crocs-12876534",
+   "date": "2026-12-08T08:16:12+00:00",
+   "excerpt": "Varun Sharma has joined Metro Brands as business head for Crocs. He announced the move in a LinkedIn post, stating: “I’m happy to share that…"
+  },
+  {
+   "id": "24d409da7814",
+   "source": "YourStory",
+   "region": "india",
+   "weight": 1,
+   "title": "Curefoods raises Rs 125 Cr in debt from BlackSoil Capital",
+   "url": "https://yourstory.com/2026/12/curefoods-raises-rs-125-crore-in-debt-from-blacksoil-capital",
+   "date": "2026-12-08T08:07:39+00:00",
+   "excerpt": "The funding will be used by Curefoods for working capital requirements and expansion of Krispy Kreme outlets across the country."
+  },
+  {
+   "id": "c9ec0ba744a7",
+   "source": "afaqs",
+   "region": "india",
+   "weight": 2,
+   "title": "Burson to handle McDonald's global communications mandate",
+   "url": "https://www.afaqs.com/news/newbizwins/burson-to-handle-mcdonalds-global-communication-mandate-12876509",
+   "date": "2026-12-08T08:06:03+00:00",
+   "excerpt": "McDonald's has appointed Burson as its global communications agency partner following a competitive review. The WPP-owned agency confirmed the appointment in a LinkedIn post. The…"
+  },
+  {
+   "id": "99914a61d221",
+   "source": "MediaNews4U",
+   "region": "india",
+   "weight": 1,
+   "title": "Collectives Creatives broadens creative offerings with experiential brand building",
+   "url": "https://www.medianews4u.com/collectives-creatives-broadens-creative-offerings-with-experiential-brand-building/",
+   "date": "2026-12-08T07:42:48+00:00",
+   "excerpt": "Mumbai: Collectives Creatives, a Mumbai-based independent creative studio specialising in brand strategy, design and visual storytelling, has expanded its offerings into experiential brand building. The…"
+  },
+  {
+   "id": "f0d5a6a73e15",
+   "source": "YourStory",
+   "region": "india",
+   "weight": 1,
+   "title": "Venture Catalysts forays into listed equities with launch of Ashv Holdings, in partnership with investor Hem Shah and InVed Research",
+   "url": "https://yourstory.com/2026/12/venture-catalysts-forays-into-listed-equities-launch-ashv-holdings-partnership-investor-hem-shah-inved-research",
+   "date": "2026-12-08T07:39:31+00:00",
+   "excerpt": "It is a SEBI-registered Category III AIF targeting an initial corpus of Rs300 crore for small- and micro-cap equities. Venture Catalysts, along with investor Hem…"
+  },
+  {
+   "id": "15bdd8a65626",
    "source": "Social Samosa",
    "region": "india",
    "weight": 2,
-   "title": "Industry consolidation and agentic AI reshaped martech in 2026: Netcore's Nishant Arora",
-   "url": "https://www.socialsamosa.com/interviews/industry-consolidation-agentic-ai-reshaped-martech-2026-netcore-nishant-arora-12866852",
-   "date": "2026-12-07T04:14:08+00:00",
-   "excerpt": "Personalisation has been the holy grail of marketing for the last 15 to 20 years. According to Nishant Arora , SVP of Marketing at Netcore,…"
+   "title": "Blue Buzz secures PR mandate for Akta Wealth",
+   "url": "https://www.socialsamosa.com/industry-updates/blue-buzz-pr-mandate-akta-wealth-12876415",
+   "date": "2026-12-08T07:34:51+00:00",
+   "excerpt": "Blue Buzz has secured the public relations mandate for financial-services platform Akta Wealth. Under the mandate, the agency will handle the company's strategic communications, media…"
   },
   {
-   "id": "db6d5d2d7c77",
+   "id": "77a0f778bbf4",
+   "source": "afaqs",
+   "region": "india",
+   "weight": 2,
+   "title": "ShareChat's 2026 report tracks changing microdrama viewing trends",
+   "url": "https://www.afaqs.com/news/digital/sharechats-2026-report-tracks-changing-microdrama-viewing-trends-12876387",
+   "date": "2026-12-08T07:31:44+00:00",
+   "excerpt": "ShareChat's Trends and Tropes Report 2026 has found a shift in Indian microdrama viewing preferences, with fantasy, action, underdog and prodigy stories gaining ground over…"
+  },
+  {
+   "id": "f2103dd13f27",
+   "source": "Social Samosa",
+   "region": "india",
+   "weight": 2,
+   "title": "ASCI proposes stricter rules for F&B ads, invites stakeholders feedback",
+   "url": "https://www.socialsamosa.com/industry-updates/asci-stricter-rules-for-f-b-ads-invites-stakeholders-feedback-12876359",
+   "date": "2026-12-08T07:26:32+00:00",
+   "excerpt": "The Advertising Standards Council of India (ASCI) has released draft revisions to its self-regulatory guidelines for food and beverage (F&B) advertising, proposing stricter requirements for…"
+  },
+  {
+   "id": "91fcfeaa5abf",
+   "source": "afaqs",
+   "region": "india",
+   "weight": 2,
+   "title": "Jockey and Ogilvy Sri Lanka onboard KlugKlug for creator insights",
+   "url": "https://www.afaqs.com/news/newbizwins/jockey-and-ogilvy-sri-lanka-onboard-klugklug-for-creator-insights-12876362",
+   "date": "2026-12-08T07:26:18+00:00",
+   "excerpt": "KlugKlug, India's leading global influencer marketing SaaS platform, has onboarded six prominent brands and agencies across South Asia and will serve as their influencer intelligence…"
+  },
+  {
+   "id": "8b3894abf2b6",
+   "source": "YourStory",
+   "region": "india",
+   "weight": 1,
+   "title": "Proposed 0.4% UPI merchant fee could raise up to Rs 24,500 Cr annually while squeezing small shops, study warns",
+   "url": "https://yourstory.com/2026/12/proposed-04-upi-merchant-fee-could-raise-rs-24500-cr-annually-while-squeezing-small-shops-study-warns",
+   "date": "2026-12-08T07:25:33+00:00",
+   "excerpt": "A joint report by Primus Partners and CUTS International warns that a proposed 0.4% UPI merchant fee on transactions above Rs 2,000 could collect Rs…"
+  },
+  {
+   "id": "ef34a4c20680",
    "source": "MediaNews4U",
    "region": "india",
    "weight": 1,
-   "title": "Reliance Consumer Products expands Brylcreem into wider men’s grooming categories",
-   "url": "https://www.medianews4u.com/reliance-consumer-products-expands-brylcreem-into-wider-mens-grooming-categories/",
-   "date": "2026-12-07T03:54:49+00:00",
-   "excerpt": "Bengaluru: Reliance Consumer Products Limited (RCPL), the FMCG arm of Reliance Industries Limited, is expanding the portfolio of men’s grooming brand Brylcreem beyond hair styling,…"
+   "title": "How to Estimate Your Personal Loan EMI",
+   "url": "https://www.medianews4u.com/how-to-estimate-your-personal-loan-emi/",
+   "date": "2026-12-08T07:22:50+00:00",
+   "excerpt": "A personal loan may seem manageable when you look at the amount you need, but have you considered how much you will repay every month…"
   },
   {
-   "id": "6fdebec2b7a0",
+   "id": "dadeefa9c747",
+   "source": "Social Samosa",
+   "region": "india",
+   "weight": 2,
+   "title": "Mark Buntz rejoins Gemological Institute of America as SVP and CMO",
+   "url": "https://www.socialsamosa.com/industry-updates/mark-buntz-rejoin-gemological-institute-of-america-svp-cmo-12876329",
+   "date": "2026-12-08T07:14:30+00:00",
+   "excerpt": "The Gemological Institute of America (GIA) has appointed Mark Buntz as Senior Vice President and Chief Marketing Officer. He will be based at the Institute’s…"
+  },
+  {
+   "id": "531cef5ecd1b",
+   "source": "afaqs",
+   "region": "india",
+   "weight": 2,
+   "title": "TAM Media Research partners Sensori.Ai to decode consumer behaviour",
+   "url": "https://www.afaqs.com/news/advertising/tam-media-research-partners-tam-media-research-partners-sensoriai-to-decode-consumer-behaviourto-decode-consumer-behaviour-12876308",
+   "date": "2026-12-08T07:13:05+00:00",
+   "excerpt": "TAM Media Research and Sensori.Ai have signed a memorandum of understanding (MoU) to collaborate across the consumer packaged goods (CPG) and media sectors. The partnership…"
+  },
+  {
+   "id": "f8b977193ca1",
+   "source": "YourStory",
+   "region": "india",
+   "weight": 1,
+   "title": "Navi raises additional $100M from Elevation Capital, Prosus",
+   "url": "https://yourstory.com/2026/12/navi-raises-additional-usd-100m-from-elevation-capital-prosus",
+   "date": "2026-12-08T07:12:00+00:00",
+   "excerpt": "The round comes after the initial investment of $100 million in August, Navi's first institutional capital raise."
+  },
+  {
+   "id": "31e026c8778f",
    "source": "Inc42",
    "region": "india",
    "weight": 1,
-   "title": "Atomberg’s IPO To Open On December 11, Fresh Issue Cut To ₹425 Cr",
-   "url": "https://inc42.com/buzz/atombergs-ipo-to-open-on-december-11-fresh-issue-cut-to-%e2%82%b9425-cr/",
-   "date": "2026-12-07T03:53:59+00:00",
-   "excerpt": "Consumer appliances company Atomberg will open its IPO on Friday, joining a busy week for new-age tech IPOs that also…"
+   "title": "TK Kurien To Step Down As Premji Invest CEO, CFO Ravi Kiran Vadapally To Succeed",
+   "url": "https://inc42.com/buzz/tk-kurien-to-step-down-as-premji-invest-ceo-cfo-ravi-kiran-vadapally-to-succeed/",
+   "date": "2026-12-08T07:09:09+00:00",
+   "excerpt": "Premji Invest CEO and managing partner TK Kurien will step down after nearly a decade at the helm, with CFO…"
   },
   {
-   "id": "3f0a58820b24",
-   "source": "Inc42",
+   "id": "42e8d77c8fbf",
+   "source": "Social Samosa",
    "region": "india",
-   "weight": 1,
-   "title": "OYO Parent PRISM Sets ₹12-13 IPO Price Band, Eyes ₹23,000 Cr Valuation",
-   "url": "https://inc42.com/buzz/oyo-parent-prism-sets-%e2%82%b912-13-ipo-price-band-eyes-%e2%82%b923000-cr-valuation/",
-   "date": "2026-12-07T03:49:28+00:00",
-   "excerpt": "Hospitality major OYO’s parent PRISM has fixed a price band of ₹12-₹13 per share for its ₹3,350 Cr IPO, targeting…"
+   "weight": 2,
+   "title": "Knya appoints Nishit Salian as Head of Technology",
+   "url": "https://www.socialsamosa.com/industry-updates/knya-nishit-salian-head-of-technology-12876212",
+   "date": "2026-12-08T07:05:20+00:00",
+   "excerpt": "Knya has appointed Nishit Salian as its first Head of Technology. He will oversee the company's technology and data strategy, focusing on integrating its digital…"
   },
   {
-   "id": "c6e9aeb801db",
+   "id": "d9040a5cf384",
+   "source": "Social Samosa",
+   "region": "india",
+   "weight": 2,
+   "title": "Pocket Entertainment expands Vineet Singh’s role to Chief Corporate Affairs & Public Policy Officer",
+   "url": "https://www.socialsamosa.com/industry-updates/pocket-entertainment-vineet-singh-chief-corporate-affairs-and-public-policy-officer-12876248",
+   "date": "2026-12-08T07:04:59+00:00",
+   "excerpt": "Pocket Entertainment, the company behind Pocket FM, has elevated Vineet Singh to Chief Corporate Affairs and Public Policy Officer, expanding his responsibilities to include corporate…"
+  },
+  {
+   "id": "bb38dc587f2b",
+   "source": "afaqs",
+   "region": "india",
+   "weight": 2,
+   "title": "Pocket Entertainment elevates Vineet Singh to Chief Corporate Affairs",
+   "url": "https://www.afaqs.com/people-spotting/pocket-entertainment-elevates-vineet-singh-to-chief-corporate-affairs-12876075",
+   "date": "2026-12-08T06:54:09+00:00",
+   "excerpt": "Pocket Entertainment, the global entertainment company behind Pocket FM, today announced the elevation of Vineet Singh to chief corporate affairs and public policy officer, expanding…"
+  },
+  {
+   "id": "947d3d142992",
    "source": "MediaNews4U",
    "region": "india",
    "weight": 1,
-   "title": "Omnicom Advertising Asia launches AI-powered micro-series challenge with Leonardo.ai, TikTok",
-   "url": "https://www.medianews4u.com/omnicom-advertising-asia-launches-ai-powered-micro-series-challenge-with-leonardo-ai-tiktok/",
-   "date": "2026-12-07T03:46:45+00:00",
-   "excerpt": "Mumbai: Omnicom Advertising Asia has rolled out a new creative initiative, the 'Micro-series Challenge', bringing together talent from its BBDO, McCann and TBWA networks across…"
+   "title": "Hawky launches Singularity to help performance marketers build Agentic AI systems",
+   "url": "https://www.medianews4u.com/hawky-launches-singularity-to-help-performance-marketers-build-agentic-ai-systems/",
+   "date": "2026-12-08T06:48:30+00:00",
+   "excerpt": "Bengaluru: Hawky, an AI-native martech company, has announced the launch of Singularity, a platform that enables performance marketers to build customised AI agentic systems using…"
+  },
+  {
+   "id": "3cead77da84e",
+   "source": "YourStory",
+   "region": "india",
+   "weight": 1,
+   "title": "PrettyJobs uses video and AI to rank candidates, leaving hiring decisions to recruiters",
+   "url": "https://yourstory.com/2026/12/prettyjobs-uses-video-and-ai-to-rank-candidates-leaving-hiring-decisions-to-recruiters",
+   "date": "2026-12-08T06:44:21+00:00",
+   "excerpt": "Founded by Rahul Manuja, Dubai-based HRtech startup PrettyJobs combines video introductions with AI-assisted recruitment, giving employers insights into candidates without automating selection or rejection. Dubai-based…"
+  },
+  {
+   "id": "c5e500907088",
+   "source": "MediaNews4U",
+   "region": "india",
+   "weight": 1,
+   "title": "SocialTAG bags influencer marketing mandate for Topview’s Seedance 2.5 vs WAN 3.0 Campaign",
+   "url": "https://www.medianews4u.com/socialtag-bags-influencer-marketing-mandate-for-topviews-seedance-2-5-vs-wan-3-0-campaign/",
+   "date": "2026-12-08T06:43:41+00:00",
+   "excerpt": "Mumbai: SocialTAG, a new-age media company working at the intersection of AI, technology, design brands and creators, has secured the influencer marketing mandate for Topview’s…"
+  },
+  {
+   "id": "06cce66a15f3",
+   "source": "MediaNews4U",
+   "region": "india",
+   "weight": 1,
+   "title": "JetSynthesys names Sachin Tendulkar as Corporate Brand Ambassador to drive global growth",
+   "url": "https://www.medianews4u.com/jetsynthesys-names-sachin-tendulkar-as-corporate-brand-ambassador-to-drive-global-growth/",
+   "date": "2026-12-08T06:33:51+00:00",
+   "excerpt": "Pune: JetSynthesys, a global digital entertainment and technology company, has announced cricket legend and entrepreneur Sachin Tendulkar as its Corporate Brand Ambassador, marking a new…"
+  },
+  {
+   "id": "151925fd34ef",
+   "source": "Social Samosa",
+   "region": "india",
+   "weight": 2,
+   "title": "YouTube rolls out Insights tool for advertisers, expands audience & trend analysis tools",
+   "url": "https://www.socialsamosa.com/news-2/youtube-insights-tool-advertisers-expands-audience-trend-analysis-tools-12876084",
+   "date": "2026-12-08T06:25:36+00:00",
+   "excerpt": "YouTube has introduced YouTube Insights, an updated version of its Insights Finder tool, to help advertisers analyse platform trends, creator-led conversations, audience interests and brand…"
+  },
+  {
+   "id": "b541cbbfaf80",
+   "source": "Inc42",
+   "region": "india",
+   "weight": 1,
+   "title": "Sachin Bansal’s Navi Bags $100 Mn From Elevation Capital, Prosus",
+   "url": "https://inc42.com/buzz/sachin-bansals-navi-bags-100-mn-from-elevation-capital-prosus/",
+   "date": "2026-12-08T06:14:15+00:00",
+   "excerpt": "Sachin Bansal-led fintech startup Navi has raised an additional $100 Mn in a Series B funding round led by Elevation…"
+  },
+  {
+   "id": "303e674c7941",
+   "source": "Inc42",
+   "region": "india",
+   "weight": 1,
+   "title": "60 Funds, $10.2 Bn: Deeptech, AI Emerge As Clear Favourites in 2026",
+   "url": "https://inc42.com/buzz/60-funds-10-2-bn-deeptech-ai-emerge-as-clear-favourites-in-2026/",
+   "date": "2026-12-08T06:13:06+00:00",
+   "excerpt": "In 2026, India’s startup investment landscape saw 60 funds and investment vehicles launched or reach fundraising milestones, with a combined…"
+  },
+  {
+   "id": "76ad0abe3b90",
+   "source": "afaqs",
+   "region": "india",
+   "weight": 2,
+   "title": "Zurich Kotak spotlights everyday customer needs in new campaign",
+   "url": "https://www.afaqs.com/news/advertising/zurich-kotak-spotlights-everyday-customer-needs-in-new-campaign-12876026",
+   "date": "2026-12-08T06:12:24+00:00",
+   "excerpt": "Zurich Kotak General Insurance has launched a new brand campaign, ‘We don’t just cover, we care’, featuring a recurring ‘Helping Hand’ to represent the company's…"
+  },
+  {
+   "id": "ea598f84c89c",
+   "source": "Inc42",
+   "region": "india",
+   "weight": 1,
+   "title": "Shravin Bharti Mittal’s Unbound Closes $200 Mn Fund III For AI, Fintech Bets",
+   "url": "https://inc42.com/buzz/shravin-bharti-mittals-unbound-closes-200-mn-fund-iii-for-ai-fintech-bets/",
+   "date": "2026-12-08T06:03:45+00:00",
+   "excerpt": "Growth investment firm Unbound, founded by Bharti Global MD Shravin Bharti Mittal, has closed its third fund at $200 Mn…"
+  },
+  {
+   "id": "ca0799068c70",
+   "source": "Social Samosa",
+   "region": "india",
+   "weight": 2,
+   "title": "FACT Software partners with POMO to use agentic AI for CXO Tower's market expansion",
+   "url": "https://www.socialsamosa.com/industry-updates/fact-software-partners-pomo-use-agentic-ai-cxo-tower-market-expansion-12874017",
+   "date": "2026-12-08T05:55:32+00:00",
+   "excerpt": "FACT Software Group has partnered with AI-powered marketing intelligence platform POMO to support the growth of its CXO Tower for the Tally product in India…"
+  },
+  {
+   "id": "c9776faef5d7",
+   "source": "MediaNews4U",
+   "region": "india",
+   "weight": 1,
+   "title": "Ad spends have gone through the roof, creative quality has gone to the gutter: Mohammed Khan",
+   "url": "https://www.medianews4u.com/ad-spends-have-gone-through-the-roof-creative-quality-has-gone-to-the-gutter-mohammed-khan/",
+   "date": "2026-12-08T05:53:31+00:00",
+   "excerpt": "Mumbai: Indian advertising is witnessing an exponential rise in media investments, but the quality of creative work has not kept pace. In fact, the relationship…"
+  },
+  {
+   "id": "38bf3d5ec45d",
+   "source": "MediaNews4U",
+   "region": "india",
+   "weight": 1,
+   "title": "Network18 Launches a 360 degree campaign celebrating its unmatched dominance across India’s news ecosystem",
+   "url": "https://www.medianews4u.com/network18-launches-a-360-degree-campaign-celebrating-its-unmatched-dominance-across-indias-news-ecosystem/",
+   "date": "2026-12-08T05:51:03+00:00",
+   "excerpt": "Mumbai: Network18 has unveiled its new campaign through a striking presence across TV, digital, print, trade and social media platforms, showcasing network’s stellar performance and…"
+  },
+  {
+   "id": "7105702e922b",
+   "source": "MediaNews4U",
+   "region": "india",
+   "weight": 1,
+   "title": "The Profitability Challenge: Why India’s Advertising Agencies Need to Look Beyond Revenue Growth",
+   "url": "https://www.medianews4u.com/the-profitability-challenge-why-indias-advertising-agencies-need-to-look-beyond-revenue-growth/",
+   "date": "2026-12-08T05:48:59+00:00",
+   "excerpt": "India’s advertising industry is growing, but is that growth translating into healthier businesses for its agencies? The Pitch Madison Advertising Report 2026 estimates that advertising…"
+  },
+  {
+   "id": "8315bb07a61e",
+   "source": "afaqs",
+   "region": "india",
+   "weight": 2,
+   "title": "Saipriya Iyer moves from WPP to Omnicom Media",
+   "url": "https://www.afaqs.com/people-spotting/saipriya-iyer-moves-from-wpp-to-omnicom-media-12875938",
+   "date": "2026-12-08T05:47:09+00:00",
+   "excerpt": "Saipriya Iyer has joined Omnicom Media as senior director. She shared the update in a LinkedIn post, stating, \"New chapter, new energy! I'm thrilled to…"
+  },
+  {
+   "id": "0f122e9283d5",
+   "source": "YourStory",
+   "region": "india",
+   "weight": 1,
+   "title": "Peak XV launches Future Founders Fellowship for aspiring student entrepreneurs",
+   "url": "https://yourstory.com/2026/12/peak-xv-launches-future-founders-fellowship-for-aspiring-student-entrepreneurs",
+   "date": "2026-12-08T05:43:27+00:00",
+   "excerpt": "The inaugural cohort of 12 students was selected from IIT Delhi, IIT Bombay, IIT Madras, IIT Kanpur, IIT Kharagpur, and BITS Pilani's Pilani campus. The…"
+  },
+  {
+   "id": "5923179a9018",
+   "source": "Social Samosa",
+   "region": "india",
+   "weight": 2,
+   "title": "Nielsen announces new organisational structure with four businesses under parent company",
+   "url": "https://www.socialsamosa.com/industry-updates/nielsen-announces-new-organisational-structure-four-businesses-parent-company-12875891",
+   "date": "2026-12-08T05:41:40+00:00",
+   "excerpt": "Nielsen Holdings has announced a new organisational structure that will bring four businesses - Nielsen, DV (formerly DoubleVerify), Gracenote and Jascent, a newly formed AI-focused…"
+  },
+  {
+   "id": "ba6a2866d3b1",
+   "source": "Inc42",
+   "region": "india",
+   "weight": 1,
+   "title": "The Paradox Of India’s Lab-Grown Diamond Boom",
+   "url": "https://inc42.com/features/the-paradox-of-indias-lab-grown-diamond-boom/",
+   "date": "2026-12-08T05:30:06+00:00",
+   "excerpt": "In 2018, British luxury fashion house Burberry made headlines after setting fire to £28.6 Mn worth of unsold merchandise rather…"
+  },
+  {
+   "id": "02f19be43bae",
+   "source": "Social Samosa",
+   "region": "india",
+   "weight": 2,
+   "title": "TAM Media Research partners with Sensori.Ai to explore neuroscience-led consumer insights",
+   "url": "https://www.socialsamosa.com/industry-updates/tam-media-research-partners-sensori-ai-explore-neuroscience-led-consumer-insights-12875858",
+   "date": "2026-12-08T05:23:17+00:00",
+   "excerpt": "Sensori.Ai and TAM Media Research have announced a partnership, signing a memorandum of understanding (MoU) to explore collaboration across the consumer packaged goods (CPG) and…"
+  },
+  {
+   "id": "8e255d23a930",
+   "source": "afaqs",
+   "region": "india",
+   "weight": 2,
+   "title": "HDFC Mutual Fund appoints Rohini Kute as head of corporate communications",
+   "url": "https://www.afaqs.com/corporate-communications-and-pr/hdfc-mutual-fund-appoints-rohini-kute-as-head-of-corporate-communications-12875832",
+   "date": "2026-12-08T05:19:24+00:00",
+   "excerpt": "Rohini Kute has joined HDFC Mutual Fund as head of corporate communications. She shared the update in a LinkedIn post, stating: \"Today I began my…"
+  },
+  {
+   "id": "6e99c7a8cf47",
+   "source": "afaqs",
+   "region": "india",
+   "weight": 2,
+   "title": "Nielsen unveils new structure with four businesses under Nielsen Co.",
+   "url": "https://www.afaqs.com/news/mktg/nielsen-unveils-new-structure-with-four-businesses-under-nielsen-co-12875789",
+   "date": "2026-12-08T05:08:53+00:00",
+   "excerpt": "Nielsen Holdings has announced a new organisational structure, bringing four businesses- Nielsen, DV (formerly DoubleVerify), Gracenote and Jascent under a parent company called Nielsen Co.…"
+  },
+  {
+   "id": "4bfbf723ef15",
+   "source": "Meta Newsroom",
+   "region": "global",
+   "weight": 3,
+   "title": "Introducing Scam Alert on WhatsApp",
+   "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+   "date": "2026-12-08T05:00:30+00:00",
+   "excerpt": "We’re adding another layer of protection to WhatsApp with Scam Alert, a feature that warns you when a message may be a scam."
+  },
+  {
+   "id": "16df1d5667e6",
+   "source": "YourStory",
+   "region": "india",
+   "weight": 1,
+   "title": "Razorpay powers 85% of India’s unicorns, since before they were part of the billion-dollar club",
+   "url": "https://yourstory.com/2026/12/razorpay-powers-85-of-indias-unicorns-since-before-they-were-part-of-the-billion-dollar-club-",
+   "date": "2026-12-08T04:19:51+00:00",
+   "excerpt": "Razorpay powers 85% of India’s unicorns, since before they were part of the billion-dollar club On the Fintech Leaders podcast, Razorpay Co-founder and CEO Harshil…"
+  },
+  {
+   "id": "99b51b9c854e",
+   "source": "ET BrandEquity",
+   "region": "india",
+   "weight": 2,
+   "title": "Digital Influence on Young Adults: Part 3",
+   "url": "https://brandequity.economictimes.indiatimes.com/news/marketing/digital-influence-on-young-adults-part-3/136547535",
+   "date": "2026-12-08T04:17:46+00:00",
+   "excerpt": "Digital media significantly shapes the purchasing choices of young adults, with its impact being distinctly different across various products. While online platforms play a crucial…"
+  },
+  {
+   "id": "127828ef66ea",
+   "source": "Inc42",
+   "region": "india",
+   "weight": 1,
+   "title": "Exclusive: Firstclub Eyes $100 Mn Round At Over $500 Mn Valuation, Naver Set To Invest",
+   "url": "https://inc42.com/buzz/exclusive-firstclub-eyes-100-mn-round-doubles-valuation-to-500-mn-plus-naver-to-join/",
+   "date": "2026-12-08T04:16:34+00:00",
+   "excerpt": "Quality grocery and quick commerce startup Firstclub is in talks to raise around $100 Mn at a valuation of over…"
+  },
+  {
+   "id": "d0257775c6af",
+   "source": "Inc42",
+   "region": "india",
+   "weight": 1,
+   "title": "Atomberg Sets ₹120-₹127 IPO Price Band, Eyes $752 Mn Valuation",
+   "url": "https://inc42.com/buzz/atomberg-sets-%e2%82%b9120-%e2%82%b9127-ipo-price-band-eyes-752-mn-valuation/",
+   "date": "2026-12-08T04:09:53+00:00",
+   "excerpt": "Consumer appliances maker Atomberg Technologies has fixed the price band for its IPO at ₹120-127 per share, targeting a post-issue…"
+  },
+  {
+   "id": "cc70e4559c5f",
+   "source": "ET BrandEquity",
+   "region": "india",
+   "weight": 2,
+   "title": "Snapdeal’s pivot, repivot and the business it is trying to save",
+   "url": "https://brandequity.economictimes.indiatimes.com/news/business-of-brands/snapdeals-pivot-repivot-and-the-business-it-is-trying-to-save/136547323",
+   "date": "2026-12-08T04:06:27+00:00",
+   "excerpt": "Snapdeal CEO Achint Setia says staying focused and resisting the temptation to chase every opportunity has been key to navigating a market dominated by deep-pocketed…"
+  },
+  {
+   "id": "b8c9ed004f51",
+   "source": "ET BrandEquity",
+   "region": "india",
+   "weight": 2,
+   "title": "We need to make advertising popular again: Les Binet",
+   "url": "https://brandequity.economictimes.indiatimes.com/news/research/advertising/we-need-to-make-advertising-popular-again-les-binet/136547016",
+   "date": "2026-12-08T03:58:03+00:00",
+   "excerpt": "The marketing effectiveness expert on why chasing ROI can hurt profitability, the importance of balancing brand building with sales activation, and why AI should raise…"
+  },
+  {
+   "id": "cb0f7755cf0a",
+   "source": "afaqs",
+   "region": "india",
+   "weight": 2,
+   "title": "The new share of voice: How brands can measure visibility across AI platforms",
+   "url": "https://www.afaqs.com/ai-search-lab/the-new-share-of-voice-how-brands-can-measure-visibility-across-ai-platforms-12875582",
+   "date": "2026-12-08T03:39:41+00:00",
+   "excerpt": "Ask ChatGPT to recommend a business banking platform. Ask Gemini to compare health insurance providers. Ask Perplexity which enterprise software solutions are worth considering. The…"
+  },
+  {
+   "id": "3d7630c687f5",
+   "source": "YourStory",
+   "region": "india",
+   "weight": 1,
+   "title": "Ladakh launches Rs 100 Cr startup fund, targets 200 ventures annually",
+   "url": "https://yourstory.com/2026/12/ladakh-launches-rs-100-cr-startup-fund-targets-200-ventures-annually",
+   "date": "2026-12-08T03:30:00+00:00",
+   "excerpt": "Ladakh’s Startup Policy 2026 proposes a Rs 100 crore fund to support over 200 startups annually, with at least 30% expected to be women-led."
+  },
+  {
+   "id": "6b70b746b5a7",
+   "source": "afaqs",
+   "region": "india",
+   "weight": 2,
+   "title": "ASCI proposes new evidence requirements for health claims in F&B ads",
+   "url": "https://www.afaqs.com/news/advertising/asci-proposes-new-evidence-requirements-for-health-claims-in-fb-ads-12875442",
+   "date": "2026-12-08T02:34:05+00:00",
+   "excerpt": "The Advertising Standards Council of India (ASCI) has released draft revisions to its self-regulatory guidelines for food and beverage (F&B) advertising. The draft sets out…"
+  },
+  {
+   "id": "776778600f05",
+   "source": "Social Samosa",
+   "region": "india",
+   "weight": 2,
+   "title": "The cherry can't carry the cake: Inside Ferrero India's marketing math",
+   "url": "https://www.socialsamosa.com/marketing-shorts/ferrero-india-marketing-math-12875342",
+   "date": "2026-12-08T02:30:37+00:00",
+   "excerpt": "Ask Zoher Kapuswala how Ferrero evaluates a marketing plan, and he reaches for a cake. \"You have a sponge which is your base plan, like…"
+  },
+  {
+   "id": "87e98d25c499",
+   "source": "Social Samosa",
+   "region": "india",
+   "weight": 2,
+   "title": "In 2026, advertisers began treating India as more than one audience",
+   "url": "https://www.socialsamosa.com/experts-speak/in-2026-advertisers-began-treating-india-more-than-one-audience-12874155",
+   "date": "2026-12-08T02:30:37+00:00",
+   "excerpt": "India’s advertising landscape has long incorporated regional languages, festivals, local celebrities and cultural references into brand communication. However, in 2026, regionalisation appeared to move beyond…"
+  },
+  {
+   "id": "5d8f1318d9c1",
+   "source": "Inc42",
+   "region": "india",
+   "weight": 1,
+   "title": "Flipkart’s Year Of Reset, Layoffs In 2026 & More",
+   "url": "https://inc42.com/buzz/flipkarts-year-of-reset-layoffs-in-2026-more/",
+   "date": "2026-12-08T02:30:17+00:00",
+   "excerpt": "Flipkart’s Reset In 2026 Flipkart is ending 2026 on an uncertain note. The year saw the ouster of its long-time…"
+  },
+  {
+   "id": "7059eec70df8",
+   "source": "YourStory",
+   "region": "india",
+   "weight": 1,
+   "title": "OYO parent PRISM sets Rs 3,350-crore IPO for Dec 11; AU Small Finance Bank bags $100M for climate bets",
+   "url": "https://yourstory.com/2026/12/oyo-parent-prism-rs-3350-crore-ipo-dec-11au-small-finance-bank-100m-climate-bets",
+   "date": "2026-12-08T02:00:00+00:00",
+   "excerpt": "PRISM has nearly halved the IPO size to Rs 3,350 crore from the earlier Rs 6,650 crore, primarily due to strong cash generation and improving…"
+  },
+  {
+   "id": "4486db6abf9a",
+   "source": "Inc42",
+   "region": "india",
+   "weight": 1,
+   "title": "Skyroot’s Breakout Year: From Vikram-1 To Unicorn Club",
+   "url": "https://inc42.com/features/skyroots-breakout-year-from-vikram-1-to-unicorn-club/",
+   "date": "2026-12-08T01:30:21+00:00",
+   "excerpt": "“Reaching orbit on the maiden flight of a new launch vehicle is extraordinarily rare. Even SpaceX only reached orbit on…"
+  },
+  {
+   "id": "768177c786c9",
+   "source": "Inc42",
+   "region": "india",
+   "weight": 1,
+   "title": "ARKLE Energy Nets ₹20 Cr To Expand Battery Production",
+   "url": "https://inc42.com/buzz/arkle-energy-nets-%e2%82%b920-cr-to-expand-battery-production/",
+   "date": "2026-12-08T00:30:25+00:00",
+   "excerpt": "Hyderabad-based deeptech startup ARKLE Energy has raised ₹20 Cr ($2.2 Mn) in a seed funding round co-led by Gruhas and…"
+  },
+  {
+   "id": "a973a6f19ba1",
+   "source": "Inc42",
+   "region": "india",
+   "weight": 1,
+   "title": "Mela Ventures Announces First Close Of Fund II At ₹440 Cr",
+   "url": "https://inc42.com/buzz/mela-ventures-announces-first-close-of-fund-ii-at-%e2%82%b9440-cr/",
+   "date": "2026-12-08T00:30:10+00:00",
+   "excerpt": "Deeptech focused VC firm Mela Ventures announced the first close of its second fund, MV Core Tech Fund II, at…"
+  },
+  {
+   "id": "33e133f31595",
+   "source": "Inc42",
+   "region": "india",
+   "weight": 1,
+   "title": "Cortex To Invest ₹60,000 Cr To Build AI Data Centres In Maharashtra",
+   "url": "https://inc42.com/buzz/cortex-to-invest-%e2%82%b960000-cr-to-build-ai-data-centres-in-maharashtra/",
+   "date": "2026-12-07T22:55:43+00:00",
+   "excerpt": "Cortex Datacenters, a subsidiary of The Chatterjee Group (TCG), has announced a commitment of ₹60,000 Cr to build AI data…"
+  },
+  {
+   "id": "a71856fb36bc",
+   "source": "Search Engine Journal",
+   "region": "global",
+   "weight": 2,
+   "title": "Google Ads To Pause Shopping Ads In Italy On December 16",
+   "url": "https://www.searchenginejournal.com/google-ads-to-pause-shopping-ads-in-italy-on-december-16/600529/",
+   "date": "2026-12-07T20:58:04+00:00",
+   "excerpt": "Google will pause Shopping ads in Italy on December 16. See which placements are affected and what retailers can still run before Christmas."
+  },
+  {
+   "id": "998711d04720",
+   "source": "Search Engine Roundtable",
+   "region": "global",
+   "weight": 2,
+   "title": "Unified Pricing View In Google Merchant Center",
+   "url": "https://www.seroundtable.com/google-merchant-center-unified-pricing-view-42706.html",
+   "date": "2026-12-07T20:22:00+00:00",
+   "excerpt": "Google Merchant Center is rolling out a new Unified Pricing View that shows you a centralized dashboard pricing strategy across Google. Google said this allows…"
+  },
+  {
+   "id": "8d7cd3e41877",
+   "source": "Search Engine Roundtable",
+   "region": "global",
+   "weight": 2,
+   "title": "Google Shares A Notification Over Blocking Googlebot With HTTP 403",
+   "url": "https://www.seroundtable.com/google-notification-blocking-googlebot-http-403-42705.html",
+   "date": "2026-12-07T20:05:00+00:00",
+   "excerpt": "John Mueller from Google shared an example notification his team may send a site that is blocking Google, specifically blocking Googlebot with HTTP 403 headers.…"
+  },
+  {
+   "id": "8a8ccc5e9983",
+   "source": "Search Engine Journal",
+   "region": "global",
+   "weight": 2,
+   "title": "Forget Google Zero, The Real Threat Is Discover Zero",
+   "url": "https://www.searchenginejournal.com/forget-google-zero-the-real-threat-is-discover-zero/600114/",
+   "date": "2026-12-07T20:00:30+00:00",
+   "excerpt": "Discover traffic is diminishing in mature markets, and AI will take most of what's left. Treat it as bonus traffic and build reader loyalty instead."
+  },
+  {
+   "id": "a75932bf2bd2",
+   "source": "Search Engine Journal",
+   "region": "global",
+   "weight": 2,
+   "title": "More Than Half Of Shoppers Used AI On Black Friday – But AI Agents Only Placed 1 Order In 6,150",
+   "url": "https://www.searchenginejournal.com/more-than-half-of-shoppers-used-ai-on-black-friday-but-ai-agents-only-placed-1-order-in-6150/600426/",
+   "date": "2026-12-07T18:00:44+00:00",
+   "excerpt": "About 30 Black Friday AI shopping numbers line up like a ladder. Every step down, from choosing to buying, the number gets smaller."
+  },
+  {
+   "id": "89ce5f0901cb",
+   "source": "Search Engine Roundtable",
+   "region": "global",
+   "weight": 2,
+   "title": "Google Search Console Precision Improvements In Branded Query Classification",
+   "url": "https://www.seroundtable.com/google-search-console-improvements-in-branded-query-classification-42704.html",
+   "date": "2026-12-07T17:38:00+00:00",
+   "excerpt": "You may see a decrease in clicks and impressions when filtering to branded queries starting from December 5, 2026, due to \"precision improvements in branded…"
+  },
+  {
+   "id": "3d3751e97066",
+   "source": "Meta Newsroom",
+   "region": "global",
+   "weight": 3,
+   "title": "Learn How to Make Your Posts Go Further on Threads",
+   "url": "https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads/",
+   "date": "2026-12-07T16:30:02+00:00",
+   "excerpt": "We're sharing an overview of how posts get recommended on Threads, with practical guidance to help your posts find an audience."
+  },
+  {
+   "id": "1e9aa98688d4",
+   "source": "Search Engine Roundtable",
+   "region": "global",
+   "weight": 2,
+   "title": "Bing Search Hanukkah Dreidel Game",
+   "url": "https://www.seroundtable.com/bing-hanukkah-dreidel-game-42702.html",
+   "date": "2026-12-07T16:20:00+00:00",
+   "excerpt": "If you search for Hanukkah on Bing, you will get this fun interactive dreidel game that you can spin. Google has its Menorah for the…"
+  },
+  {
+   "id": "9492e2eb14fd",
+   "source": "YourStory",
+   "region": "india",
+   "weight": 1,
+   "title": "Shravin Bharti Mittal-founded Unbound raises $200M in Fund III",
+   "url": "https://yourstory.com/2026/12/shravin-bharti-mittal-founded-unbound-raises-200-million-in-fund-iii",
+   "date": "2026-12-07T15:52:19+00:00",
+   "excerpt": "Unbound will invest in companies in the spaces of enterprise AI and fintech spanning India, United States."
+  },
+  {
+   "id": "0c790da5d73f",
+   "source": "Search Engine Roundtable",
+   "region": "global",
+   "weight": 2,
+   "title": "Report: $130 Billion Public Company Dropped Out Of Google Search Over Tech Issue?",
+   "url": "https://www.seroundtable.com/billion-dollar-google-penalty-42701.html",
+   "date": "2026-12-07T15:52:00+00:00",
+   "excerpt": "The SEO community is buzzing about a $130 billion company named Fortinet that has reportedly been hit by a Google Search penalty, a manual action,…"
+  },
+  {
+   "id": "230c0aa3078c",
+   "source": "YourStory",
+   "region": "india",
+   "weight": 1,
+   "title": "Accenture fires Americas CEO for employee relationship, Manish Sharma to take over the role",
+   "url": "https://yourstory.com/2026/12/accenture-fires-americas-ceo-for-employee-relationship-manish-sharma",
+   "date": "2026-12-07T15:49:34+00:00",
+   "excerpt": "Accenture dismissed Americas CEO John Walsh for his failure to disclose personal relationship with an employee which is a violation of company’s policy."
+  },
+  {
+   "id": "3beaebaf0ff6",
+   "source": "Search Engine Journal",
+   "region": "global",
+   "weight": 2,
+   "title": "Before You Finalize Your 2027 Search Plan, Join Us [Free Event]",
+   "url": "https://www.searchenginejournal.com/what-belongs-in-your-2027-ai-search-plan-free-sej-live-event/599745/",
+   "date": "2026-12-07T15:41:51+00:00",
+   "excerpt": "Join SEJ's Newsroom, December 9, to decide what to keep in your AI search plan, what to fund in 2027, and how to measure results."
+  },
+  {
+   "id": "df3ea012284d",
+   "source": "Search Engine Journal",
+   "region": "global",
+   "weight": 2,
+   "title": "39% Of Advertisers Are Losing Search Query Data – 45% Are Gaining It, IAB Finds",
+   "url": "https://www.searchenginejournal.com/39-of-advertisers-are-losing-search-query-data-45-are-gaining-it-iab-finds/599927/",
+   "date": "2026-12-07T15:00:33+00:00",
+   "excerpt": "Check how much of your Google Ads spend you can tie to search terms as advertisers report both gains and losses in query data."
+  },
+  {
+   "id": "7501256eb0fc",
+   "source": "YouTube Official Blog",
+   "region": "global",
+   "weight": 2,
+   "title": "Chucky (MrBeast) on Dynamic Thumbnails, Video A/B, and the YouTube Algorithm",
+   "url": "https://blog.youtube/creator-and-artist-stories/chucky-mrbeast-dynamic-thumbnails-video-ab-youtube-algorithm/",
+   "date": "2026-12-07T15:00:00+00:00",
+   "excerpt": "MrBeast’s Chucky and YouTube’s Todd Beaupré explain how Dynamic Thumbnails and A/B testing optimize viewer engagement."
+  },
+  {
+   "id": "4db03cf5dd26",
+   "source": "Search Engine Roundtable",
+   "region": "global",
+   "weight": 2,
+   "title": "Daily Search Forum Recap: December 7, 2026",
+   "url": "https://www.seroundtable.com/recap-12-07-2026-42698.html",
+   "date": "2026-12-07T15:00:00+00:00",
+   "excerpt": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on…"
+  },
+  {
+   "id": "417ad1172a02",
+   "source": "YourStory",
+   "region": "india",
+   "weight": 1,
+   "title": "How Bout India uses human expertise to plan personalized trips where AI falls short",
+   "url": "https://yourstory.com/2026/11/how-bout-india-uses-human-expertise-plan-personalized-trips-where-ai-falls-short",
+   "date": "2026-12-07T14:23:34+00:00",
+   "excerpt": "By refusing the cookie‑cutter tour, Himanshu Maru and his co‑founders turned personalization into a moat, earning 970+ glowing reviews and a loyal global clientele. Himanshu…"
+  },
+  {
+   "id": "8591967bb565",
+   "source": "Meta Newsroom",
+   "region": "global",
+   "weight": 3,
+   "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
+   "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+   "date": "2026-12-07T14:00:55+00:00",
+   "excerpt": "From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts at Berlin’s…"
+  },
+  {
+   "id": "72d6b07456ee",
+   "source": "Social Samosa",
+   "region": "india",
+   "weight": 2,
+   "title": "Impulse Coffees announces new brand identity as IMPLSE",
+   "url": "https://www.socialsamosa.com/industry-updates/impulse-coffees-new-brand-identity-implse-12874521",
+   "date": "2026-12-07T13:15:24+00:00",
+   "excerpt": "Impulse Coffees has rebranded as IMPLSE after five years in business, dropping ‘Coffees’ from its name and the ‘U’ from Impulse as it expands beyond…"
+  },
+  {
+   "id": "14faae2f634e",
+   "source": "Search Engine Journal",
+   "region": "global",
+   "weight": 2,
+   "title": "The Week After Christmas Splits Retailers – 2 Years Of Data From 4 Brands",
+   "url": "https://www.searchenginejournal.com/the-week-after-christmas-splits-retailers-2-years-of-data-from-4-brands/596276/",
+   "date": "2026-12-07T13:00:26+00:00",
+   "excerpt": "Should you cut or keep search spend after Christmas? Store data from four ecommerce brands shows what separates them, and how to set budgets."
+  },
+  {
+   "id": "46ef77997f07",
+   "source": "Search Engine Roundtable",
+   "region": "global",
+   "weight": 2,
+   "title": "Google Discover Combats AI Slop & Eligibility Gate",
+   "url": "https://www.seroundtable.com/google-discover-ai-slop-eligibility-gate-42689.html",
+   "date": "2026-12-07T12:51:00+00:00",
+   "excerpt": "At the Google Search Central Live event in Zurich this past Friday, Google spoke about its efforts in preventing AI slop from showing up in…"
+  },
+  {
+   "id": "a9c5c8a80b13",
+   "source": "Search Engine Roundtable",
+   "region": "global",
+   "weight": 2,
+   "title": "Google Ads Are Coming To Gemini Suggests Google Job Posting",
+   "url": "https://www.seroundtable.com/google-ads-to-gemini-42692.html",
+   "date": "2026-12-07T12:41:00+00:00",
+   "excerpt": "For the past year or two, Google has repeatedly said it has no plans to bring ads to Gemini or the Gemini app. Well, that…"
+  },
+  {
+   "id": "0794dc9e51c7",
+   "source": "Search Engine Roundtable",
+   "region": "global",
+   "weight": 2,
+   "title": "OpenAI Tests More Visual ChatGPT Ads With Call-To-Action",
+   "url": "https://www.seroundtable.com/visual-chatgpt-ads-42697.html",
+   "date": "2026-12-07T12:31:00+00:00",
+   "excerpt": "OpenAI is testing more visual call-to-action ads with not just a single image but multiple images. Earlier, OpenAI announced \"new call-to-action added to single image…"
+  },
+  {
+   "id": "13846cfe7c8e",
+   "source": "Search Engine Roundtable",
+   "region": "global",
+   "weight": 2,
+   "title": "Google Ads Excluded Products Filter",
+   "url": "https://www.seroundtable.com/google-ads-filter-excluded-products-42687.html",
+   "date": "2026-12-07T12:21:00+00:00",
+   "excerpt": "Google Ads has a new feature for advertisers to quickly filter excluded products by (a) display excluded products or (b) hide excluded products. This should…"
+  },
+  {
+   "id": "34513ac182f1",
+   "source": "Search Engine Roundtable",
+   "region": "global",
+   "weight": 2,
+   "title": "Google Updates Crawling Errors, Sitemaps, Multi-Regional/Lingual Sites",
+   "url": "https://www.seroundtable.com/google-updates-seo-docs-42696.html",
+   "date": "2026-12-07T12:15:00+00:00",
+   "excerpt": "Google updated four of its search developer help documents this morning including the Troubleshoot Google Search crawling errors, Build and submit a sitemap, Managing multi-regional…"
+  },
+  {
+   "id": "ba41893ac9e3",
+   "source": "Search Engine Roundtable",
+   "region": "global",
+   "weight": 2,
+   "title": "Google Added googsrc=ai-uk To UK Google Search AI Features On Dec 1",
+   "url": "https://www.seroundtable.com/googsrc-ai-uk-42686.html",
+   "date": "2026-12-07T12:11:00+00:00",
+   "excerpt": "I keep getting messages from SEOs and site owners saying they are seeing googsrc=ai-uk in their logs and in the URL parameters of referrals from…"
+  },
+  {
+   "id": "a2306a1ac7a7",
+   "source": "Search Engine Journal",
+   "region": "global",
+   "weight": 2,
+   "title": "GA4 Data For ChatGPT Ads: What OpenAI Imports From Your Property",
+   "url": "https://www.searchenginejournal.com/ga4-data-for-chatgpt-ads-what-openai-imports-from-your-property/600406/",
+   "date": "2026-12-07T11:00:27+00:00",
+   "excerpt": "A ChatGPT Ads beta links GA4 to Ads Manager for attribution comparisons. Connecting shares aggregate reports, purchase revenue included, across traffic sources."
+  },
+  {
+   "id": "d801ae1e6902",
+   "source": "Search Engine Journal",
+   "region": "global",
+   "weight": 2,
+   "title": "Adding Stats & Quotes Barely Moved AI Citations, Study Finds",
+   "url": "https://www.searchenginejournal.com/adding-stats-quotes-barely-moved-ai-citations-study-finds/600401/",
+   "date": "2026-12-07T09:30:03+00:00",
+   "excerpt": "Researchers tested common GEO rewrites in a lab version of AI search. Adding statistics or quotes did little for citations, while targeted fixes did more."
+  },
+  {
+   "id": "18f3bc4f6e6e",
+   "source": "Search Engine Journal",
+   "region": "global",
+   "weight": 2,
+   "title": "Google Is Gradually Sunsetting Classic Explore In Google Trends",
+   "url": "https://www.searchenginejournal.com/google-trends-retiring-classic-explore/600392/",
+   "date": "2026-12-07T08:00:00+00:00",
+   "excerpt": "Google says it's gradually sunsetting classic Explore in Google Trends. The new page adds associated topics alongside quick comparisons and interactive maps."
+  },
+  {
+   "id": "ebb8de1b5d7e",
+   "source": "Search Engine Journal",
+   "region": "global",
+   "weight": 2,
+   "title": "Your Site-Wide AI CTR May Understate How Content Pages Do",
+   "url": "https://www.searchenginejournal.com/google-ai-ctr-vs-regular-ctr-by-page-type/600413/",
+   "date": "2026-12-07T06:30:48+00:00",
+   "excerpt": "AI CTR trailed regular results site-wide but beat them on the same pages for every page type but homepages."
+  },
+  {
+   "id": "5fcdea112e5c",
+   "source": "ET BrandEquity",
+   "region": "india",
+   "weight": 2,
+   "title": "India's ad market to grow 13.4% to $26 billion in 2027, social and retail media lead growth: WPP Media TYNY Report",
+   "url": "https://brandequity.economictimes.indiatimes.com/news/research/advertising/indias-ad-market-to-grow-13-4-to-26-billion-in-2027-social-and-retail-media-lead-growth-wpp-media-tyny-report/136515315",
+   "date": "2026-12-07T05:10:12+00:00",
+   "excerpt": "India is expected to remain among the world's fastest-growing advertising markets, with social media, retail media and digital out-of-home driving growth even as traditional television…"
   },
   {
    "id": "0341b460bf7a",
@@ -70,17 +880,7 @@
    "title": "One-year update on Meta’s compliance with Australia’s social media ban",
    "url": "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/",
    "date": "2026-12-07T03:33:51+00:00",
-   "excerpt": "From December 2025 to 30 November 2026, we removed access to more than 1.5 million Facebook and Instagram accounts in Australia that we assessed as…"
-  },
-  {
-   "id": "0c8850371e8a",
-   "source": "MediaNews4U",
-   "region": "india",
-   "weight": 1,
-   "title": "Gargi Mallick joins BenQ India to Lead Public Relations, Communications and Social Media",
-   "url": "https://www.medianews4u.com/gargi-mallick-joins-benq-india-to-lead-public-relations-communications-and-social-media/",
-   "date": "2026-12-07T03:32:16+00:00",
-   "excerpt": "Mumbai: BenQ India has named Gargi Mallick as its PR & Communications Manager, entrusting her with the responsibility of steering the brand's public relations, corporate…"
+   "excerpt": "Ahead of the first anniversary of Australia’s social media ban on 10 December, we’re sharing our latest account removal figures and the improvements we’ve made…"
   },
   {
    "id": "8d7817182e3e",
@@ -101,766 +901,6 @@
    "url": "https://brandequity.economictimes.indiatimes.com/news/marketing/cx-symposium-26-bandhan-bank-puts-customer-ownership-at-the-heart-of-cx-strategy/136513262",
    "date": "2026-12-07T03:14:00+00:00",
    "excerpt": "Under the leadership of MD and CEO Partha Pratim Sengupta, Bandhan Bank is evolving into a universal bank, placing customer trust and accountability at the…"
-  },
-  {
-   "id": "46516662dc1b",
-   "source": "ET BrandEquity",
-   "region": "india",
-   "weight": 2,
-   "title": "Trending Now: Brand SRK enters the creator economy",
-   "url": "https://brandequity.economictimes.indiatimes.com/news/media/trending-now-brand-srk-enters-the-creator-economy/136513353",
-   "date": "2026-12-07T03:10:10+00:00",
-   "excerpt": "Shah Rukh Khan's recent appearance at Meta's House of Instagram highlights his engagement with the creator ecosystem, aiming to extend his influence beyond traditional media.…"
-  },
-  {
-   "id": "90a5c5930cd1",
-   "source": "Inc42",
-   "region": "india",
-   "weight": 1,
-   "title": "Travelstack’s FabHotels Vs SaaS Conundrum",
-   "url": "https://inc42.com/features/travelstacks-fabhotels-vs-saas-conundrum/",
-   "date": "2026-12-07T02:33:01+00:00",
-   "excerpt": "Is Travelstack a hotel chain or a travel SaaS platform? That’s the central question as the parent company of FabHotels…"
-  },
-  {
-   "id": "1ec32ae2d353",
-   "source": "Social Samosa",
-   "region": "india",
-   "weight": 2,
-   "title": "Thyme's new film alerts how many cigarettes you breathe in through poor AQI",
-   "url": "https://www.socialsamosa.com/campaign-spot/thyme-new-film-cigarettes-you-breathe-through-poor-aqi-12866506",
-   "date": "2026-12-07T02:30:37+00:00",
-   "excerpt": "Before you start reading this article, I want you to find out how many cigarettes you have smoked today. How can you do so? Open…"
-  },
-  {
-   "id": "c9e7b2065fb3",
-   "source": "Social Samosa",
-   "region": "india",
-   "weight": 2,
-   "title": "Where should brands draw the line when AQI worsens?",
-   "url": "https://www.socialsamosa.com/experts-speak/where-should-brands-draw-the-line-when-aqi-worsens-12866235",
-   "date": "2026-12-07T02:30:37+00:00",
-   "excerpt": "Do you remember a Chyawanprash print ad from 2024 that claimed two spoons a day can protect the lungs from smog? It ran directly under…"
-  },
-  {
-   "id": "a3f08b9ec607",
-   "source": "Inc42",
-   "region": "india",
-   "weight": 1,
-   "title": "A Year Of Pink Slips: Startups And Global Tech Giants Trim Their Teams In 2026",
-   "url": "https://inc42.com/buzz/startup-workforce-reset-4000-jobs-gone-in-ai-adoption-business-resets-in-2026/",
-   "date": "2026-12-07T02:30:25+00:00",
-   "excerpt": "The year 2026 has been a stress test for India’s startup ecosystem. The sector spent most of the year navigating…"
-  },
-  {
-   "id": "02c6b2c3f31b",
-   "source": "Inc42",
-   "region": "india",
-   "weight": 1,
-   "title": "The Microdrama Script In 2026, Weekly Funding Rundown & More",
-   "url": "https://inc42.com/buzz/the-microdrama-script-in-2026-weekly-funding-rundown-more/",
-   "date": "2026-12-07T02:30:02+00:00",
-   "excerpt": "How AI Fuelled Microdramas In 2026 Microdramas became a $322 Mn business in India in 2026. Sitting at the centre…"
-  },
-  {
-   "id": "623c5d7f2f2d",
-   "source": "YourStory",
-   "region": "india",
-   "weight": 1,
-   "title": "Shantha Rangaswamy on building Indian women’s cricket; How 4baseCare uses cancer data to build diagnostic tests",
-   "url": "https://yourstory.com/2026/12/shantha-rangaswamy-indian-women-cricket-4basecare-cancer-data-diagnostic-tests",
-   "date": "2026-12-07T02:00:00+00:00",
-   "excerpt": "Shantha Rangaswamy, the first captain of the national women’s team, reflects on the evolution of women's cricket in India across 50 years. Bengaluru startup 4baseCare…"
-  },
-  {
-   "id": "c9ee66af4f36",
-   "source": "Inc42",
-   "region": "india",
-   "weight": 1,
-   "title": "Invest Tech Trackk Raises $8 Mn To Fuel Expansion",
-   "url": "https://inc42.com/buzz/invest-tech-trackk-raises-8-mn-to-fuel-expansion/",
-   "date": "2026-12-07T01:00:26+00:00",
-   "excerpt": "Gen Z-focused investing platform Trackk has raised $8 Mn in a Series A funding round led by Z47, with participation…"
-  },
-  {
-   "id": "ad552029335d",
-   "source": "YourStory",
-   "region": "india",
-   "weight": 1,
-   "title": "Gen Z investing platform Trackk raises $8M in Series A led by Z47",
-   "url": "https://yourstory.com/2026/12/gen-z-investing-platform-trackk-raises-series-a-led-by-z47",
-   "date": "2026-12-07T00:59:00+00:00",
-   "excerpt": "The round was led by Z47, and saw particiaption from Lightspeed, Info Edge Ventures, comedian Samay Raina, and Scapia's Anil Goteti."
-  },
-  {
-   "id": "98189338e2a5",
-   "source": "afaqs",
-   "region": "india",
-   "weight": 2,
-   "title": "Quick-commerce ad budgets are up—but where’s the money coming from?",
-   "url": "https://www.afaqs.com/news/mktg/quick-commerce-ad-budgets-are-upbut-wheres-the-money-coming-from-12871974",
-   "date": "2026-12-07T00:00:37+00:00",
-   "excerpt": "Quick commerce is fast becoming a fixture in brands' advertising and marketing plans. What began as a way to capture consumers at the point of…"
-  },
-  {
-   "id": "1753487ed013",
-   "source": "afaqs",
-   "region": "india",
-   "weight": 2,
-   "title": "Sleepy Owl wants Diet Coke loyalists to give its Sparkling Coffee a try",
-   "url": "https://www.afaqs.com/news/mktg/sleepy-owl-wants-diet-coke-loyalists-to-give-its-sparkling-coffee-a-try-12871015",
-   "date": "2026-12-06T23:50:37+00:00",
-   "excerpt": "What happens when a Diet Coke loyalist also happens to be a coffee enthusiast? For Sleepy Owl Coffee co-founder Ajai Thandi, the answer is Sparkling…"
-  },
-  {
-   "id": "d35a27514811",
-   "source": "afaqs",
-   "region": "india",
-   "weight": 2,
-   "title": "The AJIO case study: Building a fashion destination beyond discounts",
-   "url": "https://www.afaqs.com/casestudies/the-ajio-case-study-building-a-fashion-destination-beyond-discounts-12871122",
-   "date": "2026-12-06T23:40:37+00:00",
-   "excerpt": "Launched in 2016, AJIO entered the online fashion market with the backing of Reliance Retail's extensive offline presence. The platform brought together the convenience of…"
-  },
-  {
-   "id": "4b8b19f33848",
-   "source": "afaqs",
-   "region": "india",
-   "weight": 2,
-   "title": "Entries closing soon: afaqs! DIGIES Awards 2027",
-   "url": "https://www.afaqs.com/afaqs-live-events/entries-closing-soon-afaqs-digies-awards-2027-12871739",
-   "date": "2026-12-06T23:30:37+00:00",
-   "excerpt": "The 11th edition of afaqs!' DIGIES Awards is inviting entries from digital marketing, content, social media, design, customer experience, and brand communication for campaigns executed…"
-  },
-  {
-   "id": "5b2acbdcd539",
-   "source": "Search Engine Journal",
-   "region": "global",
-   "weight": 2,
-   "title": "Marvin: Smart Bidding Can Learn From Just 10 Closed Deals A Month",
-   "url": "https://www.searchenginejournal.com/marvin-smart-bidding-can-learn-from-just-10-closed-deals-a-month/600389/",
-   "date": "2026-12-06T21:33:11+00:00",
-   "excerpt": "Google’s Ginny Marvin explains how low-volume Google Ads accounts can bid toward qualified leads and use closed deals as secondary conversions in Smart Bidding."
-  },
-  {
-   "id": "d5d32be3452f",
-   "source": "Search Engine Roundtable",
-   "region": "global",
-   "weight": 2,
-   "title": "Google Search Interview On 2027, Search Console Releases, AI Agents & More",
-   "url": "https://www.seroundtable.com/google-search-interview-2027-42695.html",
-   "date": "2026-12-06T15:55:00+00:00",
-   "excerpt": "Aleyda Solis sat down with John Mueller, Martin Splitt, and Daniel Waisberg of the Google Search team for an hour-long interview. Aleyda summed up the…"
-  },
-  {
-   "id": "d33bea50fcf2",
-   "source": "Inc42",
-   "region": "india",
-   "weight": 1,
-   "title": "Indian Startup IPO Tracker 2026",
-   "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
-   "date": "2026-12-06T15:34:54+00:00",
-   "excerpt": "Dalal Street emerged as a founder’s paradise in 2025, with 18 Indian startups listing on the bourses and collectively mopping…"
-  },
-  {
-   "id": "c35d63d1be32",
-   "source": "Inc42",
-   "region": "india",
-   "weight": 1,
-   "title": "Fibe Joins Year-End IPO Rush, Issue To Open On December 10",
-   "url": "https://inc42.com/buzz/lending-tech-startup-fibes-ipo-to-open-on-december-10/",
-   "date": "2026-12-06T13:58:59+00:00",
-   "excerpt": "Lending tech startup Fibe, formerly known as EarlySalary, will open its IPO on Thursday (December 10), adding to a busy…"
-  },
-  {
-   "id": "073785b777dc",
-   "source": "YourStory",
-   "region": "india",
-   "weight": 1,
-   "title": "Flipkart seeks RBI nod to hand its lending licence to PhonePe",
-   "url": "https://yourstory.com/2026/12/lipkart-seeks-rbi-nod-to-hand-its-lending-licence-to-phonepe",
-   "date": "2026-12-06T13:44:17+00:00",
-   "excerpt": "Walmart-backed Flipkart has asked the RBI to approve transferring its NBFC lending unit to Walmart-controlled PhonePe,"
-  },
-  {
-   "id": "7adc98af431d",
-   "source": "YourStory",
-   "region": "india",
-   "weight": 1,
-   "title": "OYO parent PRISM eyes enterprise value of Rs 27,000 Cr for IPO: Sources",
-   "url": "https://yourstory.com/2026/12/oyo-parent-prism-eyes-enterprise-value-of-rs-27000-cr-for-ipo-sources",
-   "date": "2026-12-06T11:49:23+00:00",
-   "excerpt": "The enterprise value is about 9 times the Rs 3,000 crore EBITDA the company expects to deliver in the current financial year, and about 10…"
-  },
-  {
-   "id": "c20a67c749e8",
-   "source": "YourStory",
-   "region": "india",
-   "weight": 1,
-   "title": "Design, music, sustainability: Arteries of Life festival kicks off in Bengaluru",
-   "url": "https://yourstory.com/2026/12/design-music-sustainability-arteries-life-echoes-earth-festival-photography",
-   "date": "2026-12-06T09:00:35+00:00",
-   "excerpt": "In this photo essay, we feature highlights from the current edition of the Echoes of Earth music festival series, along with founder insights."
-  },
-  {
-   "id": "849be4cef7e2",
-   "source": "afaqs",
-   "region": "india",
-   "weight": 2,
-   "title": "Anupam Saurav takes charge of digital commerce at Decathlon India",
-   "url": "https://www.afaqs.com/people-spotting/anupam-saurav-takes-charge-of-digital-commerce-at-decathlon-india-12870896",
-   "date": "2026-12-06T08:46:56+00:00",
-   "excerpt": "Decathlon India has expanded Anupam Saurav's role as country digital commerce director. Based in Bengaluru, he will lead the company's India operations across first-party and…"
-  },
-  {
-   "id": "a303810bdf5d",
-   "source": "YourStory",
-   "region": "india",
-   "weight": 1,
-   "title": "FirstCry parent cuts Swara Baby Products' IPO size to Rs 632 cr from Rs 800 Cr",
-   "url": "https://yourstory.com/2026/12/firstcry-parent-cuts-swara-baby-products-ipo-size",
-   "date": "2026-12-06T08:39:43+00:00",
-   "excerpt": "Brainbees Solutions Ltd, the parent company of FirstCry, has reduced the initial public offering (IPO) size of its subsidiary Swara Baby Products to Rs 631.69…"
-  },
-  {
-   "id": "ccf970ab9448",
-   "source": "YourStory",
-   "region": "india",
-   "weight": 1,
-   "title": "Adani Ports acquires Karanja Terminal for Rs 682 cr, plans Rs 2,000 Cr expansion near Mumbai",
-   "url": "https://yourstory.com/2026/12/adani-ports-acquires-karanja-terminal-for-rs-682-cr",
-   "date": "2026-12-06T08:34:14+00:00",
-   "excerpt": "The investment will double its cargo-handling capacity and strengthen its presence in the strategically important Mumbai harbour region."
-  },
-  {
-   "id": "43b277110bfe",
-   "source": "afaqs",
-   "region": "india",
-   "weight": 2,
-   "title": "RCPL expands Brylcreem portfolio beyond hair styling into men's grooming",
-   "url": "https://www.afaqs.com/news/mktg/rcpl-expands-brylcreem-portfolio-beyond-hair-styling-into-mens-grooming-12870853",
-   "date": "2026-12-06T08:01:22+00:00",
-   "excerpt": "Reliance Consumer Products (RCPL), the FMCG arm of Reliance Industries, has expanded Brylcreem's portfolio in India beyond hair styling to include face washes, deodorants and…"
-  },
-  {
-   "id": "37a9d6150e08",
-   "source": "YourStory",
-   "region": "india",
-   "weight": 1,
-   "title": "Seven IPOs to hit primary market next week to raise Rs 6,000 Cr",
-   "url": "https://yourstory.com/2026/12/seven-ipos-to-hit-primary-market-next-week-to-raise-rs-6000-cr",
-   "date": "2026-12-06T06:30:19+00:00",
-   "excerpt": "The companies set to launch their public issues include Gujarat Victory Forgings, InCred Holdings and Veritas Finance."
-  },
-  {
-   "id": "d509424b377b",
-   "source": "Inc42",
-   "region": "india",
-   "weight": 1,
-   "title": "Rocket Crash: Reality Check For India’s AI Dream",
-   "url": "https://inc42.com/features/rocket-crash-reality-check-for-indias-ai-dream/",
-   "date": "2026-12-06T05:30:08+00:00",
-   "excerpt": "Five months is a long time in the world of AI. Long enough to build a product, acquire a million…"
-  },
-  {
-   "id": "54ce6ece097e",
-   "source": "YourStory",
-   "region": "india",
-   "weight": 1,
-   "title": "Health, security, AI: test your business creativity with Edition 261 of our weekly quiz!",
-   "url": "https://yourstory.com/2026/12/health-security-ai-business-creativity-entrepreneur-quiz",
-   "date": "2026-12-06T02:35:00+00:00",
-   "excerpt": "This insightful feature from YourStory tests and strengthens your business acumen! Here are 5 questions to kick off this 261st quiz. Ready?"
-  },
-  {
-   "id": "c11c42befccb",
-   "source": "Inc42",
-   "region": "india",
-   "weight": 1,
-   "title": "Passing The Baton: Top Founder And CEO Exits In 2026",
-   "url": "https://inc42.com/buzz/passing-the-baton-top-founder-and-ceo-exits-in-2026/",
-   "date": "2026-12-06T02:30:06+00:00",
-   "excerpt": "A host of high-profile departures reshaped India’s startup ecosystem this year. From Bengaluru to Gurugram, listed new-age tech companies, unicorns…"
-  },
-  {
-   "id": "314713267e25",
-   "source": "Inc42",
-   "region": "india",
-   "weight": 1,
-   "title": "Alienkind Logs ₹5.8 Cr Loss On ₹6.5 Cr Revenue In FY26",
-   "url": "https://inc42.com/buzz/alienkind-logs-%e2%82%b95-8-cr-loss-on-%e2%82%b96-5-cr-revenue-in-fy26/",
-   "date": "2026-12-05T14:59:15+00:00",
-   "excerpt": "Gen Z-focused quick service restaurant (QSR) chain Alienkind reported an operating revenue of ₹6.5 Cr in FY26, its first full…"
-  },
-  {
-   "id": "c76e7222a16b",
-   "source": "Inc42",
-   "region": "india",
-   "weight": 1,
-   "title": "After Tiger Global Ruling, Can Revised Tax Treaty Rules Ease Investor Concerns?",
-   "url": "https://inc42.com/buzz/after-tiger-global-ruling-can-new-tax-treaty-rules-ease-investor-concerns/",
-   "date": "2026-12-05T14:39:51+00:00",
-   "excerpt": "The Central Board of Direct Taxes (CBDT) has revised the rules for foreign investors seeking tax treaty benefits, a move…"
-  },
-  {
-   "id": "16529a5550ef",
-   "source": "Search Engine Journal",
-   "region": "global",
-   "weight": 2,
-   "title": "Google Reveals AI Click Data & How It Picks Sources – SEO Pulse",
-   "url": "https://www.searchenginejournal.com/seo-pulse-google-ai-click-data-how-it-picks-sources/600184/",
-   "date": "2026-12-05T13:00:00+00:00",
-   "excerpt": "Search Console shows AI clicks, docs explain how AI search picks pages, and a 410 note, Favorites, and a Discover roadmap fill out the week."
-  },
-  {
-   "id": "7d19a4929d86",
-   "source": "afaqs",
-   "region": "india",
-   "weight": 2,
-   "title": "Aroon Purie, India Today Group, conferred honorary doctorate by Amity University",
-   "url": "https://www.afaqs.com/companies/aroon-purie-india-today-group-conferred-honorary-doctorate-by-amity-university-12868635",
-   "date": "2026-12-05T08:48:22+00:00",
-   "excerpt": "Aroon Purie, chairman and editor-in-chief of the India Today Group, has been conferred an honorary doctorate (D.Phil., Honoris Causa) by Amity University Uttar Pradesh at…"
-  },
-  {
-   "id": "d7f95ba96b1d",
-   "source": "MediaNews4U",
-   "region": "india",
-   "weight": 1,
-   "title": "Virat Khullar promoted to Vice President – Marketing, PR & CSR at Hyundai Motor India",
-   "url": "https://www.medianews4u.com/virat-khullar-promoted-to-vice-president-marketing-pr-csr-at-hyundai-motor-india/",
-   "date": "2026-12-05T08:12:50+00:00",
-   "excerpt": "Mumbai: Virat Khullar has been elevated to Vice President – Marketing, Public Relations and Corporate Social Responsibility (CSR) at Hyundai Motor India, expanding his leadership…"
-  },
-  {
-   "id": "bbaa2ed89e8a",
-   "source": "MediaNews4U",
-   "region": "india",
-   "weight": 1,
-   "title": "Croma, OPPO and Posterscope India roll out 3D OOH Campaign for Find X10",
-   "url": "https://www.medianews4u.com/croma-oppo-and-posterscope-india-roll-out-3d-ooh-campaign-for-find-x10/",
-   "date": "2026-12-05T07:58:24+00:00",
-   "excerpt": "Mumbai: Croma has partnered with OPPO to showcase the launch of the OPPO Find X10 Series through an out-of-home (OOH) campaign featuring a larger-than-life 3D…"
-  },
-  {
-   "id": "876f762e6cee",
-   "source": "MediaNews4U",
-   "region": "india",
-   "weight": 1,
-   "title": "Heinz takes ‘Heinz Trim’ Campaign from social media to São Paulo Barbershops",
-   "url": "https://www.medianews4u.com/heinz-takes-heinz-trim-campaign-from-social-media-to-sao-paulo-barbershops/",
-   "date": "2026-12-05T07:55:41+00:00",
-   "excerpt": "São Paulo: Heinz, a Kraft Heinz Brazil brand, has introduced the ‘Heinz Trim’, a beard style designed to help consumers enjoy burgers with their favourite…"
-  },
-  {
-   "id": "0ba18ae18d3e",
-   "source": "afaqs",
-   "region": "india",
-   "weight": 2,
-   "title": "Heinz shapes a new beard style to keep burger mess at bay with Heinz Trim",
-   "url": "https://www.afaqs.com/news/advertising/heinz-shapes-a-new-beard-style-to-keep-burger-mess-at-bay-with-heinz-trim-12868525",
-   "date": "2026-12-05T07:51:44+00:00",
-   "excerpt": "Heinz, a Kraft Heinz Brazil brand, has introduced the 'Heinz Trim', a beard style designed to help consumers enjoy burgers with ketchup without getting their…"
-  },
-  {
-   "id": "2c5abe1e3360",
-   "source": "MediaNews4U",
-   "region": "india",
-   "weight": 1,
-   "title": "Aachi Malay Masala expands international footprint with six new products in Malaysia",
-   "url": "https://www.medianews4u.com/aachi-malay-masala-expands-international-footprint-with-six-new-products-in-malaysia/",
-   "date": "2026-12-05T07:51:12+00:00",
-   "excerpt": "Mumbai: Aachi Malay Masala has launched six products in Malaysia as part of its international expansion strategy, aiming to bring its range of spice blends…"
-  },
-  {
-   "id": "271d40336b18",
-   "source": "MediaNews4U",
-   "region": "india",
-   "weight": 1,
-   "title": "Thyme Launches AQI Awareness Campaign Highlighting Indoor Air Pollution and the Importance of Clean Air",
-   "url": "https://www.medianews4u.com/thyme-launches-aqi-awareness-campaign-highlighting-indoor-air-pollution-and-the-importance-of-clean-air/",
-   "date": "2026-12-05T07:49:17+00:00",
-   "excerpt": "Mumbai: Thyme, the home appliance brand from the House of Wonderchef, has launched a consumer awareness campaign highlighting the impact of rising air pollution levels…"
-  },
-  {
-   "id": "1f6c8e229f2c",
-   "source": "afaqs",
-   "region": "india",
-   "weight": 2,
-   "title": "Nykaa names Biplab Chakraborty as SVP - Strategy and Corp. Development",
-   "url": "https://www.afaqs.com/people-spotting/nykaa-names-biplab-chakraborty-as-svp-strategy-and-corp-development-12868403",
-   "date": "2026-12-05T07:29:59+00:00",
-   "excerpt": "Biplab Chakraborty has joined Nykaa as senior vice-president of strategy and corporate development. He shared the update in a LinkedIn post. Chakraborty moves from Hexaware…"
-  },
-  {
-   "id": "77fcd1ce2cb1",
-   "source": "afaqs",
-   "region": "india",
-   "weight": 2,
-   "title": "Nykaa celebrates wedding sisterhood in 'Nykaa Waali Shaadi' campaign",
-   "url": "https://www.afaqs.com/news/mktg/nykaa-celebrates-wedding-sisterhood-in-nykaa-waali-shaadi-campaign-12868383",
-   "date": "2026-12-05T07:09:53+00:00",
-   "excerpt": "Nykaa has expanded its ‘Nykaa Waali Shaadi’ initiative with a nationwide contest that will give brides-to-be and their bridesmaids access to professional beauty services and…"
-  },
-  {
-   "id": "f68615af3a53",
-   "source": "afaqs",
-   "region": "india",
-   "weight": 2,
-   "title": "Rahul Pahwa joins Stanley Lifestyles as CMO",
-   "url": "https://www.afaqs.com/people-spotting/rahul-pahwa-joins-stanley-lifestyles-as-cmo-12868303",
-   "date": "2026-12-05T06:51:40+00:00",
-   "excerpt": "Rahul Pahwa has joined Stanley Lifestyles as chief marketing officer. He moves from WPP, where he most recently led StudioX for India, South West Asia…"
-  },
-  {
-   "id": "ca31d3431e1a",
-   "source": "YourStory",
-   "region": "india",
-   "weight": 1,
-   "title": "Why people are becoming selective about their friendships",
-   "url": "https://yourstory.com/2026/12/why-people-are-becoming-selective-about-their-friendships",
-   "date": "2026-12-05T04:30:00+00:00",
-   "excerpt": "Explore why people are becoming more selective about their social circles, prioritising meaningful friendships, emotional support and mutual respect."
-  },
-  {
-   "id": "c9ad3bfaf114",
-   "source": "ET BrandEquity",
-   "region": "india",
-   "weight": 2,
-   "title": "CX Symposium 2026: The mind as a minesweeper",
-   "url": "https://brandequity.economictimes.indiatimes.com/news/marketing/cx-symposium-2026-the-mind-as-a-minesweeper/136469608",
-   "date": "2026-12-05T03:28:36+00:00",
-   "excerpt": "Understanding customer experience is crucial for businesses, particularly in challenging regions where operational flaws become evident. Successful brands focus on detailed analytics, proactive listening to…"
-  },
-  {
-   "id": "997a173a9d82",
-   "source": "ET BrandEquity",
-   "region": "india",
-   "weight": 2,
-   "title": "Lifelong's CX shift",
-   "url": "https://brandequity.economictimes.indiatimes.com/news/digital/lifelongs-cx-shift/136469306",
-   "date": "2026-12-05T03:22:40+00:00",
-   "excerpt": "AI can make service faster and more intelligent, but the real transformation lies in connecting every part of the customer journey so that customers spend…"
-  },
-  {
-   "id": "7f1ffe893d4b",
-   "source": "YourStory",
-   "region": "india",
-   "weight": 1,
-   "title": "50 years of Indian women breaking boundaries; What’s next for Indian edtech?",
-   "url": "https://yourstory.com/2026/12/50-years-of-indian-women-breaking-boundaries",
-   "date": "2026-12-05T03:00:00+00:00",
-   "excerpt": "Fifty years ago, the Indian women’s cricket team was fighting for recognition. In 2025, it lifted its maiden ICC Women’s Cricket World Cup. The journey…"
-  },
-  {
-   "id": "c1cb9702ae73",
-   "source": "ET BrandEquity",
-   "region": "india",
-   "weight": 2,
-   "title": "How The Souled Store kept customer queries in check during Black Friday sale",
-   "url": "https://brandequity.economictimes.indiatimes.com/news/digital/how-the-souled-store-kept-customer-queries-in-check-during-black-friday-sale/136469218",
-   "date": "2026-12-05T02:55:26+00:00",
-   "excerpt": "The Souled Store successfully navigated the surge of customer queries experienced during its Black Friday sale by optimizing its support interactions and rolling out a…"
-  },
-  {
-   "id": "a734a4e1ea85",
-   "source": "YouTube Official Blog",
-   "region": "global",
-   "weight": 2,
-   "title": "How we're protecting and rewarding artists as AI changes music",
-   "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
-   "date": "2026-12-04T21:40:00+00:00",
-   "excerpt": ""
-  },
-  {
-   "id": "f2a614f396c5",
-   "source": "Search Engine Journal",
-   "region": "global",
-   "weight": 2,
-   "title": "Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore",
-   "url": "https://www.searchenginejournal.com/query-intent-was-never-funnel-stage-ai-search-makes-it-hard-to-ignore/596720/",
-   "date": "2026-12-04T20:00:06+00:00",
-   "excerpt": "Plan content around the questions buyers need answered, as AI search exposes why query intent cannot reliably tell you their funnel stage."
-  },
-  {
-   "id": "b60e4e419183",
-   "source": "Search Engine Journal",
-   "region": "global",
-   "weight": 2,
-   "title": "Google’s Generative AI Click Reports In GSC: What You Can Do With This Information",
-   "url": "https://www.searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094/",
-   "date": "2026-12-04T18:00:00+00:00",
-   "excerpt": "Which of your pages earn clicks from AI Overviews and AI Mode? Marie Haynes dug into her own Search Console data to find out."
-  },
-  {
-   "id": "186df5a4f541",
-   "source": "Search Engine Journal",
-   "region": "global",
-   "weight": 2,
-   "title": "Google Explains Where Structured Data Fits In AI Mode",
-   "url": "https://www.searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308/",
-   "date": "2026-12-04T17:08:08+00:00",
-   "excerpt": "A Google slide at Search Central Live says AI Mode doesn't read raw JSON-LD at query time. It shows markup going into indexed entities first."
-  },
-  {
-   "id": "27bb21489817",
-   "source": "Search Engine Journal",
-   "region": "global",
-   "weight": 2,
-   "title": "Google Brings Search’s AI Slop Signals To Discover",
-   "url": "https://www.searchenginejournal.com/google-brings-search-ai-slop-signals-to-discover/600238/",
-   "date": "2026-12-04T15:20:38+00:00",
-   "excerpt": "Google's slides show Discover drawing on Search signals aimed at AI slop, plus an eligibility check that filters policy violations and low-quality content."
-  },
-  {
-   "id": "6d2b2af51b6e",
-   "source": "Search Engine Roundtable",
-   "region": "global",
-   "weight": 2,
-   "title": "New Google AI Mode Navigational Site Feature",
-   "url": "https://www.seroundtable.com/google-ai-mode-navigational-site-feature-42688.html",
-   "date": "2026-12-04T15:15:00+00:00",
-   "excerpt": "Google Search rolled out a new AI Mode navigational site feature that shows a website navigation card that looks like the first search result listing…"
-  },
-  {
-   "id": "d83550d0a96d",
-   "source": "Search Engine Journal",
-   "region": "global",
-   "weight": 2,
-   "title": "Only 13% Would Let AI Buy Unchecked – Where PPC Wins The Review Step",
-   "url": "https://www.searchenginejournal.com/shoppers-let-ai-shop-but-want-the-final-say-data-shows/599943/",
-   "date": "2026-12-04T15:00:45+00:00",
-   "excerpt": "PPC teams can win sales at the review step, where a Samsung Ads survey of 1,000 holiday shoppers suggests most want the final say."
-  },
-  {
-   "id": "cc220e65c20d",
-   "source": "Meta Newsroom",
-   "region": "global",
-   "weight": 3,
-   "title": "Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration",
-   "url": "https://about.fb.com/news/2026/12/meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration/",
-   "date": "2026-12-04T15:00:37+00:00",
-   "excerpt": "Meta worked with law enforcement to remove over 1.8 million suspected sextortion accounts from our platforms in the last three months."
-  },
-  {
-   "id": "1d70dc2e0645",
-   "source": "Search Engine Roundtable",
-   "region": "global",
-   "weight": 2,
-   "title": "Daily Search Forum Recap: December 4, 2026",
-   "url": "https://www.seroundtable.com/recap-12-04-2026-42684.html",
-   "date": "2026-12-04T15:00:00+00:00",
-   "excerpt": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on…"
-  },
-  {
-   "id": "a1d38a535030",
-   "source": "YourStory",
-   "region": "india",
-   "weight": 1,
-   "title": "[Weekly funding roundup Nov 28 - Dec 4] VC inflows into Indian startups see modest rise",
-   "url": "https://yourstory.com/2026/12/weekly-funding-roundup-nov-28-dec-4-vc-inflows-indian-startups-modest-rise",
-   "date": "2026-12-04T13:41:08+00:00",
-   "excerpt": "The month of December has begun on a modest note, with venture capital funding into Indian startups remaining relatively subdued despite a slight uptick in…"
-  },
-  {
-   "id": "2c80bad8e8ff",
-   "source": "Search Engine Roundtable",
-   "region": "global",
-   "weight": 2,
-   "title": "Google Updates Favorites Button Docs With More Customizations & Info",
-   "url": "https://www.seroundtable.com/google-updates-favorites-button-documentation-42685.html",
-   "date": "2026-12-04T13:17:00+00:00",
-   "excerpt": "Google just posted an update to the new Favorites documentation, offering more customization and updated JavaScript code (though you can still use the old code…"
-  },
-  {
-   "id": "94ab019bc04a",
-   "source": "Social Samosa",
-   "region": "india",
-   "weight": 2,
-   "title": "Zomato's new ad spotlights the lives of delivery partners with disabilities",
-   "url": "https://www.socialsamosa.com/campaign-spot/zomato-new-ad-lives-of-delivery-partners-with-disabilities-12866093",
-   "date": "2026-12-04T13:05:09+00:00",
-   "excerpt": "Your food is already twenty minutes late. You are hungry, a little irritable, and you have opened the tracking screen for the fifth time. You…"
-  },
-  {
-   "id": "2c3876de5666",
-   "source": "Search Engine Roundtable",
-   "region": "global",
-   "weight": 2,
-   "title": "Search News Buzz Video Recap: Google AI Click Data Is Here, Google To Transform Into Personal Knowledge Agent, 23 Years Of Service & More",
-   "url": "https://www.seroundtable.com/video-12-04-2026-42677.html",
-   "date": "2026-12-04T13:01:00+00:00",
-   "excerpt": "This week we covered how we actually got AI Search click data from Google Search Console, including query grouping and impression share, and the click-through…"
-  },
-  {
-   "id": "7ea88d99bf51",
-   "source": "Search Engine Journal",
-   "region": "global",
-   "weight": 2,
-   "title": "Adding ‘Black Friday’ To Prompts Lifted Store Mentions From 9% To 64%",
-   "url": "https://www.searchenginejournal.com/ai-answers-named-stores-far-more-often-on-black-friday-questions/600149/",
-   "date": "2026-12-04T13:00:00+00:00",
-   "excerpt": "Adding \"Black Friday\" to shopping questions led AI answers to name stores more often in LLMtel's tests, and brand changes were most consistent in software."
-  },
-  {
-   "id": "4e565156ff48",
-   "source": "Search Engine Roundtable",
-   "region": "global",
-   "weight": 2,
-   "title": "Google Ads Exact & Phrase Match Are Eligible For AI Overviews & AI Mode",
-   "url": "https://www.seroundtable.com/google-ads-exact-phrase-match-ai-42680.html",
-   "date": "2026-12-04T12:51:00+00:00",
-   "excerpt": "When Google expanded ads within AI Mode to more countries on October 28, 2026, Google also updated its help document on ads in AI-powered experiences…"
-  },
-  {
-   "id": "02268bcf840b",
-   "source": "Search Engine Roundtable",
-   "region": "global",
-   "weight": 2,
-   "title": "Google Merchant Center Can Generate Your Shipping Policy Using AI",
-   "url": "https://www.seroundtable.com/google-merchant-center-generate-your-shipping-policy-42669.html",
-   "date": "2026-12-04T12:41:00+00:00",
-   "excerpt": "Google added a new feature to Google Merchant Center that lets you generate your shipping policy. This seems to use AI to generate your shipping…"
-  },
-  {
-   "id": "4942276400a4",
-   "source": "Search Engine Roundtable",
-   "region": "global",
-   "weight": 2,
-   "title": "Microsoft To Fix Bing AI Mode Ad Targeting Issues",
-   "url": "https://www.seroundtable.com/microsoft-bing-ai-mode-ads-42676.html",
-   "date": "2026-12-04T12:31:00+00:00",
-   "excerpt": "Aishwarya Nagarajan Hayenga, the PM Director at Microsoft AI, confirmed Microsoft Advertising is working to improve the ad targeting it shows in Bing AI Mode.…"
-  },
-  {
-   "id": "5537bf2bccf4",
-   "source": "Social Samosa",
-   "region": "india",
-   "weight": 2,
-   "title": "69% Indian travellers use AI for travel research; digital platforms shape bookings: Report",
-   "url": "https://www.socialsamosa.com/report/69-indian-travellers-use-ai-for-travel-research-digital-platforms-shape-bookings-12866650",
-   "date": "2026-12-04T12:27:32+00:00",
-   "excerpt": "A study commissioned by Google and conducted with Kantar and That Fig Tree has found that 69% of Indian leisure travellers use generative AI tools…"
-  },
-  {
-   "id": "48fffe053987",
-   "source": "Search Engine Roundtable",
-   "region": "global",
-   "weight": 2,
-   "title": "Bing Tests Expanding Local Pack Maps",
-   "url": "https://www.seroundtable.com/bing-local-pack-maps-expanding-42435.html",
-   "date": "2026-12-04T12:21:00+00:00",
-   "excerpt": "Microsoft is testing expanding the local pack map in Bing search when you click on the expanding arrows. Bing normally takes you into the Bing…"
-  },
-  {
-   "id": "0b25b48e1ec5",
-   "source": "Search Engine Roundtable",
-   "region": "global",
-   "weight": 2,
-   "title": "Google AI Mode Thumbs Up Emoji Reactions On Queries",
-   "url": "https://www.seroundtable.com/google-ai-mode-thumbs-up-emoji-queries-42675.html",
-   "date": "2026-12-04T12:11:00+00:00",
-   "excerpt": "Google is testing adding a thumbs-up reaction to your questions on queries within AI Mode. I believe other AI chatbots do this, like Muse from…"
-  },
-  {
-   "id": "e91dc8743a4d",
-   "source": "afaqs",
-   "region": "india",
-   "weight": 2,
-   "title": "L&T Realty unveils new brand identity with 'Emotion Meets Engineering'",
-   "url": "https://www.afaqs.com/news/mktg/lt-realty-unveils-new-brand-identity-with-emotion-meets-engineering-12866517",
-   "date": "2026-12-04T11:45:25+00:00",
-   "excerpt": "L&T Realty has unveiled a new brand identity and positioning based on the philosophy 'Emotion Meets Engineering', as it looks to expand its presence in…"
-  },
-  {
-   "id": "4099c1383c63",
-   "source": "Search Engine Roundtable",
-   "region": "global",
-   "weight": 2,
-   "title": "Posts On Google Search Central Live 2026 Event",
-   "url": "https://www.seroundtable.com/google-search-central-live-2026-42683.html",
-   "date": "2026-12-04T11:12:00+00:00",
-   "excerpt": "I was not able to make the Google Search Central Live 2026 event in person but there are plenty of SEOs and marketers there who…"
-  },
-  {
-   "id": "f01708617f75",
-   "source": "Social Samosa",
-   "region": "india",
-   "weight": 2,
-   "title": "OpenAI expands Dots to ChatGPT Plus users worldwide, adds new features & integrations",
-   "url": "https://www.socialsamosa.com/news-2/openai-dots-to-chatgpt-plus-users-worldwide-new-features-and-integrations-12866259",
-   "date": "2026-12-04T10:49:54+00:00",
-   "excerpt": "OpenAI has expanded the availability of Dots , its AI-powered personal assistants, to ChatGPT Plus users worldwide and users in the European Economic Area (EEA),…"
-  },
-  {
-   "id": "33d4a86d8c50",
-   "source": "Meta Newsroom",
-   "region": "global",
-   "weight": 3,
-   "title": "Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe",
-   "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
-   "date": "2026-12-04T10:00:25+00:00",
-   "excerpt": "People using WhatsApp in Europe can already chat with friends and family on other messaging platforms that have chosen to make their apps interoperable with…"
-  },
-  {
-   "id": "a9d7620139f9",
-   "source": "Social Samosa",
-   "region": "india",
-   "weight": 2,
-   "title": "CMOs rethink attribution, AI visibility and untraceable marketing impact: Report",
-   "url": "https://www.socialsamosa.com/report/cmos-rethink-attribution-ai-visibility-untraceable-marketing-impact-12865276",
-   "date": "2026-12-04T09:20:49+00:00",
-   "excerpt": "Project Worldwide has released its inaugural study, Math of Marketing: How Modern CMOs Measure What Matters, examining how Chief Marketing Officers (CMOs) define success, measure…"
-  },
-  {
-   "id": "ca42547186c6",
-   "source": "Social Samosa",
-   "region": "india",
-   "weight": 2,
-   "title": "Nirmalendu Mishra takes charge as CMO at JSW JFE Steel",
-   "url": "https://www.socialsamosa.com/industry-updates/nirmalendu-mishra-cmo-jsw-jfe-steel-12865236",
-   "date": "2026-12-04T07:21:38+00:00",
-   "excerpt": "JSW JFE Steel Ltd. has appointed Nirmalendu Mishra as Chief Marketing Officer (CMO). He is expected to oversee sales, marketing and business growth at the…"
-  },
-  {
-   "id": "e684e90b9ff4",
-   "source": "Social Samosa",
-   "region": "india",
-   "weight": 2,
-   "title": "YouTube to pay Academy $415 million for Oscars streaming rights from 2029 to 2033",
-   "url": "https://www.socialsamosa.com/industry-updates/youtube-pay-academy-415-million-oscars-streaming-rights-from-2029-to-2033-12865371",
-   "date": "2026-12-04T07:19:01+00:00",
-   "excerpt": "YouTube will pay the Academy of Motion Picture Arts and Sciences $415 million under a multiyear agreement to stream the Oscars from 2029 through 2033,…"
-  },
-  {
-   "id": "951766daa52e",
-   "source": "Social Samosa",
-   "region": "india",
-   "weight": 2,
-   "title": "India's Buying Intent for digital services rises 46.27%, while streaming services gain 118.55%: Report",
-   "url": "https://www.socialsamosa.com/report/buying-intent-for-digital-services-rises-streaming-services-gain-12865062",
-   "date": "2026-12-04T06:33:40+00:00",
-   "excerpt": "Indian consumers are showing greater Buying Intent towards smaller-ticket categories and digital services, but there is no evidence of an economy-wide shift towards lower-priced brands,…"
-  },
-  {
-   "id": "67f9229684bd",
-   "source": "Social Samosa",
-   "region": "india",
-   "weight": 2,
-   "title": "IDFC FIRST Bank appoints Ankush Kejriwal as Lead - Growth Marketing",
-   "url": "https://www.socialsamosa.com/industry-updates/idfc-first-bank-ankush-kejriwal-lead-growth-marketing-12865115",
-   "date": "2026-12-04T06:33:30+00:00",
-   "excerpt": "IDFC FIRST Bank has appointed Ankush Kejriwal as Lead of Growth Marketing, where he will be part of the bank’s hyper-personalisation team. Kejriwal announced the…"
-  },
-  {
-   "id": "9b1328ac0a59",
-   "source": "Social Samosa",
-   "region": "india",
-   "weight": 2,
-   "title": "R Systems International names Vikas Basra as Chief AI Officer",
-   "url": "https://www.socialsamosa.com/industry-updates/r-systems-international-vikas-basra-chief-ai-officer-12865151",
-   "date": "2026-12-04T06:33:06+00:00",
-   "excerpt": "R Systems International Limited (RSI), an AI-native digital product engineering company, has announced the appointment of Vikas Basra as Chief AI Officer. The appointment marks…"
   }
  ]
 }
