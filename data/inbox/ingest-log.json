@@ -3,13 +3,13 @@
   "source": "afaqs",
   "ok": true,
   "entries": 50,
-  "fresh_new": 50
+  "fresh_new": 38
  },
  {
   "source": "Social Samosa",
   "ok": true,
   "entries": 50,
-  "fresh_new": 33
+  "fresh_new": 38
  },
  {
   "source": "ET BrandEquity",
@@ -27,7 +27,7 @@
   "source": "YourStory",
   "ok": true,
   "entries": 20,
-  "fresh_new": 20
+  "fresh_new": 17
  },
  {
   "source": "Inc42",
@@ -39,7 +39,7 @@
   "source": "Meta Newsroom",
   "ok": true,
   "entries": 10,
-  "fresh_new": 4
+  "fresh_new": 3
  },
  {
   "source": "Meta for Business",
@@ -51,7 +51,7 @@
   "source": "Google Ads & Commerce",
   "ok": true,
   "entries": 20,
-  "fresh_new": 0
+  "fresh_new": 1
  },
  {
   "source": "Google Search Central",
@@ -75,13 +75,13 @@
   "source": "Search Engine Journal",
   "ok": true,
   "entries": 20,
-  "fresh_new": 12
+  "fresh_new": 9
  },
  {
   "source": "Search Engine Roundtable",
   "ok": true,
   "entries": 15,
-  "fresh_new": 13
+  "fresh_new": 9
  },
  {
   "source": "exchange4media",
