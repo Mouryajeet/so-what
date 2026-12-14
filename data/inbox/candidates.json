@@ -1,136 +1,566 @@
 {
- "generated": "2026-12-13T10:12:14.961144+00:00",
- "count": 27,
+ "generated": "2026-12-14T10:56:33.736332+00:00",
+ "count": 59,
  "items": [
   {
-   "id": "28355a5c4b68",
-   "source": "afaqs",
-   "region": "india",
-   "weight": 2,
-   "title": "Vishesh Gandhi joins OpenAI India ads team",
-   "url": "https://www.afaqs.com/people-spotting/vishesh-gandhi-joins-openai-india-ads-team-12904384",
-   "date": "2026-12-13T09:08:56+00:00",
-   "excerpt": "Vishesh Gandhi has joined OpenAI in a go-to-market role for global ads solutions in India, announcing the move on LinkedIn , where he wrote: \"Excited…"
-  },
-  {
-   "id": "17102c6e1ed5",
-   "source": "afaqs",
-   "region": "india",
-   "weight": 2,
-   "title": "Charanjeevi Giri joins Reliance Consumer Products to head Bombay Creamery Parlours",
-   "url": "https://www.afaqs.com/people-spotting/charanjeevi-giri-joins-reliance-consumer-products-to-head-bombay-creamery-parlours-12904358",
-   "date": "2026-12-13T08:49:15+00:00",
-   "excerpt": "Charanjeevi Giri has taken on the role of head of business – Bombay Creamery Ice-Cream Parlours at Reliance Consumer Products Limited in Bengaluru, announcing the…"
-  },
-  {
-   "id": "cc6bc586b32c",
-   "source": "Inc42",
-   "region": "india",
-   "weight": 1,
-   "title": "Can FirstClub Beat The Quick Commerce Money Trap?",
-   "url": "https://inc42.com/features/can-firstclub-beat-the-quick-commerce-money-trap/",
-   "date": "2026-12-13T05:30:15+00:00",
-   "excerpt": "Bigger isn’t always better. The adage fits the current state of India’s quick commerce industry, which has spent years chasing…"
-  },
-  {
-   "id": "0454948522ec",
+   "id": "a07d37b0d11d",
    "source": "YourStory",
    "region": "india",
    "weight": 1,
-   "title": "Finance, AI, health: Test your business creativity with Edition 262 of our weekly quiz!",
-   "url": "https://yourstory.com/2026/12/finance-ai-health-business-creativity-entrepreneur-quiz",
-   "date": "2026-12-13T02:30:00+00:00",
-   "excerpt": "This insightful feature from YourStory tests and strengthens your business acumen! Here are 5 questions to kick off this 262nd quiz. Ready?"
+   "title": "Knowing what to build is the new developer moat, says Responsive’s Kunal Shrestha",
+   "url": "https://yourstory.com/2026/12/devsparks-delhi-new-developer-moat-responsive-kunal-shrestha",
+   "date": "2026-12-14T10:30:00+00:00",
+   "excerpt": "At DevSparks Delhi, Responsive's VP of Product Kunal Shrestha said developers will distinguish themselves by how well they validate ideas, assess AI-generated output, and learn…"
   },
   {
-   "id": "3c0ec8d59deb",
+   "id": "2b8d64e7d084",
    "source": "YourStory",
    "region": "india",
    "weight": 1,
-   "title": "How Basil grew to Rs 80 Cr revenue building a kids’ brand",
-   "url": "https://yourstory.com/2026/12/how-basil-grew-to-rs-80-cr-revenue-building-a-kids-brand",
-   "date": "2026-12-13T02:15:00+00:00",
-   "excerpt": "In this episode of the Prime Venture Partners Podcast, Basil co-founders Harini Rajagopalan and Mahesh Muraleedharan chat with Brij Bhushan, Managing Partner at Prime Venture…"
+   "title": "AI can write code, but engineering still matters: Zoho's Gautam Varma",
+   "url": "https://yourstory.com/2026/12/devsparks-delhi-ai-can-write-code-but-engineering-still-matters-zoho-gautam-varma",
+   "date": "2026-12-14T10:30:00+00:00",
+   "excerpt": "At DevSparks Delhi, Gautam Varma, Head of Business Development and Partnerships at Catalyst by Zoho, explained why getting AI-built applications production-ready still requires human review,…"
   },
   {
-   "id": "d33bea50fcf2",
-   "source": "Inc42",
-   "region": "india",
-   "weight": 1,
-   "title": "Indian Startup IPO Tracker 2026",
-   "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
-   "date": "2026-12-13T00:48:54+00:00",
-   "excerpt": "Dalal Street emerged as a founder’s paradise in 2025, with 18 Indian startups listing on the bourses and collectively mopping…"
+   "id": "99dcbd7f2ca4",
+   "source": "Search Engine Journal",
+   "region": "global",
+   "weight": 2,
+   "title": "WooCommerce Vulnerability May Lead To Cross-Site Scripting Exploit",
+   "url": "https://www.searchenginejournal.com/woocommerce-vulnerability-may-lead-to-cross-site-scripting-exploit/601368/",
+   "date": "2026-12-14T10:17:50+00:00",
+   "excerpt": "WooCommerce's latest security update addresses vulnerabilities with potentially serious consequences for online retailers."
   },
   {
-   "id": "7cf23f79cdba",
-   "source": "Inc42",
-   "region": "india",
-   "weight": 1,
-   "title": "CBI Nabs Three Over ₹26 Cr Hack At A Fintech Platform",
-   "url": "https://inc42.com/buzz/cbi-nabs-three-over-%e2%82%b926-cr-hack-at-a-fintech-platform/",
-   "date": "2026-12-12T19:30:01+00:00",
-   "excerpt": "The Central Bureau of Investigation (CBI) has arrested three people in connection with a case involving an “AI-enabled cyberattack on…"
-  },
-  {
-   "id": "4fe9d1dcbc08",
-   "source": "Inc42",
-   "region": "india",
-   "weight": 1,
-   "title": "Enforce SIM Binding For New Accounts By Jan 1: Govt To Messaging Apps",
-   "url": "https://inc42.com/buzz/enforce-sim-binding-for-new-accounts-by-jan-1-govt-to-messaging-apps/",
-   "date": "2026-12-12T16:57:42+00:00",
-   "excerpt": "After reports surfaced that the Centre was looking to drop the SIM binding mandate, the government has now clarified that…"
-  },
-  {
-   "id": "189b9a947778",
-   "source": "Inc42",
-   "region": "india",
-   "weight": 1,
-   "title": "New-Age Tech Stocks Add $6.5 Bn In M-Cap This Week, Swiggy Zooms 21%",
-   "url": "https://inc42.com/buzz/new-age-tech-stocks-add-6-5-bn-in-m-cap-this-week-swiggy-zooms-21/",
-   "date": "2026-12-12T15:22:32+00:00",
-   "excerpt": "Swiggy staged a sharp recovery this week, gaining 21.1% even as the performance of new-age tech stocks remained mixed. Of…"
-  },
-  {
-   "id": "1f86b7f1a5da",
-   "source": "Inc42",
-   "region": "india",
-   "weight": 1,
-   "title": "Marriott Invests ₹50 Cr In OYO Parent PRISM’s IPO",
-   "url": "https://inc42.com/buzz/marriott-invests-%e2%82%b950-cr-in-oyo-parent-prisms-ipo/",
-   "date": "2026-12-12T13:57:43+00:00",
-   "excerpt": "US-based hospitality giant Marriott International has invested about ₹50 Cr in the ₹3,350 Cr IPO of OYO parent PRISM, sources…"
-  },
-  {
-   "id": "9738bfa88f8c",
+   "id": "dea02adccf6c",
    "source": "afaqs",
    "region": "india",
    "weight": 2,
-   "title": "India Today Group adds UPI checkout to its subscription model",
-   "url": "https://www.afaqs.com/companies/india-today-group-adds-upi-checkout-to-its-subscription-model-12902837",
-   "date": "2026-12-12T13:53:24+00:00",
-   "excerpt": "India Today Group has made it easier for readers to move from anonymous visitors to subscribed customers. The group has deployed Google's full Reader Revenue…"
+   "title": "Dove puts the spotlight on rinse-off skincare with ‘Sinkfluencing’",
+   "url": "https://www.afaqs.com/news/advertising/dove-puts-the-spotlight-on-rinse-off-skincare-with-sinkfluencing-12907203",
+   "date": "2026-12-14T10:10:55+00:00",
+   "excerpt": "Dove has launched ‘Sinkfluencing’, a digital-first campaign for its new Derma Face+ Cleansers, questioning whether active ingredients in face washes benefit the skin or simply…"
   },
   {
-   "id": "70eb226a358b",
-   "source": "afaqs",
+   "id": "36f8ce2b9d59",
+   "source": "MediaNews4U",
    "region": "india",
-   "weight": 2,
-   "title": "Arjun Ravisanker signs off as marketing director from Swiggy after eight years",
-   "url": "https://www.afaqs.com/people-spotting/people-movement/arjun-ravisanker-signs-off-as-marketing-director-from-swiggy-after-eight-years-12902764",
-   "date": "2026-12-12T13:32:39+00:00",
-   "excerpt": "Arjun Ravisanker has announced his departure from Swiggy in Bengaluru after more than eight years with the company, signing off on LinkedIn , where he…"
+   "weight": 1,
+   "title": "Harshad Jain named Chief Marketing Officer at Muthoot Fincorp",
+   "url": "https://www.medianews4u.com/harshad-jain-named-chief-marketing-officer-at-muthoot-fincorp/",
+   "date": "2026-12-14T10:05:51+00:00",
+   "excerpt": "Mumbai: Muthoot Fincorp has appointed Harshad Jain as its Chief Marketing Officer (CMO). Jain joins the company with over 18 years of experience in integrated…"
   },
   {
-   "id": "ca05f9e81436",
+   "id": "bcd85aab53b6",
    "source": "YourStory",
    "region": "india",
    "weight": 1,
-   "title": "From aerospace to AI: 22 Gujarat startups secure funding at SFIC 2026",
-   "url": "https://yourstory.com/2026/12/gujarat-startups-funding-280-crore-sfic-2026",
-   "date": "2026-12-12T13:07:13+00:00",
-   "excerpt": "Gujarat’s Seva First Startup Conclave 2026 recorded Rs 280 crore in investment commitments across 76 deals involving 73 startups. The event also saw Rs 87.32…"
+   "title": "Bombay High Court dismisses Skoda Volkswagen's plea against $1.4B tax demand by Customs",
+   "url": "https://yourstory.com/2026/12/bombay-high-court-dismisses-skoda-volkswagens-plea-tax-demand-by-customs",
+   "date": "2026-12-14T10:02:59+00:00",
+   "excerpt": "Customs authorities have accused the company of deliberately misleading them by importing parts as individual components in separate shipments, instead of as \"completely knocked down\"…"
+  },
+  {
+   "id": "6279e91d2b42",
+   "source": "MediaNews4U",
+   "region": "india",
+   "weight": 1,
+   "title": "NODWIN Gaming’s Google Play Arena Links Amateur Esports Talent with MS Dhoni’s Team",
+   "url": "https://www.medianews4u.com/nodwin-gamings-google-play-arena-links-amateur-esports-talent-with-ms-dhonis-team/",
+   "date": "2026-12-14T09:54:35+00:00",
+   "excerpt": "Mumbai: NODWIN Gaming has announced that Google Play Arena (GPA) has crossed 490,000 individual registrations from amateur players across India. The company has also confirmed…"
+  },
+  {
+   "id": "b767ff770404",
+   "source": "afaqs",
+   "region": "india",
+   "weight": 2,
+   "title": "Apollo Tyres marks 50 years with a special Team India jersey",
+   "url": "https://www.afaqs.com/news/mktg/apollo-tyres-marks-50-years-with-a-special-team-india-jersey-12907080",
+   "date": "2026-12-14T09:46:48+00:00",
+   "excerpt": "The Board of Control for Cricket in India (BCCI) and Apollo Tyres have unveiled a limited-edition identity on the Team India jersey to mark the…"
+  },
+  {
+   "id": "e5dd588aefe8",
+   "source": "afaqs",
+   "region": "india",
+   "weight": 2,
+   "title": "From cryptic newspaper ads to Mukesh Mills: How Fred again built India tour buzz",
+   "url": "https://www.afaqs.com/news/mktg/from-cryptic-newspaper-ads-to-mukesh-mills-how-fred-again-built-india-tour-buzz-12907056",
+   "date": "2026-12-14T09:46:31+00:00",
+   "excerpt": "A surprise gig at an abandoned Mumbai mill, a WhatsApp group buzzing with location updates and fans being asked to cover their phone cameras. Fred…"
+  },
+  {
+   "id": "5f05bf8cc696",
+   "source": "MediaNews4U",
+   "region": "india",
+   "weight": 1,
+   "title": "Apollo Tyres and BCCI Unveil Golden Jubilee Logo on Team India Jersey",
+   "url": "https://www.medianews4u.com/apollo-tyres-and-bcci-unveil-golden-jubilee-logo-on-team-india-jersey/",
+   "date": "2026-12-14T09:43:14+00:00",
+   "excerpt": "Mumbai: The Board of Control for Cricket in India (BCCI) and Apollo Tyres have unveiled a limited-edition identity on the Team India jersey to mark…"
+  },
+  {
+   "id": "1e370d7fc9a6",
+   "source": "afaqs",
+   "region": "india",
+   "weight": 2,
+   "title": "realme introduces ‘Own Your Game’ as new global brand slogan",
+   "url": "https://www.afaqs.com/news/advertising/realme-introduces-own-your-game-as-new-global-brand-slogan-12907109",
+   "date": "2026-12-14T09:38:05+00:00",
+   "excerpt": "realme has introduced ‘Own Your Game’ as its new global brand slogan, signalling a greater focus on mobile gaming and young consumers. The announcement coincides…"
+  },
+  {
+   "id": "d11ce693706f",
+   "source": "MediaNews4U",
+   "region": "india",
+   "weight": 1,
+   "title": "ting Studios Creates Film Announcing Rohit Sharma’s Return as Mumbai Indians Captain",
+   "url": "https://www.medianews4u.com/ting-studios-creates-film-announcing-rohit-sharmas-return-as-mumbai-indians-captain/",
+   "date": "2026-12-14T09:32:32+00:00",
+   "excerpt": "Mumbai: Mumbai Indians has announced Rohit Sharma's return as captain of its men's team through a film produced entirely by ting Studios. Sharma, a five-time…"
+  },
+  {
+   "id": "581f6ffcfa53",
+   "source": "Inc42",
+   "region": "india",
+   "weight": 1,
+   "title": "Constl Raises $60 Mn To Scale Fibre Connectivity For AI, Data Centres",
+   "url": "https://inc42.com/buzz/constl-raises-60-mn-to-scale-fibre-connectivity-for-ai-data-centres/",
+   "date": "2026-12-14T09:23:26+00:00",
+   "excerpt": "Constl, a subsidiary of Space World Group, has netted $60 (about ₹553 Cr) in equity funding round from 360 ONE…"
+  },
+  {
+   "id": "48d4e8b7995c",
+   "source": "afaqs",
+   "region": "india",
+   "weight": 2,
+   "title": "PUMA turns Vaibhav Sooryavanshi's sixes into fan headgear",
+   "url": "https://www.afaqs.com/news/mktg/puma-turns-vaibhav-sooryavanshis-sixes-into-fan-headgear-12907018",
+   "date": "2026-12-14T09:19:17+00:00",
+   "excerpt": "PUMA India has introduced Sooryavanshield, a spectator headgear concept inspired by cricketer Vaibhav Sooryavanshi's six-hitting ability. The headgear features two foldable visors that fans can…"
+  },
+  {
+   "id": "07362c907472",
+   "source": "YourStory",
+   "region": "india",
+   "weight": 1,
+   "title": "Toys and games brand Skillmatics raises Rs 600 Cr in funding round led by Premji Invest",
+   "url": "https://yourstory.com/2026/12/toys-games-brand-skillmatics-raises-rs-600-cr-funding-premji-invest",
+   "date": "2026-12-14T09:14:06+00:00",
+   "excerpt": "Skillmatics will use the funding to expand into newer product categories and deepen its presence across its core markets of the United States, India and…"
+  },
+  {
+   "id": "3c08ae5ac87e",
+   "source": "afaqs",
+   "region": "india",
+   "weight": 2,
+   "title": "Instamart exclusively launches Hot Wheels 1:43 range in India",
+   "url": "https://www.afaqs.com/news/mktg/instamart-exclusively-launches-hot-wheels-143-range-in-india-12907045",
+   "date": "2026-12-14T09:10:31+00:00",
+   "excerpt": "Instamart has partnered with Mattel to launch the Hot Wheels 1:43 range in India. The collection features 16 models across four themes and is available…"
+  },
+  {
+   "id": "ee1075ddeba4",
+   "source": "Inc42",
+   "region": "india",
+   "weight": 1,
+   "title": "Fibe IPO: Issue Subscribed 1.47X On Day 3 So Far",
+   "url": "https://inc42.com/buzz/fibe-ipo-issue-oversubscribed-1-47x-on-day-3-so-far/",
+   "date": "2026-12-14T09:03:32+00:00",
+   "excerpt": "Lending tech company Fibe’s IPO sailed through during the early hours of the final day of bidding. As of 14:18…"
+  },
+  {
+   "id": "689058e4a89b",
+   "source": "afaqs",
+   "region": "india",
+   "weight": 2,
+   "title": "MuscleBlaze announced official title partner of HYROX Noida 2027",
+   "url": "https://www.afaqs.com/news/mktg/muscleblaze-announced-official-title-partner-of-hyrox-noida-2027-12906853",
+   "date": "2026-12-14T08:44:49+00:00",
+   "excerpt": "MuscleBlaze has come on board as the official title partner of HYROX Noida 2027, scheduled to take place on January 16 and 17, 2027, at…"
+  },
+  {
+   "id": "14cb72dba7e2",
+   "source": "Inc42",
+   "region": "india",
+   "weight": 1,
+   "title": "PRISM IPO: Issue Subscribed 61% On Day 2 So Far, Retail Quota Oversubscribed",
+   "url": "https://inc42.com/buzz/prism-ipo-issue-subscribed-61-on-day-2-so-far-retail-quota-oversubscribed/",
+   "date": "2026-12-14T08:38:52+00:00",
+   "excerpt": "OYO parent PRISM’s initial public offering (IPO) has been subscribed 61% on the second day of bidding till now, with…"
+  },
+  {
+   "id": "acacc0606914",
+   "source": "MediaNews4U",
+   "region": "india",
+   "weight": 1,
+   "title": "realme targets young consumers with new ‘Own Your Game’ brand slogant",
+   "url": "https://www.medianews4u.com/realme-targets-young-consumers-with-new-own-your-game-brand-slogant/",
+   "date": "2026-12-14T08:33:27+00:00",
+   "excerpt": "New Delhi: realme has unveiled its new brand slogan, “ Own Your Game ”, marking its evolution from an industry challenger to a game-changer. Announced…"
+  },
+  {
+   "id": "2a15f21b1c3c",
+   "source": "Inc42",
+   "region": "india",
+   "weight": 1,
+   "title": "Atomberg IPO: Issue Subscribed 9X On Day 2 So Far",
+   "url": "https://inc42.com/buzz/atomberg-ipo-issue-oversubscribed-9x-on-day-2-so-far/",
+   "date": "2026-12-14T08:22:45+00:00",
+   "excerpt": "Consumer tech company Atomberg’s ₹1,329.4 Cr IPO continues to see strong investors’ interest on the second day of bidding. The…"
+  },
+  {
+   "id": "7213614e1efb",
+   "source": "MediaNews4U",
+   "region": "india",
+   "weight": 1,
+   "title": "Thanigasalam Murugadass joins Sony Pictures Networks India as Marketing Lead for Sony Vizha and Sony LIV Tamil",
+   "url": "https://www.medianews4u.com/thanigasalam-murugadass-joins-sony-pictures-networks-india-as-marketing-lead-for-sony-vizha-and-sony-liv-tamil/",
+   "date": "2026-12-14T08:21:54+00:00",
+   "excerpt": "Mumbai: Thanigasalam Murugadass has joined Sony Pictures Networks India as Marketing Lead for Sony Vizha and Sony LIV Tamil. In his new role, he will…"
+  },
+  {
+   "id": "f22d75110ab3",
+   "source": "YourStory",
+   "region": "india",
+   "weight": 1,
+   "title": "Why a Kashmir founder is struggling to hire despite offering Rs 1.2 lakh/month",
+   "url": "https://yourstory.com/2026/12/why-a-kashmir-founder-is-struggling-to-hire-despite-offering-rs-12-lakhmonth",
+   "date": "2026-12-14T08:20:47+00:00",
+   "excerpt": "Shark Tank India-featured Tramboo Sports has spent over Rs 5 lakh trying to train local workers over three years, without a single candidate completing the…"
+  },
+  {
+   "id": "25df07130e9e",
+   "source": "YourStory",
+   "region": "india",
+   "weight": 1,
+   "title": "Constl raises $60M in equity from 360 One Asset",
+   "url": "https://yourstory.com/2026/12/constl-raises-60m-in-equity-from-360-one-asset",
+   "date": "2026-12-14T08:16:56+00:00",
+   "excerpt": "Constl said it will use the funding to expand its pan-India network infrastructure and meet the growing connectivity needs of hyperscalers, data centres and cloud…"
+  },
+  {
+   "id": "e3d8bc6a1035",
+   "source": "Inc42",
+   "region": "india",
+   "weight": 1,
+   "title": "Nabhdrishti Aerospace Raises ₹77 Cr To Scale Jet Engine Manufacturing",
+   "url": "https://inc42.com/buzz/nabhdrishti-aerospace-raises-%e2%82%b977-cr-to-scale-jet-engine-manufacturing/",
+   "date": "2026-12-14T08:11:00+00:00",
+   "excerpt": "Bengaluru-based deeptech startup Nabhdrishti Aerospace has raised ₹77 Cr (about $8.3 Mn) in a Pre-Series A round led by 35North…"
+  },
+  {
+   "id": "ce70403c73c1",
+   "source": "afaqs",
+   "region": "india",
+   "weight": 2,
+   "title": "Mars elevates Vipasha Bhardwaj to senior brand manager – Snickers",
+   "url": "https://www.afaqs.com/people-spotting/mars-elevates-vipasha-bhardwaj-to-senior-brand-manager-snickers-12906643",
+   "date": "2026-12-14T07:58:29+00:00",
+   "excerpt": "Vipasha Bhardwaj has taken on the role of senior brand manager for Snickers at Mars. She announced her new position in a LinkedIn post, writing:…"
+  },
+  {
+   "id": "b99c0401bb95",
+   "source": "YourStory",
+   "region": "india",
+   "weight": 1,
+   "title": "Startup news and updates: daily roundup (December 14, 2026)",
+   "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-14-2026",
+   "date": "2026-12-14T07:55:53+00:00",
+   "excerpt": "YourStory presents the daily news roundup from the Indian startup ecosystem and beyond. Here's the roundup for Monday, December 14, 2026."
+  },
+  {
+   "id": "47ddd25d8051",
+   "source": "Social Samosa",
+   "region": "india",
+   "weight": 2,
+   "title": "Meta platforms face disruption as users report issues with WhatsApp, Instagram and Facebook",
+   "url": "https://www.socialsamosa.com/news-2/meta-platforms-disruption-users-report-issues-whatsapp-instagram-facebook-12906625",
+   "date": "2026-12-14T07:35:08+00:00",
+   "excerpt": "Users of WhatsApp, Instagram and Facebook reported difficulties accessing the Meta-owned platforms on Monday, December 14. The complaints included connectivity issues, app-loading failures and problems…"
+  },
+  {
+   "id": "cfcd8cfd83d7",
+   "source": "YourStory",
+   "region": "india",
+   "weight": 1,
+   "title": "Kotak Mahindra Bank services disrupted nationwide; UPI, mobile banking, ATMs hit by technical glitch",
+   "url": "https://yourstory.com/2026/12/kotak-mahindra-bank-services-disrupted-nationwide",
+   "date": "2026-12-14T07:32:06+00:00",
+   "excerpt": "Kotak Mahindra Bank customers across India faced disruptions to UPI, net banking, mobile apps and ATM services following a technical glitch after scheduled maintenance."
+  },
+  {
+   "id": "604ee587f53a",
+   "source": "MediaNews4U",
+   "region": "india",
+   "weight": 1,
+   "title": "BT MindRush 2026 Spotlights India Inc.’s Future in the New Global Order; India’s Best CEOs Awards Honour Industry Leaders",
+   "url": "https://www.medianews4u.com/bt-mindrush-2026-spotlights-india-inc-s-future-in-the-new-global-order-indias-best-ceos-awards-honour-industry-leaders/",
+   "date": "2026-12-14T07:27:58+00:00",
+   "excerpt": "Mumbai: Business Today successfully hosted the BT MindRush Summit 2026 and BT India’s Best CEOs Awards at La Grande Maison, Sofitel Mumbai, bringing together some…"
+  },
+  {
+   "id": "c56bbc72ef6b",
+   "source": "Social Samosa",
+   "region": "india",
+   "weight": 2,
+   "title": "Nike After Dark Tour Mumbai 2026 draws over 4,600 women for 10 km night race",
+   "url": "https://www.socialsamosa.com/industry-updates/nike-after-dark-tour-mumbai-2026-draws-4600-women-10-km-night-race-12906559",
+   "date": "2026-12-14T07:27:13+00:00",
+   "excerpt": "The second edition of the Nike After Dark Tour (ADT) in Mumbai brought together more than 4,600 registered runners for a 10 km night race…"
+  },
+  {
+   "id": "acadcb49aa72",
+   "source": "MediaNews4U",
+   "region": "india",
+   "weight": 1,
+   "title": "PUMA turns Vaibhav Sooryavanshi’s six-hitting prowess into fan merchandise with Sooryavanshield",
+   "url": "https://www.medianews4u.com/puma-turns-vaibhav-sooryavanshis-six-hitting-prowess-into-fan-merchandise-with-sooryavanshield/",
+   "date": "2026-12-14T07:22:25+00:00",
+   "excerpt": "Mumbai: Sports brand PUMA India has introduced Sooryavanshield, a spectator headgear inspired by the six-hitting prowess of young cricketer Vaibhav Sooryavanshi. Developed and prototyped in-house…"
+  },
+  {
+   "id": "2779b3c27c36",
+   "source": "Inc42",
+   "region": "india",
+   "weight": 1,
+   "title": "Exclusive: Former Swiggy Executives Raise $2.2 Mn For Fitness Startup FreeFly",
+   "url": "https://inc42.com/buzz/exclusive-former-swiggy-executives-raise-2-mn-for-fitness-startup-freefly/",
+   "date": "2026-12-14T07:21:07+00:00",
+   "excerpt": "Bengaluru-based fitness startup FreeFly has raised $2.2 Mn (about ₹20.3 Cr) in a pre-seed funding round co-led by OTP Ventures…"
+  },
+  {
+   "id": "33c3e4b683ae",
+   "source": "Social Samosa",
+   "region": "india",
+   "weight": 2,
+   "title": "East India leads fashion trend adoption, with 65% open to new styles against 56% nationally: Report",
+   "url": "https://www.socialsamosa.com/report/east-india-leads-fashion-trend-adoption-65-open-to-new-styles-56-nationally-12906466",
+   "date": "2026-12-14T07:18:03+00:00",
+   "excerpt": "East India leads the country in openness to fashion trends, while West and South India record a higher overall Fashion Quotient, according to Mynthesis: The…"
+  },
+  {
+   "id": "3b89490e4a8e",
+   "source": "Inc42",
+   "region": "india",
+   "weight": 1,
+   "title": "Coverfox Targets ₹450 Cr Revenue In FY27 After Over 3X Growth In FY26",
+   "url": "https://inc42.com/buzz/coverfox-targets-%e2%82%b9450-cr-revenue-in-fy27-after-over-3x-growth-in-fy26/",
+   "date": "2026-12-14T07:08:21+00:00",
+   "excerpt": "Insurtech startup Coverfox Insurance Broking is targeting ₹450 Cr in revenue in FY27 after its operating revenue more than tripled…"
+  },
+  {
+   "id": "2624efbddf46",
+   "source": "YourStory",
+   "region": "india",
+   "weight": 1,
+   "title": "SpiceJet appoints new statutory auditors amid Rs 5,500 Cr fundraising push",
+   "url": "https://yourstory.com/2026/12/spicejet-appoints-new-statutory-auditors-amid-rs-5500-cr-fundraising-push",
+   "date": "2026-12-14T07:04:26+00:00",
+   "excerpt": "The cash-strapped airline aims to submit its June quarter financial results by December 31 as it seeks fresh capital to restore operations."
+  },
+  {
+   "id": "67b5863d4b38",
+   "source": "afaqs",
+   "region": "india",
+   "weight": 2,
+   "title": "LatentView Analytics appoints Deepak Ladha as head of growth",
+   "url": "https://www.afaqs.com/people-spotting/latentview-analytics-appoints-deepak-ladha-as-head-of-growth-12906439",
+   "date": "2026-12-14T06:59:15+00:00",
+   "excerpt": "LatentView Analytics has appointed Deepak Kumar Ladha as head of growth, effective immediately. He will lead new client acquisition and market expansion at the AI-driven…"
+  },
+  {
+   "id": "e4e31b569824",
+   "source": "Social Samosa",
+   "region": "india",
+   "weight": 2,
+   "title": "Microdramas won the audience in 2026. Brands now want results",
+   "url": "https://www.socialsamosa.com/experts-speak/microdramas-won-audience-2026-brands-want-results-12899238",
+   "date": "2026-12-14T06:49:20+00:00",
+   "excerpt": "In 2026, it seemed like everyone and their grandmother had found a microdrama to binge. Between revenge plots, family secrets, unexpected romances and cliffhangers that…"
+  },
+  {
+   "id": "c34728641b65",
+   "source": "Social Samosa",
+   "region": "india",
+   "weight": 2,
+   "title": "Google Search, Havells and Tata Capital among JioStar's 16 sponsors for Sri Lanka's tour of India 2026",
+   "url": "https://www.socialsamosa.com/industry-updates/google-search-havells-tata-capital-jiostar-16-sponsors-sri-lanka-tour-of-india-2026-12906318",
+   "date": "2026-12-14T06:33:56+00:00",
+   "excerpt": "JioStar has onboarded 16 sponsors across categories for Sri Lanka's tour of India 2026, which comprises three One-Day Internationals (ODIs) and three Twenty20 Internationals (T20Is).…"
+  },
+  {
+   "id": "92c4b7515480",
+   "source": "Social Samosa",
+   "region": "india",
+   "weight": 2,
+   "title": "The Bisleri controversy: A wake-up call for India & consumer industry",
+   "url": "https://www.socialsamosa.com/guest-post/the-bisleri-controversy-wake-up-call-for-india-consumer-industry-12906255",
+   "date": "2026-12-14T06:14:26+00:00",
+   "excerpt": "There is a reason certain brand names become part of everyday language. They move beyond the product they sell and become shorthand for an entire…"
+  },
+  {
+   "id": "9c87066d275f",
+   "source": "afaqs",
+   "region": "india",
+   "weight": 2,
+   "title": "Muthoot FinCorp appoints Harshad Jain as CMO",
+   "url": "https://www.afaqs.com/people-spotting/muthoot-fincorp-appoints-harshad-jain-as-cmo-12906253",
+   "date": "2026-12-14T06:09:34+00:00",
+   "excerpt": "Harshad Jain has joined Muthoot FinCorp as chief marketing officer (CMO). Muthoot FinCorp announced his appointment in a LinkedIn post, welcoming him to the company…"
+  },
+  {
+   "id": "fea92e287c3a",
+   "source": "YourStory",
+   "region": "india",
+   "weight": 1,
+   "title": "Meta platforms face disruption reports in India",
+   "url": "https://yourstory.com/2026/12/meta-platforms-face-disruption-reports-in-india",
+   "date": "2026-12-14T06:05:39+00:00",
+   "excerpt": "Reported issues included messaging and app access on WhatsApp, app and feed problems on Instagram, and app, feed and publishing issues on Facebook."
+  },
+  {
+   "id": "56e395d15689",
+   "source": "Inc42",
+   "region": "india",
+   "weight": 1,
+   "title": "MeitY Eases CCTV Rules To Address Component Shortages",
+   "url": "https://inc42.com/buzz/meity-eases-cctv-rules-to-address-component-shortages/",
+   "date": "2026-12-14T05:51:06+00:00",
+   "excerpt": "The Ministry of Electronics and Information Technology (MeitY) has allowed manufacturers to replace certain memory components in already-certified CCTV cameras,…"
+  },
+  {
+   "id": "774a82b2b343",
+   "source": "Inc42",
+   "region": "india",
+   "weight": 1,
+   "title": "IndiGo Restores Systems After Microsoft Azure Outage, Around 12% Of Flights Cancelled",
+   "url": "https://inc42.com/buzz/indigo-restores-systems-after-microsoft-azure-outage-around-12-of-flights-cancelled/",
+   "date": "2026-12-14T05:41:58+00:00",
+   "excerpt": "India’s largest airline IndiGo said it has restored its systems after a Microsoft Azure outage disrupted its operations, leading to…"
+  },
+  {
+   "id": "bec500fc5206",
+   "source": "afaqs",
+   "region": "india",
+   "weight": 2,
+   "title": "UP Warriorz launches micro-drama series ‘Lafda’ with Dolly Singh",
+   "url": "https://www.afaqs.com/news/mktg/up-warriorz-launches-micro-drama-series-lafda-with-dolly-singh-12906072",
+   "date": "2026-12-14T05:21:33+00:00",
+   "excerpt": "UP Warriorz, the Women's Premier League (WPL) franchise owned by Capri Sports, has collaborated with content creator and actor Dolly Singh to launch Lafda, a…"
+  },
+  {
+   "id": "2bbf39c0fbee",
+   "source": "YourStory",
+   "region": "india",
+   "weight": 1,
+   "title": "94% of digital payment users surveyed want to block transactions within minutes of suspected fraud",
+   "url": "https://yourstory.com/2026/12/94-of-digital-payment-users-surveyed-block-transactions-minutes-suspected-fraud",
+   "date": "2026-12-14T05:18:52+00:00",
+   "excerpt": "A LocalCircles survey finds that 94 per cent of digital payment users polled want to be able to block transactions within minutes of a suspected…"
+  },
+  {
+   "id": "64566096cab4",
+   "source": "Inc42",
+   "region": "india",
+   "weight": 1,
+   "title": "Meta Apps Face Disruptions, WhatsApp Draws Over 11K Outage Reports",
+   "url": "https://inc42.com/buzz/meta-apps-face-disruptions-whatsapp-draws-over-11k-outage-reports/",
+   "date": "2026-12-14T05:13:44+00:00",
+   "excerpt": "Users across several countries, including India, reported disruptions to Meta-owned WhatsApp, Instagram, Facebook, and Messenger today. Outage tracker Downdetector recorded…"
+  },
+  {
+   "id": "a0b2170f0b4b",
+   "source": "Inc42",
+   "region": "india",
+   "weight": 1,
+   "title": "Kotak Mahindra Bank Outage Hits UPI Payments, Digital Banking",
+   "url": "https://inc42.com/buzz/kotak-mahindra-bank-outage-hits-upi-payments-digital-banking/",
+   "date": "2026-12-14T04:54:33+00:00",
+   "excerpt": "Kotak Mahindra Bank customers faced disruptions in UPI payments, net banking, and mobile banking apps today, with users reporting failed…"
+  },
+  {
+   "id": "662027dd7ae1",
+   "source": "YourStory",
+   "region": "india",
+   "weight": 1,
+   "title": "Microsoft Azure outage disrupts 270 IndiGo flights",
+   "url": "https://yourstory.com/2026/12/microsoft-azure-outage-disrupts-270-indigo-flights",
+   "date": "2026-12-14T03:57:25+00:00",
+   "excerpt": "The outage impacted roughly 12% of IndiGo’s 2,200-odd daily flights. The airline offered affected passengers a full refund or a free change to another flight…"
+  },
+  {
+   "id": "f6b27b9a3d87",
+   "source": "afaqs",
+   "region": "india",
+   "weight": 2,
+   "title": "Making existing websites AI-ready: What can brands fix without a complete rebuild?",
+   "url": "https://www.afaqs.com/ai-search-lab/making-existing-websites-ai-ready-what-can-brands-fix-without-a-complete-rebuild-12905884",
+   "date": "2026-12-14T03:52:12+00:00",
+   "excerpt": "For a marketing team, few technology proposals sound more exhausting than rebuilding an enterprise website. There are content management systems, integrations, analytics configurations, SEO rankings…"
+  },
+  {
+   "id": "b86b9931d672",
+   "source": "ET BrandEquity",
+   "region": "india",
+   "weight": 2,
+   "title": "AI Has Raised the Floor. Mind Your Head",
+   "url": "https://brandequity.economictimes.indiatimes.com/news/digital/ai-has-raised-the-floor-mind-your-head/136714663",
+   "date": "2026-12-14T03:33:56+00:00",
+   "excerpt": "AI can speed advertising production, but producing more content does not create stronger campaigns. Brands may adopt it mainly to reduce costs or satisfy executives,…"
+  },
+  {
+   "id": "a10abf93db8c",
+   "source": "ET BrandEquity",
+   "region": "india",
+   "weight": 2,
+   "title": "Generali Central Life Insurance bets on non-metro growth with OOH push across 100+ cities",
+   "url": "https://brandequity.economictimes.indiatimes.com/news/marketing/generali-central-life-insurance-bets-on-non-metro-growth-with-ooh-push-across-100-cities/136714355",
+   "date": "2026-12-14T03:09:51+00:00",
+   "excerpt": "With 65 per cent of its business coming from non-metros, Generali Central Life Insurance is expanding its distribution network, strengthening its child and retirement propositions…"
+  },
+  {
+   "id": "836b30f8f984",
+   "source": "ET BrandEquity",
+   "region": "india",
+   "weight": 2,
+   "title": "ETBE 2026 in Review: Retail media market closes 2026 at Rs 33,000 Cr",
+   "url": "https://brandequity.economictimes.indiatimes.com/news/business-of-brands/etbe-2026-in-review-retail-media-market-closes-2026-at-rs-33000-cr/136714247",
+   "date": "2026-12-14T03:03:18+00:00",
+   "excerpt": "India’s retail media market is set for rapid growth in 2026, with investment forecasts ranging from INR 30,000 crore to INR 33,000 crore. WPP Media…"
+  },
+  {
+   "id": "1eeffda17124",
+   "source": "Inc42",
+   "region": "india",
+   "weight": 1,
+   "title": "How Meesho Got Going, Feuds And Fallouts Of 2026 & More",
+   "url": "https://inc42.com/buzz/how-meesho-got-going-feuds-and-fallouts-of-2026-more/",
+   "date": "2026-12-14T02:30:51+00:00",
+   "excerpt": "Meesho’s Year Of New Tricks Meesho spent 2026 stretching beyond its affordable ecommerce roots. It bought Kirana Club, tested logistics…"
+  },
+  {
+   "id": "519e946ed41c",
+   "source": "Social Samosa",
+   "region": "india",
+   "weight": 2,
+   "title": "Motul India allocates 40-50% of ATL spends to digital, looks to expand motorsports engagement",
+   "url": "https://www.socialsamosa.com/marketing-shorts/motul-india-allocates-40-50-of-atl-spends-to-digital-looks-to-expand-motorsports-engagement-12900357",
+   "date": "2026-12-14T02:30:37+00:00",
+   "excerpt": "India's two-wheeler market is gradually moving beyond its traditional association with everyday commuting. While commuter motorcycles continue to account for a significant part of the…"
+  },
+  {
+   "id": "06cab448fed7",
+   "source": "Search Engine Roundtable",
+   "region": "global",
+   "weight": 2,
+   "title": "Google Drops Its Seasonal Holidays Doodle",
+   "url": "https://www.seroundtable.com/google-removes-seasonal-holidays-doodle-42750.html",
+   "date": "2026-12-13T13:17:00+00:00",
+   "excerpt": "Google has removed the Seasonal Holidays Doodle it posted for 2026 earlier this month. It is gone for some reason. Normally, this Seasonal Holidays Doodle…"
   },
   {
    "id": "8d0d41df68bc",
@@ -141,26 +571,6 @@
    "url": "https://www.searchenginejournal.com/seo-pulse-googles-year-in-search-a-fast-spam-update-ai-slop-signals/601109/",
    "date": "2026-12-12T13:00:00+00:00",
    "excerpt": "A spam update finished fast, year-end figures show longer queries, and new slides cover Discover's AI slop signals."
-  },
-  {
-   "id": "ce6d7cd3be6b",
-   "source": "Inc42",
-   "region": "india",
-   "weight": 1,
-   "title": "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More",
-   "url": "https://inc42.com/features/indian-listed-new-age-tech-company-tracker-market-cap-revenue-more/",
-   "date": "2026-12-12T12:21:59+00:00",
-   "excerpt": "For years, we at Inc42 have tracked the Indian tech startup ecosystem and seen it grow from a kid to…"
-  },
-  {
-   "id": "0e87c9628fc7",
-   "source": "Inc42",
-   "region": "india",
-   "weight": 1,
-   "title": "Indian Unicorn Tracker: Funding, Investors, Revenue And More",
-   "url": "https://inc42.com/features/indian-unicorn-tracker-funding-investors-revenue-and-more/",
-   "date": "2026-12-12T12:20:39+00:00",
-   "excerpt": "India’s unicorn club has its first defence tech entrant. Noida-based Raphe mPhibr raised ₹200 Cr at a $2.25 Bn valuation,…"
   },
   {
    "id": "29d508c63c9f",
@@ -181,96 +591,6 @@
    "url": "https://www.seroundtable.com/recap-12-11-2026-42745.html",
    "date": "2026-12-11T15:00:00+00:00",
    "excerpt": "Here is a recap of what happened in the search forums today..."
-  },
-  {
-   "id": "af3b8bcf24ad",
-   "source": "Social Samosa",
-   "region": "india",
-   "weight": 2,
-   "title": "Manini Thakur joins WPP Media as Vice President",
-   "url": "https://www.socialsamosa.com/industry-updates/manini-thakur-wpp-media-vice-president-12898258",
-   "date": "2026-12-11T07:02:59+00:00",
-   "excerpt": "Manini Thakur has joined WPP Media as Vice President, according to an announcement on her LinkedIn profile. “I’m happy to share that I’m starting a…"
-  },
-  {
-   "id": "8d00f6c29904",
-   "source": "afaqs",
-   "region": "india",
-   "weight": 2,
-   "title": "Wirality Wins Performance Marketing Mandate for Go Colors",
-   "url": "https://www.afaqs.com/industry-briefs/wirality-wins-performance-marketing-mandate-for-go-colors-12897774",
-   "date": "2026-12-11T05:05:25+00:00",
-   "excerpt": "Wirality has been appointed as the performance marketing partner for Go Colors, one of India’s most recognised bottomwear brands with over 800 stores nationwide. The…"
-  },
-  {
-   "id": "cc6e603e1ef6",
-   "source": "afaqs",
-   "region": "india",
-   "weight": 2,
-   "title": "Canara HSBC Life Insurance finds a lesson in Bumrah's bowling run-up",
-   "url": "https://www.afaqs.com/news/mktg/canara-hsbc-life-insurance-finds-a-lesson-in-bumrahs-bowling-run-up-12896754",
-   "date": "2026-12-11T00:01:37+00:00",
-   "excerpt": "A fast bowler's run-up is not usually something that occupies the minds of people outside cricket. But when the bowler in question is Jasprit Bumrah,…"
-  },
-  {
-   "id": "b3f75e29c903",
-   "source": "afaqs",
-   "region": "india",
-   "weight": 2,
-   "title": "afaqs! Unveils Huddle 2027, a Leadership Retreat for Marketing, Media and AdTech",
-   "url": "https://www.afaqs.com/afaqs-live-events/afaqs-unveils-huddle-2027-a-leadership-retreat-for-marketing-media-and-adtech-12888575",
-   "date": "2026-12-10T23:50:37+00:00",
-   "excerpt": "The future of marketing is no longer shaped by advertising alone. Artificial intelligence (AI), evolving consumer behaviour, commerce-led experiences and connected media are transforming how…"
-  },
-  {
-   "id": "ed2cfa55d048",
-   "source": "afaqs",
-   "region": "india",
-   "weight": 2,
-   "title": "Inside YouTube's new ad tools, and what brands are saying",
-   "url": "https://www.afaqs.com/news/digital/inside-youtubes-new-ad-tools-and-what-brands-are-saying-12897258",
-   "date": "2026-12-10T23:40:37+00:00",
-   "excerpt": "YouTube used Brandcast 2026 in Mumbai on December 10 to claim it now reaches over 120 million people aged 18 and above in India on…"
-  },
-  {
-   "id": "10dcb788769e",
-   "source": "afaqs",
-   "region": "india",
-   "weight": 2,
-   "title": "India's Got Latent contestants find a new stage in McDowell's Soda ad",
-   "url": "https://www.afaqs.com/news/advertising/indias-got-latent-contestants-find-a-new-stage-in-mcdowells-soda-ad-12895890",
-   "date": "2026-12-10T23:30:37+00:00",
-   "excerpt": "What would happen if India's Got Latent never existed? House of McDowell's Soda explores that possibility in its latest ad, bringing together four familiar faces…"
-  },
-  {
-   "id": "a200b8f6eda1",
-   "source": "afaqs",
-   "region": "india",
-   "weight": 2,
-   "title": "afaqs! Pause: Gaurav Nijhawan, Head of Marketing at MMTC-PAMP",
-   "url": "https://www.afaqs.com/afaqs-pause/afaqs-pause-gaurav-nijhawan-head-of-marketing-at-mmtc-pamp-12888617",
-   "date": "2026-12-10T23:20:37+00:00",
-   "excerpt": ""
-  },
-  {
-   "id": "a674a0ba8e11",
-   "source": "afaqs",
-   "region": "india",
-   "weight": 2,
-   "title": "With the collars comes curiosity: Learning is the new pet parenting",
-   "url": "https://www.afaqs.com/news/guest-article/with-the-collars-comes-curiosity-learning-is-the-new-pet-parenting-12896969",
-   "date": "2026-12-10T23:20:37+00:00",
-   "excerpt": "At mealtimes in many Indian homes with a dog, a second pot sits on the stove. Rice, plain chicken, no salt. It's cooked separately and…"
-  },
-  {
-   "id": "f1911ba9d494",
-   "source": "afaqs",
-   "region": "india",
-   "weight": 2,
-   "title": "Google tests discovery ads for AI-powered Search experiences",
-   "url": "https://www.afaqs.com/news/digital/google-tests-discovery-ads-for-ai-powered-search-experiences-12896064",
-   "date": "2026-12-10T12:22:11+00:00",
-   "excerpt": "Google is testing a new advertising format, called ‘discovery ads’, for its AI-powered Search experiences as the company explores ways to monetise changing search behaviour.…"
   }
  ]
 }
