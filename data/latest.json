@@ -1,7 +1,187 @@
 {
- "updated": "2026-12-13T05:35:04.160635+05:30",
+ "updated": "2026-12-16T05:34:51.900479+05:30",
  "mode": "claude",
  "days": [
+  {
+   "date": "2026-12-16",
+   "published": "2026-12-16T05:34:51.900479+05:30",
+   "items": [
+    {
+     "id": "a249277cd062",
+     "title": "Google Search Profiles Go Worldwide – Claim Yours & Track Social Content In Search Console",
+     "url": "https://www.searchenginejournal.com/google-search-profiles-go-worldwide-claim-yours-track-social-content-in-search-console/597449/",
+     "source": "Search Engine Journal",
+     "region": "global",
+     "date": "2026-12-15T15:00:59+00:00",
+     "excerpt": "See which social posts draw traffic from Google and use Search Console data to guide your next videos, captions, and topics.",
+     "category": "SEO & AI search",
+     "industries": [],
+     "impact": 3,
+     "impact_reason": "Search Console now shows which social posts bring Google traffic; useful for content planning.",
+     "india_lens": false,
+     "take": "If you post reels or videos about your business, open Search Console and look for the new social content view. Note which posts bring people from Google, then make more of that topic and reuse those captions and keywords.",
+     "take_cafe": "Check Search Console, if you have it set up, to see which of your Instagram posts people find through Google. Post more like those.",
+     "link": "/services/"
+    },
+    {
+     "id": "447dd2b388e4",
+     "title": "Salad Days refreshes brand identity to reflect shift beyond salads",
+     "url": "https://www.socialsamosa.com/industry-updates/salad-days-refreshes-brand-identity-shift-beyond-salads-12911000",
+     "source": "Social Samosa",
+     "region": "india",
+     "date": "2026-12-15T08:20:41+00:00",
+     "excerpt": "Salad Days has refreshed its brand identity as it moves from a salad-focused cloud kitchen business to a broader clean-eating brand. The rebrand includes a…",
+     "category": "Brand & campaigns",
+     "industries": [
+      "Restaurants & cafés"
+     ],
+     "impact": 3,
+     "impact_reason": "Salad Days refreshed its brand to widen beyond salads, a lesson for food brands outgrowing a niche.",
+     "india_lens": true,
+     "take": "If your food business has grown past what your name or look suggests, update your logo, menu and Google profile together so customers see one clear story. Do it in one go rather than piece by piece.",
+     "take_cafe": "If your café has outgrown its first idea, refresh your sign, menu and Instagram together so everything matches.",
+     "link": "/services/"
+    },
+    {
+     "id": "101ca3df2452",
+     "title": "BWS South 2026: How Britannia is using regional culture to build deeper consumer connections in South India",
+     "url": "https://brandequity.economictimes.indiatimes.com/news/marketing/bws-south-2026-how-britannia-is-using-regional-culture-to-build-deeper-consumer-connections-in-south-india/136745650",
+     "source": "ET BrandEquity",
+     "region": "india",
+     "date": "2026-12-15T03:44:06+00:00",
+     "excerpt": "Britannia connected with Tamil Nadu and Kerala consumers through campaigns rooted in local culture. In Tamil Nadu, Milk Bikis packs featured Thirukkural words, inviting people…",
+     "category": "Brand & campaigns",
+     "industries": [
+      "Restaurants & cafés",
+      "D2C"
+     ],
+     "impact": 3,
+     "impact_reason": "Britannia's local-culture campaigns in South India show how regional touches build connection.",
+     "india_lens": true,
+     "take": "Britannia put Thirukkural words on packs in Tamil Nadu. You can do the same at a small scale: use local language, festivals or neighbourhood references in your captions, packaging and offers so people in your city feel it was made for them.",
+     "take_cafe": "Use Bhopali or Hindi phrases, local festivals and nearby landmarks in your posts and menu names.",
+     "link": "/services/"
+    },
+    {
+     "id": "3abc1976a84b",
+     "title": "AI Assistants Told Shoppers To Wait For A Sale, Lovesac Says",
+     "url": "https://www.searchenginejournal.com/ai-assistants-told-shoppers-to-wait-for-a-sale-lovesac-says/601613/",
+     "source": "Search Engine Journal",
+     "region": "global",
+     "date": "2026-12-15T00:24:26+00:00",
+     "excerpt": "A retailer says AI assistants told shoppers to wait for a sale, and a site revision partly for AI search came as online sales fell.",
+     "category": "D2C & retail",
+     "industries": [
+      "D2C"
+     ],
+     "impact": 3,
+     "impact_reason": "A retailer reports AI assistants told shoppers to wait for a sale, hurting online sales.",
+     "india_lens": false,
+     "take": "Check what ChatGPT or Gemini says when you ask about your product category and your brand. If it hints at waiting for discounts, show clear reasons to buy now on your product pages, such as reviews, delivery times and festival offers.",
+     "take_cafe": "Ask an AI assistant about cafés in your area and see what it says about you. If it is wrong, fix your Google profile and website.",
+     "link": "/services/"
+    },
+    {
+     "id": "9daf84b5ef28",
+     "title": "Google Merchant Center To Turn On Automatic Image Improvements",
+     "url": "https://www.seroundtable.com/google-merchant-center-automatic-image-improvements-42761.html",
+     "source": "Search Engine Roundtable",
+     "region": "global",
+     "date": "2026-12-15T00:20:00+00:00",
+     "excerpt": "Google is notifying some Merchant Center merchants that it will enable automatic image improvements for eligible low-resolution images starting January 14, 2027.",
+     "category": "D2C & retail",
+     "industries": [
+      "D2C",
+      "Fashion"
+     ],
+     "impact": 3,
+     "impact_reason": "Merchant Center will auto-edit low-resolution product images from January 14, 2027.",
+     "india_lens": false,
+     "take": "If you sell products through Google Shopping, check your Merchant Center notices before January 14. Upload sharp, well-lit photos yourself so Google has less reason to alter them, and review how any automatic edits look.",
+     "take_cafe": "If you sell packaged goods online, use clear, bright photos of your products. Blurry pictures may get changed automatically from January 14.",
+     "link": "/services/"
+    },
+    {
+     "id": "7e39879dea5f",
+     "title": "Google Ads To Update Healthcare & Medical Advertising Policies For 2027",
+     "url": "https://www.seroundtable.com/google-ads-updates-healthcare-policy-42760.html",
+     "source": "Search Engine Roundtable",
+     "region": "global",
+     "date": "2026-12-14T23:15:00+00:00",
+     "excerpt": "Google is clarifying its advertising rules for over-the-counter (OTC) medications, pharmaceutical advertisers, and online pharmacies. As a result, Google will update its healthcare and medicines…",
+     "category": "Google ads",
+     "industries": [
+      "Clinics"
+     ],
+     "impact": 3,
+     "impact_reason": "Google is clarifying 2027 rules for medicine and pharmacy ads, affecting clinics and health sellers.",
+     "india_lens": false,
+     "take": "If you run Google Ads for a clinic, pharmacy or health products, read Google's updated healthcare policy page now. Check that your ad text and landing pages match it, so your ads are not disapproved when the rules start.",
+     "take_cafe": "Not for you unless you advertise medicines. If you ever run ads for health products, read Google's new rules first.",
+     "link": "/services/"
+    },
+    {
+     "id": "8731580d9df4",
+     "title": "How Small Businesses Can Build An SEO-Ready Website With AI",
+     "url": "https://www.searchenginejournal.com/build-seo-ai-website-bluehost-spa/600658/",
+     "source": "Search Engine Journal",
+     "region": "global",
+     "date": "2026-12-14T14:30:42+00:00",
+     "excerpt": "Learn how to build a website with AI that customers can find, from writing the brief to the SEO checks to run before launch.",
+     "category": "SEO & AI search",
+     "industries": [
+      "Restaurants & cafés",
+      "Salons & beauty",
+      "Clinics"
+     ],
+     "impact": 3,
+     "impact_reason": "Practical guide to building a findable small-business website with AI tools.",
+     "india_lens": false,
+     "take": "If your website is old or missing, you can draft one with an AI tool, but write the brief yourself: your area, services, prices and opening hours. Before launch, check page titles, your Google Business Profile link and that it loads fast on a phone.",
+     "take_cafe": "Put your menu, timings, address and Google Maps link on one simple page. Check it loads quickly on a phone.",
+     "link": "/services/"
+    },
+    {
+     "id": "85c842ea6c8e",
+     "title": "The Tracking Gaps And Pitfalls Of GEO: GA4 Missed 18 Of 24 Clicks From AI Assistants",
+     "url": "https://www.searchenginejournal.com/the-tracking-gaps-and-pitfalls-of-geo-ga4-missed-18-of-24-clicks-from-ai-assistants/599199/",
+     "source": "Search Engine Journal",
+     "region": "global",
+     "date": "2026-12-14T13:00:14+00:00",
+     "excerpt": "AI clicks can hide in GA4 Direct, as a controlled test of ChatGPT, Claude, Gemini, Copilot and Codex across web, desktop and iPhone apps shows.",
+     "category": "SEO & AI search",
+     "industries": [
+      "D2C"
+     ],
+     "impact": 3,
+     "impact_reason": "A test found GA4 missed most clicks from AI assistants, labelling them Direct.",
+     "india_lens": false,
+     "take": "Do not trust a rising Direct traffic number in GA4 as proof nothing new is working. Ask new customers how they found you, and add a simple 'How did you hear about us?' field to your forms.",
+     "take_cafe": "Ask new customers how they found you, since AI assistants and apps may not show up in your analytics.",
+     "link": "/services/"
+    },
+    {
+     "id": "99dcbd7f2ca4",
+     "title": "WooCommerce Vulnerability May Lead To Cross-Site Scripting Exploit",
+     "url": "https://www.searchenginejournal.com/woocommerce-vulnerability-may-lead-to-cross-site-scripting-exploit/601368/",
+     "source": "Search Engine Journal",
+     "region": "global",
+     "date": "2026-12-14T10:17:50+00:00",
+     "excerpt": "WooCommerce's latest security update addresses vulnerabilities with potentially serious consequences for online retailers.",
+     "category": "D2C & retail",
+     "industries": [
+      "D2C",
+      "Fashion"
+     ],
+     "impact": 3,
+     "impact_reason": "WooCommerce security update fixes vulnerabilities that could affect online stores.",
+     "india_lens": false,
+     "take": "If your online store runs on WooCommerce, ask your developer to install the latest update this week and take a backup first. Also remove plugins you no longer use, since they are common weak points.",
+     "take_cafe": "Only matters if you have a WooCommerce website. If so, ask whoever built it to install the latest update.",
+     "link": "/services/"
+    }
+   ]
+  },
   {
    "date": "2026-12-13",
    "published": "2026-12-13T05:35:04.160635+05:30",
