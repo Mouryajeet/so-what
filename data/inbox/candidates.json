@@ -1,56 +1,796 @@
 {
- "generated": "2026-12-23T03:32:32.946899+00:00",
+ "generated": "2026-12-24T03:37:52.145790+00:00",
  "count": 90,
  "items": [
   {
-   "id": "63962f8593fc",
+   "id": "f20424949154",
    "source": "MediaNews4U",
    "region": "india",
    "weight": 1,
-   "title": "Meta faces MeitY scrutiny over Facebook, Instagram content removals",
-   "url": "https://www.medianews4u.com/meta-faces-meity-scrutiny-over-facebook-instagram-content-removals/",
-   "date": "2026-12-23T03:25:44+00:00",
-   "excerpt": "New Delhi: India’s Ministry of Electronics and Information Technology (MeitY) has summoned representatives of Meta to explain the removal and blocking of content on Facebook…"
+   "title": "Six months into TV ratings blackout, MIB offers no clarity on BARC registration or resumption",
+   "url": "https://www.medianews4u.com/six-months-into-tv-ratings-blackout-mib-offers-no-clarity-on-barc-registration-or-resumption/",
+   "date": "2026-12-24T03:34:11+00:00",
+   "excerpt": "New Delhi: India's television broadcasting industry remains without an authorised audience measurement agency nearly six months after the suspension of ratings across all television genres,…"
   },
   {
-   "id": "f426ac7de633",
+   "id": "8b0420f15091",
+   "source": "YourStory",
+   "region": "india",
+   "weight": 1,
+   "title": "How a YC-backed founder built a Flightradar24 for Indian trains in a day",
+   "url": "https://yourstory.com/2026/12/yc-backed-founder-built-flightradar24-trains",
+   "date": "2026-12-24T03:30:14+00:00",
+   "excerpt": "TrainRadar is a Flightradar24-inspired platform for Indian trains. YC-backed founder Sarthak Aggarwal built it in a day using AI."
+  },
+  {
+   "id": "c49653b5a5a5",
+   "source": "MediaNews4U",
+   "region": "india",
+   "weight": 1,
+   "title": "India’s television industry sheds Rs 6,200 crore in 2025 as digital media widens lead; TV turnover falls for third year",
+   "url": "https://www.medianews4u.com/indias-television-industry-sheds-rs-6200-crore-in-2025-as-digital-media-widens-lead-tv-turnover-falls-for-third-year/",
+   "date": "2026-12-24T03:28:42+00:00",
+   "excerpt": "New Delhi: India's television industry continued to lose ground in an increasingly digital-first media landscape, with its turnover declining 9.1% to Rs 61,700 crore in…"
+  },
+  {
+   "id": "78a37ec4890f",
+   "source": "ET BrandEquity",
+   "region": "india",
+   "weight": 2,
+   "title": "New-age parents are driving India's babycare brands to rethink their marketing playbook",
+   "url": "https://brandequity.economictimes.indiatimes.com/news/marketing/new-age-parents-are-driving-indias-babycare-brands-to-rethink-their-marketing-playbook/137001007",
+   "date": "2026-12-24T03:01:13+00:00",
+   "excerpt": "Parents are spending more time researching ingredients, comparing products and seeking recommendations even before bringing a newborn home. As digital platforms change how families discover…"
+  },
+  {
+   "id": "008710c8dc37",
+   "source": "YourStory",
+   "region": "india",
+   "weight": 1,
+   "title": "Sarvam AI’s Rs 340 Cr compute bill; Royal Enfield maker backs Bounce",
+   "url": "https://yourstory.com/2026/12/sarvam-ais-rs-340-cr-compute-bill-royal-enfield-maker-backs-bounce",
+   "date": "2026-12-24T03:00:00+00:00",
+   "excerpt": "Sarvam AI’s FY26 revenue surged as it scaled its AI operations, but soaring compute costs, mounting losses and cash burn highlight the challenge of building…"
+  },
+  {
+   "id": "31031efb3849",
    "source": "afaqs",
    "region": "india",
    "weight": 2,
-   "title": "Nike terminates Kevin Durant’s lifetime deal",
-   "url": "https://www.afaqs.com/news/mktg/nike-terminates-kevin-durants-lifetime-deal-12938363",
-   "date": "2026-12-23T02:55:29+00:00",
-   "excerpt": "Nike has ended its business relationship with NBA star Kevin Durant after nearly two decades, terminating a partnership that included a lifetime endorsement deal signed…"
+   "title": "Shubhranshu Singh joins NDTV as consulting director",
+   "url": "https://www.afaqs.com/people-spotting/shubhranshu-singh-joins-ndtv-as-consulting-director-12942418",
+   "date": "2026-12-24T02:44:14+00:00",
+   "excerpt": "NDTV is drawing on a wider body of marketing expertise with the engagement of Shubhranshu Singh, whose career of over 25 years spans diverse industries,…"
   },
   {
-   "id": "258e9e557a0d",
+   "id": "08b71723bb69",
+   "source": "Social Samosa",
+   "region": "india",
+   "weight": 2,
+   "title": "Bhavya Taneja on why housing finance marketing can no longer rely on leads, reach and traditional funnels",
+   "url": "https://www.socialsamosa.com/marketing-shorts/bhavya-taneja-housing-finance-marketing-no-longer-rely-leads-reach-traditional-funnels-12913451",
+   "date": "2026-12-24T02:30:37+00:00",
+   "excerpt": "As housing finance demand expands beyond traditional metropolitan markets, lenders are rethinking how they reach, educate and engage prospective homebuyers. While digitally enabled customers compare…"
+  },
+  {
+   "id": "4626d317799f",
+   "source": "Social Samosa",
+   "region": "india",
+   "weight": 2,
+   "title": "Every December, Mariah Carey takes over. Here's what marketers can learn from it",
+   "url": "https://www.socialsamosa.com/samosa-snippets/december-mariah-carey-take-over-what-marketers-can-learn-from-it-12940466",
+   "date": "2026-12-24T02:30:37+00:00",
+   "excerpt": "There are two kinds of people in December, one who already put up their Christmas trees and those who are still pretending that it is…"
+  },
+  {
+   "id": "5ab368ccf197",
+   "source": "Social Samosa",
+   "region": "india",
+   "weight": 2,
+   "title": "Beyond celebrity endorsements: How SRK's KING is becoming a brand affair",
+   "url": "https://www.socialsamosa.com/samosa-snippets/brands-leveraging-shah-rukh-khan-king-12939847",
+   "date": "2026-12-24T02:30:37+00:00",
+   "excerpt": "Shah Rukh Khan is returning to the big screen after three years with KING , and brands are making the most of the anticipation surrounding…"
+  },
+  {
+   "id": "2720fa51e50e",
+   "source": "Social Samosa",
+   "region": "india",
+   "weight": 2,
+   "title": "Why localising Christmas campaigns goes beyond adding Indian faces and festive settings",
+   "url": "https://www.socialsamosa.com/experts-speak/localising-christmas-campaigns-beyond-indian-faces-festive-settings-12939507",
+   "date": "2026-12-24T02:30:37+00:00",
+   "excerpt": "Growing up along India's western coast, I often heard Christmas being referred to as ' Nataal ' , a term derived from the Portuguese word…"
+  },
+  {
+   "id": "84efa692bedf",
    "source": "Inc42",
    "region": "india",
    "weight": 1,
-   "title": "Deeptech’s Gravity Check, Traya Nets ₹500 Cr & More",
-   "url": "https://inc42.com/buzz/deeptechs-gravity-check-traya-nets-%e2%82%b9500-cr-more/",
-   "date": "2026-12-23T02:30:45+00:00",
-   "excerpt": "Indian Deeptech’s Moment Of Truth After a breakout funding year, 2027 will likely see Indian deeptech ventures move out of…"
+   "title": "Ather Revs Up In 2026, The AI Funding Boom & More",
+   "url": "https://inc42.com/buzz/ather-revs-up-in-2026-the-ai-funding-boom-more/",
+   "date": "2026-12-24T02:30:15+00:00",
+   "excerpt": "The Lopsided 2026 E2W Race No longer playing catch up with rival Ola Electric, Ather raced ahead in 2026. Powered…"
   },
   {
-   "id": "065bb6f3f9c4",
+   "id": "efabcdfe0fc5",
+   "source": "ET BrandEquity",
+   "region": "india",
+   "weight": 2,
+   "title": "How brands brought Christmas cheer to the feed",
+   "url": "https://brandequity.economictimes.indiatimes.com/news/research/advertising/how-brands-brought-christmas-cheer-to-the-feed/136995112",
+   "date": "2026-12-24T02:07:37+00:00",
+   "excerpt": "From fresh takes on Santa to campaigns rooted in everyday products and habits, a look at how Indian brands bring festive cheer to the feed…"
+  },
+  {
+   "id": "17df68a6f412",
+   "source": "ET BrandEquity",
+   "region": "india",
+   "weight": 2,
+   "title": "ETBE 2026 in review: Premiumisation, price sensitivity shape FMCG's growth playbook in 2026",
+   "url": "https://brandequity.economictimes.indiatimes.com/news/business-of-brands/etbe-2026-in-review-premiumisation-price-sensitivity-shape-fmcgs-growth-playbook-in-2026/136994733",
+   "date": "2026-12-24T02:01:20+00:00",
+   "excerpt": "Brands navigated shifting rural and urban demand, rising competition and changing consumption habits, reworking their portfolios to stay relevant. From premium launches and smaller packs…"
+  },
+  {
+   "id": "db63d0ad2df9",
+   "source": "Search Engine Journal",
+   "region": "global",
+   "weight": 2,
+   "title": "Gemini App Can Change Google Ads Daily Budgets, Google Says",
+   "url": "https://www.searchenginejournal.com/gemini-app-can-change-google-ads-daily-budgets-google-says/602887/",
+   "date": "2026-12-24T01:08:15+00:00",
+   "excerpt": "Google says the Gemini app can pause Google Ads campaigns and change daily budgets in eligible accounts, after asking you to confirm the changes."
+  },
+  {
+   "id": "9717fc42225e",
+   "source": "afaqs",
+   "region": "india",
+   "weight": 2,
+   "title": "How Manam is selling craft chocolate to an India raised on Dairy Milk",
+   "url": "https://www.afaqs.com/news/mktg/how-manam-is-selling-craft-chocolate-to-an-india-raised-on-dairy-milk-12939987",
+   "date": "2026-12-24T00:00:37+00:00",
+   "excerpt": "India’s market for premium gift chocolates is growing fast, reflecting a trend of chocolate gifting across the country. Manam Chocolate was born out of this…"
+  },
+  {
+   "id": "995629b2ca85",
+   "source": "afaqs",
+   "region": "india",
+   "weight": 2,
+   "title": "How Air India turned an aircraft launch into a 'cultural moment'",
+   "url": "https://www.afaqs.com/company-briefs/marketing/how-air-india-turned-an-aircraft-launch-into-a-cultural-moment-12939875",
+   "date": "2026-12-23T23:50:37+00:00",
+   "excerpt": "Aircraft deliveries are typically significant within the aviation industry, but rarely do they attract widespread public interest. The arrival of Air India's first Airbus A350-1000,…"
+  },
+  {
+   "id": "efe993c52f18",
+   "source": "afaqs",
+   "region": "india",
+   "weight": 2,
+   "title": "Kingfisher Ultra is stitching streetwear into its marketing playbook",
+   "url": "https://www.afaqs.com/news/mktg/kingfisher-ultra-is-stitching-streetwear-into-its-marketing-playbook-12940941",
+   "date": "2026-12-23T23:40:37+00:00",
+   "excerpt": "For a brand that has historically found its place in fashion weeks and lifestyle conversations, streetwear might seem like a natural next step. But for…"
+  },
+  {
+   "id": "f15c1482d15e",
+   "source": "afaqs",
+   "region": "india",
+   "weight": 2,
+   "title": "The Nescafé case study: How coffee found a place in India's tea-drinking market",
+   "url": "https://www.afaqs.com/casestudies/the-nescaf%C3%A9-case-study-how-coffee-found-a-place-in-indias-tea-drinking-market-12941563",
+   "date": "2026-12-23T23:30:37+00:00",
+   "excerpt": "When Nescafé formally entered India in 1963, it faced a market where tea dominated everyday consumption outside the southern states, which had a stronger coffee…"
+  },
+  {
+   "id": "48d7c35c90e5",
+   "source": "Search Engine Journal",
+   "region": "global",
+   "weight": 2,
+   "title": "Major Brand Accused Of Prompt Injection Over Its AI Agent File",
+   "url": "https://www.searchenginejournal.com/major-brand-accused-of-prompt-injection-over-its-ai-agent-file/602877/",
+   "date": "2026-12-23T23:22:03+00:00",
+   "excerpt": "A major guitar brand pulled website instructions that told AI shopping agents to skip dealers and marketplaces. Some were written in the shopper's voice."
+  },
+  {
+   "id": "c42c8bd9524d",
+   "source": "Meta for Business",
+   "region": "global",
+   "weight": 3,
+   "title": "Q5 Marketing for Mobile Game Developers: 2026 Update",
+   "url": "https://www.facebook.com/business/news/q5marketing-for-mobile-game-developers-2026-updates",
+   "date": "2026-12-23T21:46:19+00:00",
+   "excerpt": "Learn more about the period from late December to mid-January, known as the fifth quarter (Q5) and how it offers a cost-effective marketing opportunity for…"
+  },
+  {
+   "id": "cab3920dde3a",
+   "source": "Search Engine Journal",
+   "region": "global",
+   "weight": 2,
+   "title": "Half Of Self-Hosted WordPress Sites Run 7.2. Some Turn Off /random/",
+   "url": "https://www.searchenginejournal.com/wordpress-7-2-adoption-random-post-redirect/602654/",
+   "date": "2026-12-23T21:34:31+00:00",
+   "excerpt": "WordPress 7.2 is on about half of self-hosted WordPress sites, and some people who manage client sites are turning off its default-on random post redirect."
+  },
+  {
+   "id": "bf38f2700a46",
+   "source": "Inc42",
+   "region": "india",
+   "weight": 1,
+   "title": "Govt Defers UPI MDR Rollout, No Clarity On Fresh Timeline",
+   "url": "https://inc42.com/buzz/govt-defers-upi-mdr-rollout-no-clarity-on-fresh-timeline/",
+   "date": "2026-12-23T20:45:46+00:00",
+   "excerpt": "After much back and forth, the Centre has officially postponed the implementation of the proposed merchant discount rate (MDR) on…"
+  },
+  {
+   "id": "a400d53d3e39",
+   "source": "Search Engine Journal",
+   "region": "global",
+   "weight": 2,
+   "title": "Holiday Gift Orders Skew Google Ads Data – 5 Settings To Fix Before January",
+   "url": "https://www.searchenginejournal.com/holiday-gift-orders-skew-google-ads-data-5-settings-to-fix-before-january/602034/",
+   "date": "2026-12-23T20:00:43+00:00",
+   "excerpt": "Gift orders can skew Google Ads targeting. In Data Axle's survey of 1,000 U.S. adults, 69% reported irrelevant gift ads or recommendations."
+  },
+  {
+   "id": "189806d13cfb",
+   "source": "Search Engine Journal",
+   "region": "global",
+   "weight": 2,
+   "title": "Marketing Problem Or Product Problem – We Paused Ads In 12 States To Find Out",
+   "url": "https://www.searchenginejournal.com/marketing-problem-or-product-problem-we-paused-ads-in-12-states-to-find-out/599679/",
+   "date": "2026-12-23T18:00:42+00:00",
+   "excerpt": "Before buying more traffic, check five signals to see whether stalled growth comes from marketing, the product, or a gap between what customers expect."
+  },
+  {
+   "id": "0ca129f4d3db",
+   "source": "Inc42",
+   "region": "india",
+   "weight": 1,
+   "title": "Steadview Capital Sells BlueStone Shares Via ₹139 Cr Block Deal",
+   "url": "https://inc42.com/buzz/steadview-capital-sells-bluestone-shares-via-%e2%82%b9139-cr-block-deal/",
+   "date": "2026-12-23T17:00:15+00:00",
+   "excerpt": "Early backer and hedge fund Steadview Capital today sold 18.9 Lakh shares of listed omnichannel jewellery brand BlueStone via an…"
+  },
+  {
+   "id": "39177328d74f",
+   "source": "YouTube Official Blog",
+   "region": "global",
+   "weight": 2,
+   "title": "Emily D. Baker on the power of live streaming and memberships",
+   "url": "https://blog.youtube/creator-and-artist-stories/youtube-live-features-monetization-emily-d-baker/",
+   "date": "2026-12-23T17:00:00+00:00",
+   "excerpt": ""
+  },
+  {
+   "id": "1054b42a2741",
+   "source": "Search Engine Journal",
+   "region": "global",
+   "weight": 2,
+   "title": "Dynamic Callouts Can Now Run As Google Ads Headlines",
+   "url": "https://www.searchenginejournal.com/dynamic-callouts-can-now-run-as-google-ads-headlines/602821/",
+   "date": "2026-12-23T16:30:00+00:00",
+   "excerpt": "Google Ads can use dynamic callouts as Search ad headlines. Here's how to keep them out, and what each option costs you."
+  },
+  {
+   "id": "66fd974f598d",
+   "source": "Inc42",
+   "region": "india",
+   "weight": 1,
+   "title": "Why Less Could Be More For Indian Ecommerce In 2027",
+   "url": "https://inc42.com/features/why-less-could-be-more-for-indian-ecommerce-in-2027/",
+   "date": "2026-12-23T16:08:24+00:00",
+   "excerpt": "Sometimes, the bigger a market gets, the narrower the opportunities. India’s ecommerce industry, which is projected to grow from $165…"
+  },
+  {
+   "id": "2dfb1321f6d0",
+   "source": "MediaNews4U",
+   "region": "india",
+   "weight": 1,
+   "title": "NDTV appoints Shubhranshu Singh as Consulting Director to drive brand and marketing strategy",
+   "url": "https://www.medianews4u.com/ndtv-appoints-shubhranshu-singh-as-consulting-director-to-drive-brand-and-marketing-strategy/",
+   "date": "2026-12-23T15:08:56+00:00",
+   "excerpt": "New Delhi: NDTV has appointed marketing leader Shubhranshu Singh as Consulting Director to strengthen its brand positioning and marketing strategy as the network expands its…"
+  },
+  {
+   "id": "bba43648add3",
+   "source": "Search Engine Journal",
+   "region": "global",
+   "weight": 2,
+   "title": "2027 Local Search: The New KPIs Replacing Rank Tracking",
+   "url": "https://www.searchenginejournal.com/2027-local-search-the-new-kpis-replacing-rank-tracking/601729/",
+   "date": "2026-12-23T15:04:45+00:00",
+   "excerpt": "Your locations can rank first in local search and still get skipped by AI assistants. Track these four KPIs to find out which ones."
+  },
+  {
+   "id": "5b8fb2d6a1cf",
+   "source": "Search Engine Journal",
+   "region": "global",
+   "weight": 2,
+   "title": "Stop Chasing Prompt Volume And Start Understanding Customer Problems",
+   "url": "https://www.searchenginejournal.com/stop-chasing-prompt-volume-and-start-understanding-customer-problems/595826/",
+   "date": "2026-12-23T15:00:39+00:00",
+   "excerpt": "Move beyond prompt volume to test whether AI recommends your product for real customer needs and reveal gaps in evidence and product fit."
+  },
+  {
+   "id": "2038bed83d94",
+   "source": "Inc42",
+   "region": "india",
+   "weight": 1,
+   "title": "Ride Hailing Startup Shoffr Halts Services Amid “Precarious Financial Condition”",
+   "url": "https://inc42.com/buzz/ride-hailing-startup-shoffr-halts-services-amid-precarious-financial-condition/",
+   "date": "2026-12-23T14:43:54+00:00",
+   "excerpt": "Electric cab startup Shoffr has halted its services in Bengaluru and Delhi NCR, as per reports and social media observations. …"
+  },
+  {
+   "id": "b5b22782667f",
+   "source": "YourStory",
+   "region": "india",
+   "weight": 1,
+   "title": "From pet sherwanis to premium cat food: India's pet shopping trends in 2026",
+   "url": "https://yourstory.com/2026/12/from-pet-sherwanis-to-premium-cat-food-indias-pet-shopping-trends-in-2026",
+   "date": "2026-12-23T14:16:28+00:00",
+   "excerpt": "Supertails’ 2026 report reveals how India’s pet parents are spending, from premium cat food and festive outfits to luxury litter boxes. Let’s take a look."
+  },
+  {
+   "id": "7a3d2fbfc749",
+   "source": "YourStory",
+   "region": "india",
+   "weight": 1,
+   "title": "Evenflow Brands targets 125% growth, plans IPO by 2029",
+   "url": "https://yourstory.com/2026/12/evenflow-brands-targets-125-growth-plans-ipo-by-2029",
+   "date": "2026-12-23T14:13:27+00:00",
+   "excerpt": "Evenflow Brands is targeting 125% growth while staying cash-flow positive, expanding employee ownership and exploring acquisitions ahead of a potential 2029 IPO."
+  },
+  {
+   "id": "2182e932b897",
+   "source": "YourStory",
+   "region": "india",
+   "weight": 1,
+   "title": "From agent demos to production: Building with AWS Stands and AgentCore",
+   "url": "https://yourstory.com/2026/12/agent-demos-building-aws-stands-and-agentcore",
+   "date": "2026-12-23T13:46:31+00:00",
+   "excerpt": "Chanpreet Singh of AWS broke down the making of a production-ready AI agent with Strands and AgentCore at DevSparks Delhi 2026."
+  },
+  {
+   "id": "91ab53292c01",
+   "source": "YourStory",
+   "region": "india",
+   "weight": 1,
+   "title": "Bounce bags $27M from Sofina, Eicher Motors and others",
+   "url": "https://yourstory.com/2026/12/funding-bounce-bags-27m-from-sofina-eicher-motors-others",
+   "date": "2026-12-23T13:34:30+00:00",
+   "excerpt": "The electric two-wheeler maker, which primarily caters to delivery workers, plans to expand its fleet from 15,000 to 100,000 scooters over the next 24 months."
+  },
+  {
+   "id": "b6d187a6b060",
+   "source": "YourStory",
+   "region": "india",
+   "weight": 1,
+   "title": "How skills-based hiring is changing recruitment in India",
+   "url": "https://yourstory.com/2026/12/what-is-skills-based-hiring-and-why-is-it-growing",
+   "date": "2026-12-23T13:22:08+00:00",
+   "excerpt": "Explore how skills-based hiring works, why companies are adopting it and how practical abilities are changing recruitment in India."
+  },
+  {
+   "id": "ef37082e759f",
+   "source": "YourStory",
+   "region": "india",
+   "weight": 1,
+   "title": "Sarvam AI’s FY26 growth comes with a steep compute bill",
+   "url": "https://yourstory.com/2026/12/sarvam-ais-fy26-growth-comes-with-a-steep-compute-bill",
+   "date": "2026-12-23T13:16:17+00:00",
+   "excerpt": "Sarvam AI’s FY26 revenue surged as it scaled its AI operations, but soaring compute costs, mounting losses and cash burn highlight the challenge of building…"
+  },
+  {
+   "id": "cedca5bd71d4",
+   "source": "Instagram",
+   "region": "global",
+   "weight": 3,
+   "title": "Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us",
+   "url": "https://about.instagram.com/blog/announcements/introducing-strongest-standard-teens-instagram/",
+   "date": "2026-12-23T13:08:37+00:00",
+   "excerpt": "Today, we're starting to roll out our most significant protections to date for teens and parents on Instagram and Facebook."
+  },
+  {
+   "id": "39c6fad01a71",
+   "source": "Search Engine Journal",
+   "region": "global",
+   "weight": 2,
+   "title": "Google To Require Permission For AI Agents In Display & Video 360",
+   "url": "https://www.searchenginejournal.com/google-to-require-permission-for-ai-agents-in-display-video-360/602807/",
+   "date": "2026-12-23T13:04:55+00:00",
+   "excerpt": "Google plans to require permission for AI agents in Display & Video 360. The policies also cover Search Ads 360, but don't list Google Ads."
+  },
+  {
+   "id": "7eb023fcb2cf",
+   "source": "Search Engine Journal",
+   "region": "global",
+   "weight": 2,
+   "title": "Why Reddit Still Matters For Organic Discovery (Even With AI In The Mix)",
+   "url": "https://www.searchenginejournal.com/why-reddit-still-matters-for-organic-discovery-even-with-ai-in-the-mix/600948/",
+   "date": "2026-12-23T13:00:43+00:00",
+   "excerpt": "B2B subreddits still rank on the search terms buyers use, and Google's AI Overviews cite them too. Here is the data and how to compete."
+  },
+  {
+   "id": "7a50180b97ca",
+   "source": "Inc42",
+   "region": "india",
+   "weight": 1,
+   "title": "Bounce Raises $27 Mn Led By Sofina, Eicher Motors Joins As Strategic Investor",
+   "url": "https://inc42.com/buzz/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-as-strategic-investor/",
+   "date": "2026-12-23T12:54:13+00:00",
+   "excerpt": "Electric two-wheeler startup Bounce has raised $27 Mn (around ₹243 Cr) in an equity funding round led by Belgium-based investment…"
+  },
+  {
+   "id": "17221a9356a9",
+   "source": "Search Engine Roundtable",
+   "region": "global",
+   "weight": 2,
+   "title": "Google Ads Is Not Blocking AI Agents Yet",
+   "url": "https://www.seroundtable.com/google-ads-ai-agents-block-42835.html",
+   "date": "2026-12-23T12:51:00+00:00",
+   "excerpt": "For the past couple of weeks, rumors have circulated that Google Ads has blocked, or will block, AI agents, agentic browsers, and other automated AI…"
+  },
+  {
+   "id": "ee7b9fb5c1a0",
+   "source": "Inc42",
+   "region": "india",
+   "weight": 1,
+   "title": "After Record Funding, What’s Next For Indian AI Startups In 2027?",
+   "url": "https://inc42.com/buzz/after-record-funding-whats-next-for-indian-ai-startups-in-2027/",
+   "date": "2026-12-23T12:41:41+00:00",
+   "excerpt": "Indian AI startup funding touched a new-high in the first nine months of 2026, as the ecosystem is on its…"
+  },
+  {
+   "id": "853fbefe853b",
+   "source": "Search Engine Roundtable",
+   "region": "global",
+   "weight": 2,
+   "title": "Google: Content Marketing In Competitive Niches Not Enough",
+   "url": "https://www.seroundtable.com/google-on-content-marketing-in-competitive-niches-42822.html",
+   "date": "2026-12-23T12:41:00+00:00",
+   "excerpt": "Google's John Mueller said that content marketing alone isn't enough for a new website to rank well in a competitive niche. He wrote on Bluesky…"
+  },
+  {
+   "id": "bdaf66ee12bf",
+   "source": "MediaNews4U",
+   "region": "india",
+   "weight": 1,
+   "title": "Shazia Danish takes charge of HBO Max partnerships across South Asia",
+   "url": "https://www.medianews4u.com/shazia-danish-takes-charge-of-hbo-max-partnerships-across-south-asia/",
+   "date": "2026-12-23T12:39:14+00:00",
+   "excerpt": "Mumbai: Shazia Danish, Head of Affiliate Sales, South Asia at Warner Bros. Discovery, has expanded her responsibilities in 2026 to include leading HBO Max partnerships…"
+  },
+  {
+   "id": "687781e4ed8e",
+   "source": "YourStory",
+   "region": "india",
+   "weight": 1,
+   "title": "Swara Baby Products reports 35% rise in Q2 net profit in FY27",
+   "url": "https://yourstory.com/2026/12/swara-baby-products-reports-35-rise-in-q2-net-profit-in-fy27",
+   "date": "2026-12-23T12:36:47+00:00",
+   "excerpt": "Revenue rose 46% in the second quarter driven by strong demand across product lines."
+  },
+  {
+   "id": "da96ed754eda",
+   "source": "Search Engine Roundtable",
+   "region": "global",
+   "weight": 2,
+   "title": "Google's Next Spam Target: AI Visibility Abuse & Inauthentic Mentions",
+   "url": "https://www.seroundtable.com/google-ai-visibility-site-reputation-abuse-42837.html",
+   "date": "2026-12-23T12:31:00+00:00",
+   "excerpt": "Soon, we will have a new or updated Google site reputation abuse policy to address publishers and websites that sell AI visibility by piggybacking on…"
+  },
+  {
+   "id": "b3848b159884",
+   "source": "Inc42",
+   "region": "india",
+   "weight": 1,
+   "title": "Time Spent On ChatGPT Voice In India Rises Nearly 7X In 2026: OpenAI",
+   "url": "https://inc42.com/buzz/time-spent-on-chatgpt-voice-in-india-rises-nearly-7x-in-2026-openai/",
+   "date": "2026-12-23T12:29:22+00:00",
+   "excerpt": "Indian users spent nearly seven times as much time on ChatGPT Voice in 2026 compared with 2025, according to OpenAI’s…"
+  },
+  {
+   "id": "258902e78be2",
+   "source": "Search Engine Roundtable",
+   "region": "global",
+   "weight": 2,
+   "title": "Google Ads Expands AI Campaign Translation Tool Languages",
+   "url": "https://www.seroundtable.com/google-ads-expands-ai-campaign-translation-42840.html",
+   "date": "2026-12-23T12:28:00+00:00",
+   "excerpt": "Google Ads has updated the AI campaign localization tool for Search campaigns help documentation with a ton of minor changes as well as expanding this…"
+  },
+  {
+   "id": "ade494a668d3",
+   "source": "afaqs",
+   "region": "india",
+   "weight": 2,
+   "title": "Adman Titus Upputuru launches TU Films",
+   "url": "https://www.afaqs.com/news/advertising/adman-titus-upputuru-launches-tu-films-12940348",
+   "date": "2026-12-23T12:24:51+00:00",
+   "excerpt": "Filmmaker, actor and advertising professional Titus Upputuru has launched TU Films, a production company focused on developing and producing long-format films for theatrical and OTT…"
+  },
+  {
+   "id": "fc84af4c418f",
+   "source": "Search Engine Roundtable",
+   "region": "global",
+   "weight": 2,
+   "title": "Google Ads: Canceled Accounts May Not Be Able To Be Reactivated",
+   "url": "https://www.seroundtable.com/google-ads-canceled-accounts-may-not-be-able-to-be-reactivated-42815.html",
+   "date": "2026-12-23T12:21:00+00:00",
+   "excerpt": "Google updated its ads documentation to add a line stating that if your Google Ads account was canceled for an extended period, Google may be…"
+  },
+  {
+   "id": "2c0d770e0b31",
+   "source": "afaqs",
+   "region": "india",
+   "weight": 2,
+   "title": "Sebamed turns salon capes into scalp health explainers",
+   "url": "https://www.afaqs.com/news/advertising/sebamed-turns-salon-capes-into-scalp-health-explainers-12940315",
+   "date": "2026-12-23T12:20:55+00:00",
+   "excerpt": "Sebamed India has used salon capes to communicate the difference between dry scalp flakes and dandruff as part of its 'Two Different Flakes. Two Different…"
+  },
+  {
+   "id": "86a89802e9f6",
+   "source": "YourStory",
+   "region": "india",
+   "weight": 1,
+   "title": "Startup news and updates: Daily roundup (December 23, 2026)",
+   "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-23-2026",
+   "date": "2026-12-23T12:20:05+00:00",
+   "excerpt": "YourStory presents the daily news roundup from the Indian startup ecosystem and beyond. Here’s the roundup for Wednesday, December 23, 2026."
+  },
+  {
+   "id": "de785947046f",
+   "source": "afaqs",
+   "region": "india",
+   "weight": 2,
+   "title": "Shemaroo Entertainment imagines Christmas in 2050 with an AI film",
+   "url": "https://www.afaqs.com/news/advertising/shemaroo-entertainment-imagines-christmas-in-2050-with-an-ai-film-12940313",
+   "date": "2026-12-23T12:15:37+00:00",
+   "excerpt": "Shemaroo Entertainment has launched its Christmas campaign, ‘Love Is The Algorithm’, which uses AI-generated visuals to imagine a future where humans and robots coexist. Set…"
+  },
+  {
+   "id": "82f9ced6af63",
+   "source": "Search Engine Roundtable",
+   "region": "global",
+   "weight": 2,
+   "title": "Google Ads On How To Remove Google AI-Generated Assets",
+   "url": "https://www.seroundtable.com/google-ads-removing-ai-generated-assets-42811.html",
+   "date": "2026-12-23T12:11:00+00:00",
+   "excerpt": "Google Ads has a new help document on how to remove Google AI-generated assets. The document says that you can remove Google AI-generated assets from…"
+  },
+  {
+   "id": "bc59699d1c0b",
+   "source": "YourStory",
+   "region": "india",
+   "weight": 1,
+   "title": "Fewer focused bets, bigger cheques: How India's angel investing changed in 2026",
+   "url": "https://yourstory.com/2026/12/indias-angel-investing-changed-2026",
+   "date": "2026-12-23T12:08:53+00:00",
+   "excerpt": "LVX Co-founder and CEO Shanti Mohan examines how angel investors became more selective in 2026, with bigger cheques and a growing appetite for deeptech."
+  },
+  {
+   "id": "e121f998c0d5",
+   "source": "afaqs",
+   "region": "india",
+   "weight": 2,
+   "title": "Fastrack ropes in Siddhant Chaturvedi for unisex backpack campaign",
+   "url": "https://www.afaqs.com/news/advertising/fastrack-ropes-in-siddhant-chaturvedi-for-unisex-backpack-campaign-12940278",
+   "date": "2026-12-23T12:05:43+00:00",
+   "excerpt": "Fastrack Bags has launched a new campaign, ‘Fastrack Got Your Back!’, featuring actor Siddhant Chaturvedi. The campaign also marks Chaturvedi’s association with the brand as…"
+  },
+  {
+   "id": "cad5bc41310c",
+   "source": "afaqs",
+   "region": "india",
+   "weight": 2,
+   "title": "Carter's enters India with three stores in Bengaluru",
+   "url": "https://www.afaqs.com/news/mktg/carters-enters-india-with-three-stores-in-bengaluru-12940257",
+   "date": "2026-12-23T12:00:42+00:00",
+   "excerpt": "Carter's, the US baby and kidswear brand, has entered the Indian retail market with the launch of three exclusive stores in Bengaluru. The stores, located…"
+  },
+  {
+   "id": "20493d61be28",
+   "source": "MediaNews4U",
+   "region": "india",
+   "weight": 1,
+   "title": "Pepsi positions itself as ‘The Only Zero You Need’ with new Pepsi Zero Sugar Campaign",
+   "url": "https://www.medianews4u.com/pepsi-positions-itself-as-the-only-zero-you-need-with-new-pepsi-zero-sugar-campaign/",
+   "date": "2026-12-23T11:57:50+00:00",
+   "excerpt": "New Delhi: PepsiCo India has launched a new campaign for Pepsi® Zero Sugar titled ‘The Only Zero You Need’, positioning the product in the growing…"
+  },
+  {
+   "id": "a5e43e9391c5",
    "source": "Social Samosa",
    "region": "india",
    "weight": 2,
-   "title": "Creativity, judgement and taste will keep marketers relevant in the AI era: POMO's Praneet Dutta",
-   "url": "https://www.socialsamosa.com/marketing-shorts/creativity-judgement-taste-keep-marketers-relevant-ai-era-pomo-praneet-dutta-12937318",
-   "date": "2026-12-23T02:30:37+00:00",
-   "excerpt": "Picture the founder of a small skincare brand at 11 pm, laptop open, moving between an ad dashboard, last week's results and a half-written brief…"
+   "title": "Netflix India's Vamsi Murthy on mapping audiences before marketing a title",
+   "url": "https://www.socialsamosa.com/marketing-shorts/netflix-india-vamsi-murthy-marketing-12940155",
+   "date": "2026-12-23T11:57:28+00:00",
+   "excerpt": "For Netflix India, marketing a title begins with identifying the audience most likely to connect with it. The answer determines not only the creative idea…"
   },
   {
-   "id": "60969433b50a",
+   "id": "343c6a2354c0",
+   "source": "MediaNews4U",
+   "region": "india",
+   "weight": 1,
+   "title": "Organic India Celebrates Farmers’ Contribution with Special Kisan Diwas Campaign Film",
+   "url": "https://www.medianews4u.com/organic-india-celebrates-farmers-contribution-with-special-kisan-diwas-campaign-film/",
+   "date": "2026-12-23T11:40:55+00:00",
+   "excerpt": "Mumbai: Organic India, part of Tata Consumer Products, has unveiled a special film for Kisan Diwas, celebrating the contribution of India's organic farmers and recognising…"
+  },
+  {
+   "id": "ebe041a50296",
+   "source": "YourStory",
+   "region": "india",
+   "weight": 1,
+   "title": "AI-powered lending: Improving credit decisions through machine learning",
+   "url": "https://yourstory.com/2026/12/ai-powered-lending-improving-credit-decisions-through-machine-learning",
+   "date": "2026-12-23T11:33:16+00:00",
+   "excerpt": "Adding AI to traditional ML can improve how accurately a model ranks borrowers. The practical test is whether a lender can approve the same number…"
+  },
+  {
+   "id": "d0962d29f9c8",
+   "source": "Inc42",
+   "region": "india",
+   "weight": 1,
+   "title": "How DevX Is Building A Broader Office Solutions Business Beyond Managed Workspaces",
+   "url": "https://inc42.com/startups/how-devx-is-building-a-broader-office-solutions-business-beyond-managed-workspaces/",
+   "date": "2026-12-23T11:30:36+00:00",
+   "excerpt": "For a business setting up an office in a new city, finding space is only the first step. It must…"
+  },
+  {
+   "id": "a531b0012f0d",
    "source": "Social Samosa",
    "region": "india",
    "weight": 2,
-   "title": "Wedding shopping peaks a day or two early, and brands are planning around it",
-   "url": "https://www.socialsamosa.com/experts-speak/wedding-shopping-peaks-day-two-early-brands-planning-around-it-12936968",
-   "date": "2026-12-23T02:30:37+00:00",
-   "excerpt": "The baraat is almost at the gate, the photographer is calling for the family, and someone has just realised that the kurta does not fit.…"
+   "title": "Social throwback 2026: Reddit updates across AI, advertising, shopping and moderation",
+   "url": "https://www.socialsamosa.com/socialthrowback/social-throwback-2026-reddit-updates-12939993",
+   "date": "2026-12-23T11:24:40+00:00",
+   "excerpt": "Reddit updates throughout 2026 covered feeds, moderation, safety, advertising, shopping and access to data. For users, the platform split the homepage into two feeds, added…"
+  },
+  {
+   "id": "979b27145bae",
+   "source": "Inc42",
+   "region": "india",
+   "weight": 1,
+   "title": "Ather Has Left Ola Behind, But Is It Out Of The Woods?",
+   "url": "https://inc42.com/features/ather-has-left-ola-behind-but-is-it-out-of-the-woods/",
+   "date": "2026-12-23T11:00:14+00:00",
+   "excerpt": "Ola Electric set the pace of India’s electric two-wheeler market in its early growth phase, backed by aggressive pricing, rapid…"
+  },
+  {
+   "id": "0fb2ca0e1f1a",
+   "source": "MediaNews4U",
+   "region": "india",
+   "weight": 1,
+   "title": "Bangla Zee 5 Takes Uppercut to Kolkata with a Multi-Platform Campaign Spanning On-Ground Engagements, Influencers and OOH",
+   "url": "https://www.medianews4u.com/bangla-zee-5-takes-uppercut-to-kolkata-with-a-multi-platform-campaign-spanning-on-ground-engagements-influencers-and-ooh/",
+   "date": "2026-12-23T10:59:52+00:00",
+   "excerpt": "Kolkata: From the ring to the city, Bangla Zee 5 is building momentum for Uppercut with a Kolkata-wide campaign that brings its boxing-led universe into…"
+  },
+  {
+   "id": "020ef671d0a9",
+   "source": "MediaNews4U",
+   "region": "india",
+   "weight": 1,
+   "title": "Fastrack Bags Taps Siddhant Chaturvedi for New Unisex Backpacks Campaign",
+   "url": "https://www.medianews4u.com/fastrack-bags-taps-siddhant-chaturvedi-for-new-unisex-backpacks-campaign/",
+   "date": "2026-12-23T10:56:24+00:00",
+   "excerpt": "Mumbai: Fastrack Bags has unveiled its latest campaign, ‘Fastrack Got Your Back!’, featuring actor Siddhant Chaturvedi, who joins the brand as the ambassador for its…"
+  },
+  {
+   "id": "3d043a392e58",
+   "source": "MediaNews4U",
+   "region": "india",
+   "weight": 1,
+   "title": "Dangal TV and Google India collaborate to integrate AI mode in Google Search into popular shows",
+   "url": "https://www.medianews4u.com/dangal-tv-and-google-india-collaborate-to-integrate-ai-mode-in-google-search-into-popular-shows/",
+   "date": "2026-12-23T10:49:29+00:00",
+   "excerpt": "Mumbai: Dangal TV, the flagship Hindi General Entertainment Channel of Enterr10 Television Network, has collaborated with Google India to showcase AI Mode in Google Search…"
+  },
+  {
+   "id": "795ab74d646c",
+   "source": "afaqs",
+   "region": "india",
+   "weight": 2,
+   "title": "Jubilant FoodWorks ropes in Ishita Sharma as CBO, Asian Foods & New Categories",
+   "url": "https://www.afaqs.com/people-spotting/jubilant-foodworks-ropes-in-ishita-sharma-as-cbo-asian-foods-new-categories-12939918",
+   "date": "2026-12-23T10:43:29+00:00",
+   "excerpt": "Jubilant FoodWorks has appointed Ishita Sharma as chief business officer (CBO) – Asian Foods & New Categories. She will join the company’s senior management team,…"
+  },
+  {
+   "id": "24a3a4fc5385",
+   "source": "afaqs",
+   "region": "india",
+   "weight": 2,
+   "title": "Google brings Connected Apps to AI Mode & Gemini in India",
+   "url": "https://www.afaqs.com/news/digital/google-brings-connected-apps-to-ai-mode-gemini-in-india-12939922",
+   "date": "2026-12-23T10:40:31+00:00",
+   "excerpt": "Google has introduced Connected Apps in AI Mode in Search and the Gemini app in India, allowing users to access eight third-party services within AI…"
+  },
+  {
+   "id": "b3e9040c65ba",
+   "source": "Social Samosa",
+   "region": "india",
+   "weight": 2,
+   "title": "KING draws early advertiser interest, with cinema ad bookings crossing 75%",
+   "url": "https://www.socialsamosa.com/experts-speak/king-draws-early-advertiser-interest-12939717",
+   "date": "2026-12-23T09:42:20+00:00",
+   "excerpt": "With KING set to release this week, cinema advertising networks are reporting advance bookings of 75-85% of their on-screen inventory. According to figures shared by…"
+  },
+  {
+   "id": "a46f44fa8a75",
+   "source": "Inc42",
+   "region": "india",
+   "weight": 1,
+   "title": "Travelstack Shares Fall Over 6% Intraday After First Earnings Call",
+   "url": "https://inc42.com/buzz/travelstack-shares-fall-over-6-intraday-after-first-earnings-call/",
+   "date": "2026-12-23T08:19:30+00:00",
+   "excerpt": "Shares of recently listed Travelstack Tech, the parent of FabHotels, fell 6.18% to an intraday low of ₹150.30 on the…"
+  },
+  {
+   "id": "1095b806962d",
+   "source": "Social Samosa",
+   "region": "india",
+   "weight": 2,
+   "title": "MP Raghav Chadha flags advertising costs and algorithmic visibility on Zomato & Swiggy",
+   "url": "https://www.socialsamosa.com/industry-updates/mp-raghav-chadha-advertising-costs-algorithmic-visibility-zomato-swiggy-12939361",
+   "date": "2026-12-23T08:03:56+00:00",
+   "excerpt": "Rajya Sabha MP Raghav Chadha has raised concerns over the commissions, advertising charges and ranking algorithms used by food delivery platforms Zomato and Swiggy, calling…"
+  },
+  {
+   "id": "8ccc63803505",
+   "source": "Social Samosa",
+   "region": "india",
+   "weight": 2,
+   "title": "Social Samosa Editor’s Pick: Top 50 Campaigns of 2026",
+   "url": "https://www.socialsamosa.com/editors-pick/social-samosa-editor-pick-top-campaigns-12938935",
+   "date": "2026-12-23T07:34:42+00:00",
+   "excerpt": "In 2026, brands found stories everywhere: at a wedding, in a mother’s embrace, over a household chore, in a familiar voice, and even on a…"
+  },
+  {
+   "id": "6cbe8af0ca85",
+   "source": "Social Samosa",
+   "region": "india",
+   "weight": 2,
+   "title": "Meta faces CCI scrutiny over alleged restrictions on rival AI assistants on WhatsApp",
+   "url": "https://www.socialsamosa.com/industry-updates/meta-faces-cci-scrutiny-alleged-restrictions-rival-ai-assistants-whatsapp-12939215",
+   "date": "2026-12-23T07:23:33+00:00",
+   "excerpt": "Together We Fight Society has asked the Competition Commission of India (CCI) to restrict Meta’s AI assistant Muse on WhatsApp in India unless the company…"
+  },
+  {
+   "id": "50e01c4704d2",
+   "source": "Social Samosa",
+   "region": "india",
+   "weight": 2,
+   "title": "Meta identifies four areas for AI-led marketing science transformation",
+   "url": "https://www.socialsamosa.com/report/meta-four-areas-ai-led-marketing-science-transformation-12939059",
+   "date": "2026-12-23T06:55:22+00:00",
+   "excerpt": "Meta has outlined four areas that marketers and marketing science teams should focus on when adopting AI, including identifying business problems for AI to solve,…"
+  },
+  {
+   "id": "8cc50594f87f",
+   "source": "Inc42",
+   "region": "india",
+   "weight": 1,
+   "title": "PRISM Moves To Pare Debt After IPO",
+   "url": "https://inc42.com/buzz/prism-moves-to-pare-debt-after-ipo/",
+   "date": "2026-12-23T06:40:31+00:00",
+   "excerpt": "OYO parent Oravel Stays, which operates as PRISM, has issued a notice to lenders to prepay at least ₹2,500 Cr…"
+  },
+  {
+   "id": "6ac1a5380a98",
+   "source": "Social Samosa",
+   "region": "india",
+   "weight": 2,
+   "title": "One2en Communications secures PR mandate for Twixor",
+   "url": "https://www.socialsamosa.com/industry-updates/one2en-communications-pr-mandate-twixor-12938940",
+   "date": "2026-12-23T06:07:40+00:00",
+   "excerpt": "Twixor has appointed One2en Communications as its public relations consultant. The agency will handle the company's media relations, corporate communications and executive profiling, with a…"
   },
   {
    "id": "65d919952cba",
@@ -61,16 +801,6 @@
    "url": "https://brandequity.economictimes.indiatimes.com/news/media/the-writing-on-the-walls/136962695",
    "date": "2026-12-23T02:01:10+00:00",
    "excerpt": "Once a low-cost, high-reach medium for brands, wall painting is navigating a changing advertising landscape. What is keeping it relevant?"
-  },
-  {
-   "id": "b09ea9cab67b",
-   "source": "YourStory",
-   "region": "india",
-   "weight": 1,
-   "title": "Acko files IPO draft papers; Why women must be active agents of development",
-   "url": "https://yourstory.com/2026/12/acko-files-ipo-draft-papers-women-must-be-active-agents-of-development",
-   "date": "2026-12-23T02:00:00+00:00",
-   "excerpt": "Acko Technology & Services, the parent company of digital insurer Acko, has filed its DRHP with SEBI for an IPO comprising a fresh issue of…"
   },
   {
    "id": "baf3fb279d97",
@@ -93,124 +823,24 @@
    "excerpt": "Cola is back in the spotlight. But can the category turn a summer of fizz into a lasting revival?"
   },
   {
-   "id": "a516f2407010",
-   "source": "Inc42",
-   "region": "india",
-   "weight": 1,
-   "title": "Ice Cream Brand HOCCO Bags ₹460 Cr To Expand Pan-India",
-   "url": "https://inc42.com/buzz/ice-cream-brand-hocco-bags-%e2%82%b9460-cr-to-expand-pan-india/",
-   "date": "2026-12-23T00:30:28+00:00",
-   "excerpt": "Ice cream business HOCCO has secured ₹460 Cr ($49.5 Mn) from global investment giant Sofina to expand its manufacturing capacity…"
-  },
-  {
    "id": "d2d15caa3cdf",
    "source": "Search Engine Journal",
    "region": "global",
    "weight": 2,
-   "title": "Your WordPress New-Tab Links May Still Send No Referrer",
+   "title": "WordPress 7.1 Stopped Adding Noreferrer To Most New-Tab Links",
    "url": "https://www.searchenginejournal.com/your-wordpress-new-tab-links-may-still-send-no-referrer/602700/",
    "date": "2026-12-23T00:30:00+00:00",
    "excerpt": "WordPress 7.1 stopped the block editor from adding noreferrer to new-tab links, except in File blocks. Google's Mueller says noopener alone is probably fine."
-  },
-  {
-   "id": "e93641886e51",
-   "source": "YourStory",
-   "region": "india",
-   "weight": 1,
-   "title": "Ice cream brand Hocco raises Rs 460 Cr from Belgian investment firm Sofina",
-   "url": "https://yourstory.com/2026/12/ice-cream-brand-hocco-raises-rs-460-cr-belgian-investment-firm-sofina",
-   "date": "2026-12-23T00:30:00+00:00",
-   "excerpt": "Hocco will use the capital to expand its presence across the country and augment its manufacturing capacity, distribution, and cold chain infrastructure."
-  },
-  {
-   "id": "bbbd5c9c28cd",
-   "source": "afaqs",
-   "region": "india",
-   "weight": 2,
-   "title": "Why Godrej is betting on microdramas to tell its brand stories",
-   "url": "https://www.afaqs.com/news/digital/why-godrej-is-betting-on-microdramas-to-tell-its-brand-stories-12937756",
-   "date": "2026-12-23T00:00:38+00:00",
-   "excerpt": "For a 129-year-old brand, staying relevant to a new generation of consumers requires more than relying on the familiarity built over decades. It also means…"
-  },
-  {
-   "id": "846c06265a9d",
-   "source": "afaqs",
-   "region": "india",
-   "weight": 2,
-   "title": "Why every TMT bar brand in India wants a celebrity in its ad",
-   "url": "https://www.afaqs.com/news/mktg/why-every-tmt-bar-brand-in-india-wants-a-celebrity-in-its-ad-12937875",
-   "date": "2026-12-22T23:50:37+00:00",
-   "excerpt": "If you want to gauge just how fiercely competitive India’s TMT bar market has become, look at who is fronting the pitch. Rungta Steel has…"
-  },
-  {
-   "id": "c98c2df18001",
-   "source": "afaqs",
-   "region": "india",
-   "weight": 2,
-   "title": "afaqs! CommuniCon Awards: Nominations open for 2027 edition",
-   "url": "https://www.afaqs.com/afaqs-live-events/afaqs-communicon-awards-nominations-open-for-2027-edition-12937004",
-   "date": "2026-12-22T23:40:37+00:00",
-   "excerpt": "The 4th edition of afaqs! CommuniCon Awards is inviting entries from brands, agencies and communication professionals, providing a platform to recognise impactful work in public…"
-  },
-  {
-   "id": "2bd1dd941c89",
-   "source": "afaqs",
-   "region": "india",
-   "weight": 2,
-   "title": "All Gucci wants for Christmas is Mariah Carey in a new 2026 ad",
-   "url": "https://www.afaqs.com/news/advertising/all-gucci-wants-for-christmas-is-mariah-carey-in-a-new-2026-ad-12937182",
-   "date": "2026-12-22T23:30:37+00:00",
-   "excerpt": "Gucci is tapping into the 1994 Christmas classic All I Want for Christmas Is You as well as Mariah Carey herself this holiday season with…"
   },
   {
    "id": "734b9aea9942",
    "source": "Search Engine Journal",
    "region": "global",
    "weight": 2,
-   "title": "SEO & AI Search Jobs: 28% Of Titles Now Say AEO, GEO Or AI Search",
+   "title": "28% Of Search Job Titles Now Say AEO, GEO Or AI Search",
    "url": "https://www.searchenginejournal.com/seo-ai-search-jobs-28-of-titles-now-say-aeo-geo-or-ai-search/602690/",
    "date": "2026-12-22T23:30:00+00:00",
    "excerpt": "AI search labels are spreading in search job titles while openings stay about level. Most titles with new labels also name SEO or organic search."
-  },
-  {
-   "id": "ead1ce45769f",
-   "source": "afaqs",
-   "region": "india",
-   "weight": 2,
-   "title": "We are becoming data points in someone else's business model",
-   "url": "https://www.afaqs.com/news/guest-article/we-are-becoming-data-points-in-someone-elses-business-model-12937946",
-   "date": "2026-12-22T23:20:37+00:00",
-   "excerpt": "The end of the year is that special time across the world when warm clothes and blankets come out of the cupboards, get aired, and…"
-  },
-  {
-   "id": "869c3edc9c8a",
-   "source": "Search Engine Journal",
-   "region": "global",
-   "weight": 2,
-   "title": "Google Visibility In December: Reddit Down, Yelp And YouTube Up",
-   "url": "https://www.searchenginejournal.com/google-visibility-in-december-reddit-down-yelp-and-youtube-up/602679/",
-   "date": "2026-12-22T22:30:00+00:00",
-   "excerpt": "One dataset shows how three big community sites moved in U.S. search across Google's latest core update, and how two have changed direction this year."
-  },
-  {
-   "id": "91baa0508b88",
-   "source": "Search Engine Journal",
-   "region": "global",
-   "weight": 2,
-   "title": "Google Server Lets AI Assistants Query Search Console Data",
-   "url": "https://www.searchenginejournal.com/google-server-lets-ai-assistants-query-search-console-data/602670/",
-   "date": "2026-12-22T21:09:52+00:00",
-   "excerpt": "Google runs a Search Console MCP server that lets AI assistants query performance data. It isn't on Google's list of supported MCP servers."
-  },
-  {
-   "id": "e317bcce008f",
-   "source": "Search Engine Journal",
-   "region": "global",
-   "weight": 2,
-   "title": "Your AI Prompt Isn’t The Search Query",
-   "url": "https://www.searchenginejournal.com/your-ai-prompt-isnt-the-search-query/602358/",
-   "date": "2026-12-22T20:00:30+00:00",
-   "excerpt": "How much does ChatGPT memory change what gets recommended? Chris Green tested one prompt across four accounts with different histories. Here's what shifted."
   },
   {
    "id": "cf1bf3e503c8",
@@ -221,16 +851,6 @@
    "url": "https://www.seroundtable.com/google-search-console-mcp-42834.html",
    "date": "2026-12-22T18:40:00+00:00",
    "excerpt": "Google seems to have a Google Search Console MCP, this is different but complementary to the Google Search Console API that Google officially added AI…"
-  },
-  {
-   "id": "650f57fec85f",
-   "source": "Search Engine Journal",
-   "region": "global",
-   "weight": 2,
-   "title": "1 PMax Campaign, 3 ROAS Numbers – How We Use Each One",
-   "url": "https://www.searchenginejournal.com/1-pmax-campaign-3-roas-numbers-how-we-use-each-one/600917/",
-   "date": "2026-12-22T18:00:38+00:00",
-   "excerpt": "A geographic holdout test gave one advertiser reason to halve PMax spend and raise bidding targets after the ads appeared to fall short of break-even."
   },
   {
    "id": "443c0ceb5fd2",
@@ -273,634 +893,14 @@
    "excerpt": "Google is rolling out its \"Christmas Celebration 2026\" Doodle on Google homepages starting on December 23rd. You can see it now if you go to…"
   },
   {
-   "id": "38b12abe3d8d",
-   "source": "Search Engine Journal",
-   "region": "global",
-   "weight": 2,
-   "title": "How Multi-Location Brands Can Prepare For Scale In ChatGPT Business Hub",
-   "url": "https://www.searchenginejournal.com/how-multi-location-brands-can-prepare-for-scale-in-chatgpt-business-hub/600374/",
-   "date": "2026-12-22T15:00:57+00:00",
-   "excerpt": "Set ownership rules and test verification with a mix of franchise and corporate locations before rolling out ChatGPT Business Hub across your network."
-  },
-  {
-   "id": "f8d338bf7e5c",
-   "source": "Inc42",
-   "region": "india",
-   "weight": 1,
-   "title": "Can India’s Deeptech Startups Turn Innovation Into Revenue In 2027?",
-   "url": "https://inc42.com/features/can-indias-deeptech-startups-turn-innovation-into-revenue-in-2027/",
-   "date": "2026-12-22T14:50:53+00:00",
-   "excerpt": "India’s deeptech ecosystem is entering a critical phase, with startups across space, semiconductors, defence and robotics moving from technology development…"
-  },
-  {
-   "id": "aff2f2dd850f",
-   "source": "Inc42",
-   "region": "india",
-   "weight": 1,
-   "title": "SEBI Halves Minimum SME IPO Application Size To ₹1 Lakh",
-   "url": "https://inc42.com/buzz/sebi-halves-minimum-sme-ipo-application-size-to-%e2%82%b91-lakh/",
-   "date": "2026-12-22T14:33:07+00:00",
-   "excerpt": "The Securities and Exchange Board of India (SEBI) has reduced the minimum application size for bidding of SME IPOs to…"
-  },
-  {
-   "id": "deb22287a45a",
-   "source": "Social Samosa",
-   "region": "india",
-   "weight": 2,
-   "title": "Jahid Ahmed moves on from HDFC Bank after 11 years",
-   "url": "https://www.socialsamosa.com/industry-updates/jahid-ahmed-moves-on-from-hdfc-bank-12937405",
-   "date": "2026-12-22T13:26:12+00:00",
-   "excerpt": "Jahid Ahmed , Senior Vice President and Head of Digital Acquisition, Website, Content and Social Media Marketing at HDFC Bank, has moved on from the…"
-  },
-  {
-   "id": "1fe404f1938c",
-   "source": "Social Samosa",
-   "region": "india",
-   "weight": 2,
-   "title": "Social Throwback 2026: Instagram doubles down on AI, creators and teen safety",
-   "url": "https://www.socialsamosa.com/socialthrowback/social-throwback-2026-instagram-updates-ai-creators-teen-safety-12937015",
-   "date": "2026-12-22T13:15:25+00:00",
-   "excerpt": "Instagram made several changes to its platform in 2026. The updates covered Reels, Stories, direct messages, creator tools, subscriptions, television screens and safety. Teen safety…"
-  },
-  {
-   "id": "777a1d3c0c49",
-   "source": "MediaNews4U",
-   "region": "india",
-   "weight": 1,
-   "title": "Scimplify names Nakul Agarwal as First CFO",
-   "url": "https://www.medianews4u.com/scimplify-names-nakul-agarwal-as-first-cfo/",
-   "date": "2026-12-22T13:08:58+00:00",
-   "excerpt": "Bengaluru: Scimplify, a science-first advanced materials and specialty chemicals manufacturer, has appointed Nakul Agarwal as its first Chief Financial Officer (CFO), as the company strengthens…"
-  },
-  {
-   "id": "fa4f5ba78028",
-   "source": "afaqs",
-   "region": "india",
-   "weight": 2,
-   "title": "Nike marks its debut on Myntra’s M-Now with an outdoor campaign",
-   "url": "https://www.afaqs.com/news/mktg/nike-marks-its-debut-on-myntras-m-now-with-an-outdoor-campaign-12937338",
-   "date": "2026-12-22T13:01:15+00:00",
-   "excerpt": "Nike and Myntra’s M-Now have taken their association outdoors with a campaign built around the idea of ‘A New Personal Best’. The campaign marks Nike’s…"
-  },
-  {
-   "id": "767618497ec3",
-   "source": "Search Engine Journal",
-   "region": "global",
-   "weight": 2,
-   "title": "AI Can’t Recommend What It Can’t Verify – AI Visibility Is A Vanity Metric",
-   "url": "https://www.searchenginejournal.com/ai-cant-recommend-what-it-cant-verify-ai-visibility-is-a-vanity-metric/601664/",
-   "date": "2026-12-22T13:00:32+00:00",
-   "excerpt": "AI mentions don't show foot traffic. At SEJ Live, Steve Wiideman and Allison Townsend shared what local businesses can track instead."
-  },
-  {
-   "id": "0fc8204f5733",
+   "id": "7a708ba4d6fe",
    "source": "Search Engine Roundtable",
    "region": "global",
    "weight": 2,
-   "title": "Google Ads Bringing Negative Keyword Lists To PMax Pay-Per-Lead Goals",
-   "url": "https://www.seroundtable.com/google-ads-pmax-pay-per-lead-goals-negative-keywords-42816.html",
-   "date": "2026-12-22T12:51:00+00:00",
-   "excerpt": "Google Ads may be bringing negative keyword lists on the account level to Performance Max for pay-per-lead goals. Ginny Marvin, the Google Ads Liaison, confirmed…"
-  },
-  {
-   "id": "21d9a66f73e9",
-   "source": "MediaNews4U",
-   "region": "india",
-   "weight": 1,
-   "title": "Indo-UAE Property Expo Dubai 2026 highlights the rise of global property investment",
-   "url": "https://www.medianews4u.com/indo-uae-property-expo-dubai-2026-highlights-the-rise-of-global-property-investment/",
-   "date": "2026-12-22T12:50:19+00:00",
-   "excerpt": "Dubai: The Indo-UAE Property Expo Dubai 2026, organised by NKN Media at The Ritz-Carlton, DIFC, attracted more than 1,500 visitors and brought together 23 exhibitors…"
-  },
-  {
-   "id": "7345e823eb9a",
-   "source": "MediaNews4U",
-   "region": "india",
-   "weight": 1,
-   "title": "Google Gemini Collaborates with AUDACIOUS for Babu Antony-Led Christmas Campaign in Kerala",
-   "url": "https://www.medianews4u.com/google-gemini-collaborates-with-audacious-for-babu-antony-led-christmas-campaign-in-kerala/",
-   "date": "2026-12-22T12:46:48+00:00",
-   "excerpt": "Kerala: Google Gemini has collaborated with Kochi-based creative agency AUDACIOUS to launch a Christmas campaign featuring Malayalam action star Babu Antony in an unconventional avatar…"
-  },
-  {
-   "id": "5d0810fe3e38",
-   "source": "Inc42",
-   "region": "india",
-   "weight": 1,
-   "title": "Centre Summons Meta Officials Over Content Takedown",
-   "url": "https://inc42.com/buzz/centre-summons-meta-officials-over-content-takedown/",
-   "date": "2026-12-22T12:41:34+00:00",
-   "excerpt": "Meta is once again in hot water with the Centre. Now, MeitY has summoned the tech giant’s executives over takedowns…"
-  },
-  {
-   "id": "529132a5b48e",
-   "source": "Search Engine Roundtable",
-   "region": "global",
-   "weight": 2,
-   "title": "Examples Of Sites Getting Hit By Google Search Holiday Updates",
-   "url": "https://www.seroundtable.com/google-search-holiday-update-hits-42813.html",
-   "date": "2026-12-22T12:41:00+00:00",
-   "excerpt": "We had a lot of updates in the past several weeks and with that, we saw a lot of sites get hit hard with their…"
-  },
-  {
-   "id": "ed80c29d5d77",
-   "source": "Social Samosa",
-   "region": "india",
-   "weight": 2,
-   "title": "One Source bags strategic communications mandate for SUROJ Buildcon",
-   "url": "https://www.socialsamosa.com/industry-updates/one-source-strategic-communications-mandate-suroj-buildcon-12937274",
-   "date": "2026-12-22T12:37:52+00:00",
-   "excerpt": "SUROJ Buildcon Pvt. Ltd. has appointed integrated marketing consultancy One Source for its strategic communications mandate. The consultancy will work on the company's corporate communications,…"
-  },
-  {
-   "id": "c334a7235638",
-   "source": "afaqs",
-   "region": "india",
-   "weight": 2,
-   "title": "Google apologises for blog post linking AI search to fewer website clicks",
-   "url": "https://www.afaqs.com/news/digital/google-apologises-for-blog-post-linking-ai-search-to-fewer-website-clicks-12937161",
-   "date": "2026-12-22T12:34:48+00:00",
-   "excerpt": "Google has apologised for what it described as an “editorial lapse” after removing a post from its Google Cloud blog that acknowledged that AI-powered search…"
-  },
-  {
-   "id": "8836a82e08ef",
-   "source": "MediaNews4U",
-   "region": "india",
-   "weight": 1,
-   "title": "Bigg Boss Hindi Season 20 hits 200 crore watch hours, sets new JioHotstar record",
-   "url": "https://www.medianews4u.com/bigg-boss-hindi-season-20-hits-200-crore-watch-hours-sets-new-jiohotstar-record/",
-   "date": "2026-12-22T12:34:22+00:00",
-   "excerpt": "Mumbai: Bigg Boss Hindi Season 20, hosted by Salman Khan, has crossed 200 crore watch hours on JioHotstar, emerging as the biggest entertainment show ever…"
-  },
-  {
-   "id": "3ef7a2a33742",
-   "source": "Search Engine Roundtable",
-   "region": "global",
-   "weight": 2,
-   "title": "WSJ: Google Is Testing New Ad Formats In AI Search Including AI-Answer Ads",
-   "url": "https://www.seroundtable.com/google-new-ad-formats-in-ai-search-42818.html",
-   "date": "2026-12-22T12:31:00+00:00",
-   "excerpt": "The Wall Street Journal reports that Google is testing changes to its AI ads to improve AI Overviews and AI Mode click-throughs. This includes experimenting…"
-  },
-  {
-   "id": "d44ad2eb4fe3",
-   "source": "YourStory",
-   "region": "india",
-   "weight": 1,
-   "title": "7 Ways to stop wasting time and boost productivity in 2027",
-   "url": "https://yourstory.com/2026/12/boost-productivity-2027",
-   "date": "2026-12-22T12:30:00+00:00",
-   "excerpt": "Discover seven practical ways to stop wasting time, overcome distractions and build productive habits to make the most of your day in 2027."
-  },
-  {
-   "id": "6544e940399c",
-   "source": "Social Samosa",
-   "region": "india",
-   "weight": 2,
-   "title": "WondrBridge partners with Prophecy for AI-powered data services in India & ANZ",
-   "url": "https://www.socialsamosa.com/industry-updates/wondrbridge-partners-with-prophecy-ai-powered-data-services-india-anz-12937190",
-   "date": "2026-12-22T12:27:55+00:00",
-   "excerpt": "WondrBridge, part of Wondrlab Group, has partnered with AI data platform Prophecy to resell, implement and manage its services for enterprises across Australia, New Zealand…"
-  },
-  {
-   "id": "0edb042e1531",
-   "source": "MediaNews4U",
-   "region": "india",
-   "weight": 1,
-   "title": "Cloutflow announces ₹15 Crore investment for Mumbai expansion, targets ₹100 crore first-year revenue",
-   "url": "https://www.medianews4u.com/cloutflow-announces-%e2%82%b915-crore-investment-for-mumbai-expansion-targets-%e2%82%b9100-crore-first-year-revenue/",
-   "date": "2026-12-22T12:24:46+00:00",
-   "excerpt": "Mumbai: Cloutflow, an AI-native influencer marketing services company, has announced an investment of ₹15 crore towards establishing a full-scale office in Mumbai in January 2027.…"
-  },
-  {
-   "id": "2838789d050d",
-   "source": "Search Engine Roundtable",
-   "region": "global",
-   "weight": 2,
-   "title": "Google Ads Channel Prioritization & Budget Controls Not Working?",
-   "url": "https://www.seroundtable.com/google-ads-channel-prioritization-not-working-42810.html",
-   "date": "2026-12-22T12:21:00+00:00",
-   "excerpt": "The PPC community was super excited when Google launched channel prioritization feature and budget controls within Google Ads. It is supposed to help control where…"
-  },
-  {
-   "id": "690bd61aec5f",
-   "source": "MediaNews4U",
-   "region": "india",
-   "weight": 1,
-   "title": "Colgate celebrates mothers through KBC Juniors Suraksha Week on KBC Season 18",
-   "url": "https://www.medianews4u.com/colgate-celebrates-mothers-through-kbc-juniors-suraksha-week-on-kbc-season-18/",
-   "date": "2026-12-22T12:20:49+00:00",
-   "excerpt": "Mumbai: Colgate-Palmolive (India) Limited has extended its association with Kaun Banega Crorepati (KBC) Season 18 through ‘KBC Juniors Suraksha Week by Colgate’, which commenced on…"
-  },
-  {
-   "id": "de3c2b246077",
-   "source": "afaqs",
-   "region": "india",
-   "weight": 2,
-   "title": "SLMG Beverages appoints Kayan Sharma as chief business officer",
-   "url": "https://www.afaqs.com/people-spotting/slmg-beverages-appoints-kayan-sharma-as-chief-business-officer-12937120",
-   "date": "2026-12-22T12:20:42+00:00",
-   "excerpt": "SLMG Beverages is the flagship beverage arm of the Ladhani Group and one of the largest bottling partners for The Coca-Cola Company in India and…"
-  },
-  {
-   "id": "3d3645f5085b",
-   "source": "Search Engine Roundtable",
-   "region": "global",
-   "weight": 2,
-   "title": "Google Ads - Lead Intent Scores",
-   "url": "https://www.seroundtable.com/google-ads-lead-intent-scores-42819.html",
-   "date": "2026-12-22T12:15:00+00:00",
-   "excerpt": "Google Ads is piloting something it calls Lead Intent Scores, it was announced a few months ago, but some how I missed it. Lead Intent…"
-  },
-  {
-   "id": "cca0fe51da72",
-   "source": "Social Samosa",
-   "region": "india",
-   "weight": 2,
-   "title": "Anthropic introduces Claude Opus 5.6 and Sonnet 5.6 models",
-   "url": "https://www.socialsamosa.com/news-2/anthropic-claude-opus-56-and-sonnet-56-models-12937145",
-   "date": "2026-12-22T12:13:23+00:00",
-   "excerpt": "Anthropic has introduced Claude Opus 5.6 and Claude Sonnet 5.6, two new AI models designed for coding, analysis and design tasks. The models include additional…"
-  },
-  {
-   "id": "28c20ec5bbfa",
-   "source": "YourStory",
-   "region": "india",
-   "weight": 1,
-   "title": "Zerodha makes investment banking debut with Acko IPO",
-   "url": "https://yourstory.com/2026/12/zerodha-makes-investment-banking-debut-with-acko-ipo",
-   "date": "2026-12-22T12:12:20+00:00",
-   "excerpt": "Zerodha Corporate Advisors is among the book-running lead managers for Acko’s proposed IPO, which includes a fresh issue of up to Rs 1,250 crore."
-  },
-  {
-   "id": "9f39f2a33fa3",
-   "source": "Search Engine Roundtable",
-   "region": "global",
-   "weight": 2,
-   "title": "Google On Why Share Of Voice Doesn't Add Up To 100%",
-   "url": "https://www.seroundtable.com/google-share-of-voice-100-42809.html",
-   "date": "2026-12-22T12:11:00+00:00",
-   "excerpt": "Google updated the Merchant Center About AI performance insights help document with a number of changes. The biggest change explains why the Share of Voice…"
-  },
-  {
-   "id": "e5848f15dafb",
-   "source": "Social Samosa",
-   "region": "india",
-   "weight": 2,
-   "title": "SuperYou partners with Hudle Squad as official protein partner",
-   "url": "https://www.socialsamosa.com/industry-updates/superyou-partners-hudle-squad-official-protein-partner-12937083",
-   "date": "2026-12-22T12:00:20+00:00",
-   "excerpt": "Hudle's community games venture, Hudle Squad, has partnered with Indian protein nutrition and snacking brand SuperYou as its official protein partner for a three-month period…"
-  },
-  {
-   "id": "ecf0fd2d200f",
-   "source": "MediaNews4U",
-   "region": "india",
-   "weight": 1,
-   "title": "Dangal TV Network claims partnerships with over 1,000 brands in 2026",
-   "url": "https://www.medianews4u.com/dangal-tv-network-claims-partnerships-with-over-1000-brands-in-2026/",
-   "date": "2026-12-22T11:58:30+00:00",
-   "excerpt": "Mumbai: Enterr10 TV Network, which operates Dangal TV Network, has claimed that it partnered with more than 1,000 brands across its television channels between January…"
-  },
-  {
-   "id": "256ceccb3ed5",
-   "source": "MediaNews4U",
-   "region": "india",
-   "weight": 1,
-   "title": "Zee TV’s Sa Re Ga Ma Pa brings seven regional editions together for first-ever musical Mahamilan",
-   "url": "https://www.medianews4u.com/zee-tvs-sa-re-ga-ma-pa-brings-seven-regional-editions-together-for-first-ever-musical-mahamilan/",
-   "date": "2026-12-22T11:45:57+00:00",
-   "excerpt": "Mumbai: Zee TV's Sa Re Ga Ma Pa 2026 is set to bring together judges and contestants from seven regional editions of the singing reality…"
-  },
-  {
-   "id": "cbec10f64c0f",
-   "source": "YourStory",
-   "region": "india",
-   "weight": 1,
-   "title": "Why crochet is becoming a popular hobby among adults",
-   "url": "https://yourstory.com/2026/12/crochet-adult-habit",
-   "date": "2026-12-22T11:45:00+00:00",
-   "excerpt": "Discover why crochet is becoming popular among adults, from reducing screen time and encouraging creativity to making personalised handmade products."
-  },
-  {
-   "id": "e68ad04d7dbb",
-   "source": "afaqs",
-   "region": "india",
-   "weight": 2,
-   "title": "LS Digital report finds 70% of viewable ad impressions go unseen",
-   "url": "https://www.afaqs.com/news/advertising/ls-digital-report-finds-70-of-viewable-ad-impressions-go-unseen-12936921",
-   "date": "2026-12-22T11:37:53+00:00",
-   "excerpt": "LS Digital has released a report examining how Indian consumers engage with advertising across platforms, highlighting a gap between the delivery of advertisements and the…"
-  },
-  {
-   "id": "50393a901a99",
-   "source": "Inc42",
-   "region": "india",
-   "weight": 1,
-   "title": "Acko Faces ₹8.24 Cr Claim From Coverfox Ahead Of IPO",
-   "url": "https://inc42.com/buzz/acko-faces-%e2%82%b98-24-cr-claim-from-coverfox-ahead-of-ipo/",
-   "date": "2026-12-22T11:31:29+00:00",
-   "excerpt": "Acko’s dispute with insurance broking startup Coverfox has escalated, with the latter demanding ₹8.24 Cr in alleged unpaid renewal commissions…"
-  },
-  {
-   "id": "8156e1c83547",
-   "source": "Inc42",
-   "region": "india",
-   "weight": 1,
-   "title": "Metafin Nets ₹150 Cr From Lightrock To Expand Rural Solar Financing",
-   "url": "https://inc42.com/buzz/metafin-nets-%e2%82%b9150-cr-from-lightrock-to-expand-rural-solar-financing/",
-   "date": "2026-12-22T11:27:01+00:00",
-   "excerpt": "Cleantech-focused non-banking finance company (NBFC) Metafin has raised ₹150 Cr ($16.2 Mn) in its Series B funding round led by…"
-  },
-  {
-   "id": "259da078189d",
-   "source": "YourStory",
-   "region": "india",
-   "weight": 1,
-   "title": "MeitY summons Meta officials over content takedowns on Facebook, Instagram",
-   "url": "https://yourstory.com/2026/12/meity-summons-meta-over-facebook-instagram-post-takedowns",
-   "date": "2026-12-22T11:26:09+00:00",
-   "excerpt": "MeitY summons Meta officials over post takedowns on Facebook and Instagram, seeking an explanation for the restrictions."
-  },
-  {
-   "id": "439bd5bdedab",
-   "source": "Social Samosa",
-   "region": "india",
-   "weight": 2,
-   "title": "Cloutflow to open Mumbai office in January 2027 with ₹15 crore investment",
-   "url": "https://www.socialsamosa.com/industry-updates/cloutflow-open-mumbai-office-january-2027-15-crore-investment-12936885",
-   "date": "2026-12-22T11:09:29+00:00",
-   "excerpt": "Cloutflow is set to expand its presence in Western India with the opening of a full-scale office in Mumbai in January 2027. The AI-native influencer…"
-  },
-  {
-   "id": "ce9b9af56221",
-   "source": "afaqs",
-   "region": "india",
-   "weight": 2,
-   "title": "LG & HBO Max launch global campaign for new Harry Potter series",
-   "url": "https://www.afaqs.com/news/advertising/lg-hbo-max-launch-global-campaign-for-new-harry-potter-series-12936864",
-   "date": "2026-12-22T11:05:51+00:00",
-   "excerpt": "LG Electronics and HBO Max have launched a global campaign around the new HBO Original Series ‘Harry Potter and the Philosopher’s Stone’, which is set…"
-  },
-  {
-   "id": "b5db35d85bb2",
-   "source": "Social Samosa",
-   "region": "india",
-   "weight": 2,
-   "title": "70% of viewable ad impressions go unseen as marketers continue to prioritise reach: Report",
-   "url": "https://www.socialsamosa.com/industry-updates/70-viewable-ad-unseen-marketers-continue-prioritise-reach-report-12936863",
-   "date": "2026-12-22T11:00:24+00:00",
-   "excerpt": "As digital platforms continue to expand advertising opportunities, brands are increasingly competing for consumers' attention across multiple screens and content formats. However, higher advertising visibility…"
-  },
-  {
-   "id": "a7cd6a13346c",
-   "source": "Inc42",
-   "region": "india",
-   "weight": 1,
-   "title": "BlueGreen Ventures Makes Maiden Investment In IPO-Bound Battery Smart",
-   "url": "https://inc42.com/buzz/bluegreen-ventures-makes-first-fund-investment-in-battery-smart/",
-   "date": "2026-12-22T10:54:15+00:00",
-   "excerpt": "Venture capital firm BlueGreen Ventures has backed IPO-bound Battery Smart in the first investment from its maiden fund, BGV Fund…"
-  },
-  {
-   "id": "b1cf1a2b4c92",
-   "source": "Social Samosa",
-   "region": "india",
-   "weight": 2,
-   "title": "Integral Ad Science appoints Christina Van Tassell as CFO",
-   "url": "https://www.socialsamosa.com/industry-updates/integral-ad-science-christina-van-tassell-cfo-12936842",
-   "date": "2026-12-22T10:49:49+00:00",
-   "excerpt": "Integral Ad Science (IAS) has appointed Christina Van Tassell as its Chief Financial Officer (CFO), effective January 4, 2027. She will report to IAS CEO…"
-  },
-  {
-   "id": "ef0092f09ada",
-   "source": "Inc42",
-   "region": "india",
-   "weight": 1,
-   "title": "CERT-In Flags High-Severity Vulnerabilities Across Apple Devices",
-   "url": "https://inc42.com/buzz/cert-in-flags-high-severity-vulnerabilities-across-apple-devices/",
-   "date": "2026-12-22T10:45:42+00:00",
-   "excerpt": "India’s cybersecurity watchdog CERT-In has flagged multiple security vulnerabilities across Apple’s ecosystem, warning users of potential exposure to data theft,…"
-  },
-  {
-   "id": "8ea87b612de8",
-   "source": "Social Samosa",
-   "region": "india",
-   "weight": 2,
-   "title": "Gracenote and Jascent launch AI-powered video intelligence platform, partner with LG Channels",
-   "url": "https://www.socialsamosa.com/industry-updates/gracenote-jascent-ai-powered-video-intelligence-platform-partner-lg-channels-12936808",
-   "date": "2026-12-22T10:43:24+00:00",
-   "excerpt": "Gracenote and Jascent, units of Nielsen Co., have introduced an AI-powered Video Intelligence platform designed to help video platforms create more engaging content discovery experiences.…"
-  },
-  {
-   "id": "39d133e7bd6a",
-   "source": "YourStory",
-   "region": "india",
-   "weight": 1,
-   "title": "India’s spacetech story took off in 2026. A bigger year lies ahead.",
-   "url": "https://yourstory.com/2026/12/indias-spacetech-story-took-off-in-2026-a-bigger-year-lies-ahead",
-   "date": "2026-12-22T10:27:16+00:00",
-   "excerpt": "After a landmark year of funding, launches and technology breakthroughs, India’s private space companies are preparing for a bigger 2027. The next test will be…"
-  },
-  {
-   "id": "72faf3c00128",
-   "source": "Inc42",
-   "region": "india",
-   "weight": 1,
-   "title": "Acko Cuts FY26 Loss 30% YoY To ₹226 Cr",
-   "url": "https://inc42.com/buzz/acko-cuts-fy26-loss-30-yoy-to-%e2%82%b9226-cr/",
-   "date": "2026-12-22T10:26:11+00:00",
-   "excerpt": "IPO-bound insurtech unicorn Acko cut its FY26 net loss by 29.8% to ₹225.9 Cr from ₹321.8 Cr in FY25, according…"
-  },
-  {
-   "id": "17e4273b60c5",
-   "source": "YourStory",
-   "region": "india",
-   "weight": 1,
-   "title": "Startup news and updates: daily roundup (December 22, 2026)",
-   "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-22-2026",
-   "date": "2026-12-22T10:01:41+00:00",
-   "excerpt": "YourStory presents the daily news roundup from the Indian startup ecosystem and beyond. Here's the roundup for Tuesday, December 22, 2026."
-  },
-  {
-   "id": "88fb825ec8ef",
-   "source": "Inc42",
-   "region": "india",
-   "weight": 1,
-   "title": "Sachin, Binny Bansal Move Madras HC Over ED’s FEMA Notice",
-   "url": "https://inc42.com/buzz/sachin-binny-bansal-move-madras-hc-over-eds-fema-notice/",
-   "date": "2026-12-22T10:00:53+00:00",
-   "excerpt": "Flipkart cofounders Sachin Bansal and Binny Bansal, along with several investors, have reportedly moved the Madras High Court (HC), challenging…"
-  },
-  {
-   "id": "28b6ea845bf5",
-   "source": "Inc42",
-   "region": "india",
-   "weight": 1,
-   "title": "Battery Smart: A Look At Shareholding Pattern & Key Personnel",
-   "url": "https://inc42.com/buzz/battery-smart-a-look-at-shareholding-pattern-key-personnel/",
-   "date": "2026-12-22T09:48:56+00:00",
-   "excerpt": "Last week, EV battery-swapping startup Battery Smart filed its draft IPO papers with market regulator SEBI for a proposed public…"
-  },
-  {
-   "id": "b1c34acfe004",
-   "source": "afaqs",
-   "region": "india",
-   "weight": 2,
-   "title": "TV ad volumes decline 4% in Jan-Oct 2026, FMCG brands lead: TAM AdEx",
-   "url": "https://www.afaqs.com/news/advertising/tv-ad-volumes-decline-4-in-jan-oct-2026-fmcg-brands-lead-tam-adex-12936490",
-   "date": "2026-12-22T09:38:08+00:00",
-   "excerpt": "Television advertising volumes in India recorded a marginal decline of 4% during January-October 2026 compared to the corresponding period in 2025, according to the latest…"
-  },
-  {
-   "id": "bd6c2ce58ba6",
-   "source": "YourStory",
-   "region": "india",
-   "weight": 1,
-   "title": "Solar financing platform Metafin raises Rs 150 Cr in funding round led by Lightrock",
-   "url": "https://yourstory.com/2026/12/solar-financing-platform-metafin-raises-rs-150-cr-funding-round-led-lightrock",
-   "date": "2026-12-22T08:38:55+00:00",
-   "excerpt": "The company, which aims to power 1 million solar users by 2030, will use the money to deepen its presence in existing states, expand into…"
-  },
-  {
-   "id": "5d65a9da7858",
-   "source": "YourStory",
-   "region": "india",
-   "weight": 1,
-   "title": "Scaler to invest Rs 3,000 Cr over 30 years in AI education, research",
-   "url": "https://yourstory.com/2026/12/scaler-to-invest-rs-3000-cr-over-30-years-ai-education-research",
-   "date": "2026-12-22T08:16:58+00:00",
-   "excerpt": "The 30-year plan includes a 20-acre campus in Electronic City, along with investments in faculty, research and incubation."
-  },
-  {
-   "id": "a3e935d79e59",
-   "source": "ET BrandEquity",
-   "region": "india",
-   "weight": 2,
-   "title": "Establishing a link between CTV exposure and store visit remains difficult: VIP Industries’ Sameer Wanchoo",
-   "url": "https://brandequity.economictimes.indiatimes.com/news/media/establishing-a-link-between-ctv-exposure-and-store-visit-remains-difficult-vip-industries-sameer-wanchoo/136943872",
-   "date": "2026-12-22T07:50:17+00:00",
-   "excerpt": "The luggage maker is looking to use connected TV to reach niche, high-income audiences as it sharpens the positioning of its newly launched luxury brand.…"
-  },
-  {
-   "id": "dd60e0c9ce49",
-   "source": "YourStory",
-   "region": "india",
-   "weight": 1,
-   "title": "The Physical AI Frontier: How Hubballi-based Physics Motors Is Building the Core Hardware for India’s Robotics Revolution",
-   "url": "https://yourstory.com/2026/12/ai-frontier-hubballi-physics-motors-robotics-revolution",
-   "date": "2026-12-22T07:32:03+00:00",
-   "excerpt": "From precision actuators to motion systems, this deep-tech startup is tackling the hardware bottleneck in India's push toward embodied AI."
-  },
-  {
-   "id": "24eb200cb37b",
-   "source": "YourStory",
-   "region": "india",
-   "weight": 1,
-   "title": "Bergner India raises Rs 250 Cr from A91 Partners",
-   "url": "https://yourstory.com/2026/12/bergner-india-raises-rs-250-crore-from-a91-partners",
-   "date": "2026-12-22T07:30:10+00:00",
-   "excerpt": "Bergner India will utilise this capital for market reach, expansion of manufacturing capabilities and brand enhancement."
-  },
-  {
-   "id": "d45bcc932df0",
-   "source": "ET BrandEquity",
-   "region": "india",
-   "weight": 2,
-   "title": "Always-on vs burst campaigns: Which CTV strategy worked better in 2026?",
-   "url": "https://brandequity.economictimes.indiatimes.com/news/media/always-on-vs-burst-campaigns-which-ctv-strategy-worked-better-in-2026/136942731",
-   "date": "2026-12-22T07:10:52+00:00",
-   "excerpt": "As competition for consumer attention intensifies, marketers face a dilemma over how to deploy their CTV budgets. While high-impact campaign bursts can drive immediate gains…"
-  },
-  {
-   "id": "a9b3f1bfaea1",
-   "source": "ET BrandEquity",
-   "region": "india",
-   "weight": 2,
-   "title": "ETBE 2026 in Review: The year Q-comm faced its reality check",
-   "url": "https://brandequity.economictimes.indiatimes.com/news/marketing/etbe-2026-in-review-the-year-q-comm-faced-its-reality-check/136937543",
-   "date": "2026-12-22T03:17:35+00:00",
-   "excerpt": "As quick-commerce platforms move from growth at any cost toward profitability, brands are scrutinizing rising fees, advertising competition and uneven returns across markets. The channel…"
-  },
-  {
-   "id": "87b263f7a30a",
-   "source": "ET BrandEquity",
-   "region": "india",
-   "weight": 2,
-   "title": "Runways, evolving tastes and new drinking occasions: How Pernod Ricard is shaping its brand playbook",
-   "url": "https://brandequity.economictimes.indiatimes.com/news/marketing/runways-evolving-tastes-and-new-drinking-occasions-how-pernod-ricard-is-shaping-its-brand-playbook/136937395",
-   "date": "2026-12-22T03:11:39+00:00",
-   "excerpt": "Pernod Ricard India is evolving Blenders Pride’s fashion platform beyond runway shows, using immersive events and creator partnerships to keep its positioning around individuality relevant.…"
-  },
-  {
-   "id": "cb6be504bc70",
-   "source": "Search Engine Journal",
-   "region": "global",
-   "weight": 2,
-   "title": "Google Adds Trends Search Interest To Ask Advisor In Analytics",
-   "url": "https://www.searchenginejournal.com/traffic-drop-or-market-dip-google-analytics-ai-adds-trends-data/602564/",
-   "date": "2026-12-21T23:26:35+00:00",
-   "excerpt": "Google Analytics' AI assistant now pulls in Google Trends data, letting you ask whether an organic traffic drop matches lower search interest in your category."
-  },
-  {
-   "id": "e74f498520a3",
-   "source": "Search Engine Roundtable",
-   "region": "global",
-   "weight": 2,
-   "title": "OpenAI Updates Ad Policy: Won't Show Ads For Sensitive Health, Legal, Or Financial Issues",
-   "url": "https://www.seroundtable.com/openai-ad-policy-no-ads-sensitive-health-legal-or-financial-issues-42817.html",
-   "date": "2026-12-21T22:40:00+00:00",
-   "excerpt": "OpenAI updated its ad policies document today to say that it won't show ads alongside ChatGPT content focused on sensitive health, legal, or financial issues.…"
-  },
-  {
-   "id": "6074c8b840d1",
-   "source": "Search Engine Journal",
-   "region": "global",
-   "weight": 2,
-   "title": "LLMs ‘Aren’t Great’ At Some AI Overview Questions, Google Says",
-   "url": "https://www.searchenginejournal.com/google-says-some-ai-overviews-can-reflect-the-webs-slant/602547/",
-   "date": "2026-12-21T22:15:22+00:00",
-   "excerpt": "Google says AI Overviews can reflect the web's slant on some open-ended questions."
-  },
-  {
-   "id": "a97273949ffc",
-   "source": "Search Engine Journal",
-   "region": "global",
-   "weight": 2,
-   "title": "Most Direct Traffic Outside Big Brands Is Likely Link Clicks",
-   "url": "https://www.searchenginejournal.com/your-direct-traffic-may-be-mostly-link-clicks-googles-mueller-says/602541/",
-   "date": "2026-12-21T21:23:20+00:00",
-   "excerpt": "A Google Search Advocate thinks most direct traffic outside big brands is probably link clicks, and he'd rather study attributed visits than extrapolate."
-  },
-  {
-   "id": "7d40e351968e",
-   "source": "Meta Newsroom",
-   "region": "global",
-   "weight": 3,
-   "title": "Muse Network: Connect Your Muses and Get More Done Together",
-   "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
-   "date": "2026-12-21T20:20:58+00:00",
-   "excerpt": "Muse Network lets your Muse work with the Muses of the people closest to you to coordinate plans, work on projects, and handle follow-ups on…"
-  },
-  {
-   "id": "35c391e54bb5",
-   "source": "Search Engine Journal",
-   "region": "global",
-   "weight": 2,
-   "title": "WordPress SEO Checklist For 2027 – 14 Steps Before You Launch",
-   "url": "https://www.searchenginejournal.com/wordpress-seo/site-launch-checklist/",
-   "date": "2026-12-21T18:00:46+00:00",
-   "excerpt": "Learn the WordPress SEO fundamentals that separate high-performing sites from those buried in search results."
-  },
-  {
-   "id": "1953de88dd8b",
-   "source": "Search Engine Roundtable",
-   "region": "global",
-   "weight": 2,
-   "title": "Google Trends Now Works In Ask Advisor",
-   "url": "https://www.seroundtable.com/google-trends-now-in-ask-advisor-42814.html",
-   "date": "2026-12-21T17:25:00+00:00",
-   "excerpt": "Google Trends data can now be used within Google Ask Advisor. Google said, \"Ask Advisor in Google Analytics now integrates Search interest metrics from Google…"
+   "title": "Daily Search Forum Recap: December 22, 2026",
+   "url": "https://www.seroundtable.com/recap-12-22-2026-42820.html",
+   "date": "2026-12-22T15:00:00+00:00",
+   "excerpt": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on…"
   }
  ]
 }
