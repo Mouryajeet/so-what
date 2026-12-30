@@ -10,3 +10,5 @@
 2026-12-27T05:34:58.449705+05:30 OK scored=61 published=9 impact5=0
 2026-12-28T05:34:40.997097+05:30 OK scored=31 published=7 impact5=0
 2026-12-29T05:34:53.709134+05:30 OK scored=20 published=4 impact5=1
+2026-12-30T05:35:12.355981+05:30 FAILED 9bd53a6313ab: take_cafe must be 6-45 words
+2026-12-30T05:35:16.136238+05:30 OK scored=75 published=14 impact5=0
