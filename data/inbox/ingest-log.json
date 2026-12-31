@@ -3,7 +3,7 @@
   "source": "afaqs",
   "ok": true,
   "entries": 50,
-  "fresh_new": 30
+  "fresh_new": 32
  },
  {
   "source": "Social Samosa",
@@ -27,13 +27,13 @@
   "source": "YourStory",
   "ok": true,
   "entries": 20,
-  "fresh_new": 10
+  "fresh_new": 11
  },
  {
   "source": "Inc42",
   "ok": true,
   "entries": 24,
-  "fresh_new": 17
+  "fresh_new": 13
  },
  {
   "source": "Meta Newsroom",
@@ -57,7 +57,7 @@
   "source": "Google Search Central",
   "ok": true,
   "entries": 10,
-  "fresh_new": 1
+  "fresh_new": 0
  },
  {
   "source": "YouTube Official Blog",
@@ -68,20 +68,20 @@
  {
   "source": "Instagram",
   "ok": true,
-  "entries": 370,
-  "fresh_new": 0
+  "entries": 371,
+  "fresh_new": 1
  },
  {
   "source": "Search Engine Journal",
   "ok": true,
   "entries": 20,
-  "fresh_new": 4
+  "fresh_new": 5
  },
  {
   "source": "Search Engine Roundtable",
   "ok": true,
   "entries": 15,
-  "fresh_new": 7
+  "fresh_new": 9
  },
  {
   "source": "exchange4media",
